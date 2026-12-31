@@ -1,0 +1,2746 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark" data-mode="full">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نهایة الحکمة — مرحله اول: احکام کلّی وجود (راهنمای جامع و تعاملی امتحان)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-base: #080c14;
+      --bg-elevated: rgba(15, 23, 38, 0.78);
+      --bg-card: rgba(17, 25, 40, 0.68);
+      --bg-card-solid: #111928;
+      --bg-subtle: rgba(255, 255, 255, 0.04);
+      --bg-hover: rgba(255, 255, 255, 0.075);
+      --border-hairline: rgba(148, 163, 184, 0.16);
+      --border-glow: rgba(56, 189, 248, 0.42);
+      --text-primary: #f1f5f9;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --accent-cyan: #38bdf8;
+      --accent-gold: #f5b942;
+      --accent-emerald: #34d399;
+      --accent-rose: #fb7185;
+      --accent-violet: #a78bfa;
+      --arabic-bg: rgba(245, 185, 66, 0.06);
+      --arabic-border: rgba(245, 185, 66, 0.3);
+      --trap-bg: rgba(251, 113, 133, 0.08);
+      --trap-border: rgba(251, 113, 133, 0.34);
+      --proof-bg: rgba(52, 211, 153, 0.06);
+      --proof-border: rgba(52, 211, 153, 0.28);
+      --claim-bg: rgba(56, 189, 248, 0.07);
+      --claim-border: rgba(56, 189, 248, 0.3);
+      --shadow-glass: 0 12px 36px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --font-fa: "Vazirmatn", "Segoe UI", Tahoma, sans-serif;
+      --font-ar: "Amiri", "Traditional Arabic", Georgia, serif;
+    }
+
+    html[data-theme="light"] {
+      --bg-base: #f5f7fb;
+      --bg-elevated: rgba(255, 255, 255, 0.92);
+      --bg-card: rgba(255, 255, 255, 0.94);
+      --bg-card-solid: #ffffff;
+      --bg-subtle: rgba(15, 23, 42, 0.035);
+      --bg-hover: rgba(15, 23, 42, 0.065);
+      --border-hairline: rgba(15, 23, 42, 0.12);
+      --border-glow: rgba(2, 132, 199, 0.45);
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --accent-cyan: #0284c7;
+      --accent-gold: #b45309;
+      --accent-emerald: #059669;
+      --accent-rose: #e11d48;
+      --accent-violet: #6d28d9;
+      --arabic-bg: rgba(180, 83, 9, 0.055);
+      --arabic-border: rgba(180, 83, 9, 0.3);
+      --trap-bg: rgba(225, 29, 72, 0.055);
+      --trap-border: rgba(225, 29, 72, 0.28);
+      --proof-bg: rgba(5, 150, 105, 0.055);
+      --proof-border: rgba(5, 150, 105, 0.28);
+      --claim-bg: rgba(2, 132, 199, 0.06);
+      --claim-border: rgba(2, 132, 199, 0.28);
+      --shadow-glass: 0 8px 28px rgba(15, 23, 42, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-fa);
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      line-height: 1.9;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(ellipse 75% 45% at 80% -10%, rgba(56, 189, 248, 0.11), transparent 65%),
+        radial-gradient(ellipse 55% 40% at 12% 18%, rgba(245, 185, 66, 0.08), transparent 60%);
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    html[data-theme="light"] body {
+      background-image:
+        radial-gradient(ellipse 70% 40% at 85% -10%, rgba(2, 132, 199, 0.07), transparent 65%),
+        radial-gradient(ellipse 50% 35% at 10% 20%, rgba(180, 83, 9, 0.05), transparent 60%);
+    }
+
+    /* Sticky Top Toolbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: var(--bg-elevated);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 0.65rem 1rem;
+    }
+
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.22), rgba(245, 185, 66, 0.22));
+      border: 1px solid var(--border-glow);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: var(--accent-gold);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.3;
+    }
+
+    .brand-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+    }
+
+    .toolbar-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .btn {
+      font-family: var(--font-fa);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 0.42rem 0.72rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: var(--bg-hover);
+      border-color: var(--border-glow);
+      color: var(--text-primary);
+    }
+
+    .btn.active {
+      background: rgba(56, 189, 248, 0.16);
+      border-color: var(--accent-cyan);
+      color: var(--accent-cyan);
+    }
+
+    .btn-gold.active {
+      background: rgba(245, 185, 66, 0.16);
+      border-color: var(--accent-gold);
+      color: var(--accent-gold);
+    }
+
+    .progress-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      padding: 0.35rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .progress-track {
+      width: 54px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--border-hairline);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent-cyan), var(--accent-emerald));
+      transition: width 0.3s ease;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 1.5rem 1rem 4rem;
+    }
+
+    /* Quick Chapter Nav & Search Strip */
+    .nav-search-strip {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 0.75rem;
+      align-items: center;
+      margin-bottom: 1.4rem;
+    }
+
+    @media (max-width: 820px) {
+      .nav-search-strip {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .chapter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .chap-pill {
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      padding: 0.4rem 0.78rem;
+      border-radius: 999px;
+      transition: all 0.2s ease;
+    }
+
+    .chap-pill:hover,
+    .chap-pill.current {
+      border-color: var(--accent-cyan);
+      color: var(--accent-cyan);
+      background: rgba(56, 189, 248, 0.1);
+    }
+
+    .search-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+      min-width: 260px;
+    }
+
+    .search-input {
+      width: 100%;
+      font-family: var(--font-fa);
+      font-size: 0.82rem;
+      color: var(--text-primary);
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 12px;
+      padding: 0.48rem 0.85rem 0.48rem 4.2rem;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.14);
+    }
+
+    .search-meta {
+      position: absolute;
+      left: 0.45rem;
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+    }
+
+    .search-clear {
+      border: none;
+      background: var(--bg-hover);
+      color: var(--text-primary);
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+    }
+
+    .search-clear.visible {
+      display: inline-flex;
+    }
+
+    /* Glass Cards */
+    .glass-card {
+      position: relative;
+      background: var(--bg-card);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-glass);
+      padding: 1.45rem;
+      margin-bottom: 1.5rem;
+      transition: border-color 0.25s ease, transform 0.2s ease;
+    }
+
+    .glass-card:hover {
+      border-color: rgba(148, 163, 184, 0.3);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 1.7rem 1.6rem;
+      overflow: hidden;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+      background: var(--arabic-bg);
+      border: 1px solid var(--arabic-border);
+      padding: 0.28rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.8rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.45rem, 3vw, 2.05rem);
+      font-weight: 800;
+      line-height: 1.45;
+      margin-bottom: 0.45rem;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-ar {
+      font-family: var(--font-ar);
+      font-size: 1.32rem;
+      color: var(--accent-gold);
+      margin-bottom: 0.8rem;
+    }
+
+    .hero-desc {
+      color: var(--text-secondary);
+      font-size: 0.93rem;
+      max-width: 82ch;
+      margin-bottom: 1.15rem;
+    }
+
+    .legend-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 0.65rem;
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.55rem 0.75rem;
+      border-radius: var(--radius-md);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .dot-cyan { background: var(--accent-cyan); }
+    .dot-emerald { background: var(--accent-emerald); }
+    .dot-gold { background: var(--accent-gold); }
+    .dot-rose { background: var(--accent-rose); }
+
+    /* Macro Map */
+    .section-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      letter-spacing: 0.02em;
+      margin-bottom: 0.3rem;
+    }
+
+    .section-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin-bottom: 0.75rem;
+    }
+
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 0.65rem;
+      margin-bottom: 0.85rem;
+    }
+
+    @media (max-width: 900px) {
+      .roadmap-grid {
+        grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      }
+    }
+
+    .road-node {
+      font-family: var(--font-fa);
+      text-align: right;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 0.8rem 0.85rem;
+      cursor: pointer;
+      color: var(--text-primary);
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 0.28rem;
+    }
+
+    .road-node:hover,
+    .road-node.active {
+      border-color: var(--accent-cyan);
+      background: rgba(56, 189, 248, 0.1);
+      transform: translateY(-2px);
+    }
+
+    .road-num {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+    }
+
+    .road-name {
+      font-size: 0.88rem;
+      font-weight: 700;
+      line-height: 1.45;
+    }
+
+    .road-q {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .roadmap-bridge {
+      background: var(--claim-bg);
+      border: 1px solid var(--claim-border);
+      border-radius: var(--radius-md);
+      padding: 0.75rem 1rem;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+
+    /* Chapter Header */
+    .chapter-card {
+      scroll-margin-top: 76px;
+    }
+
+    .chapter-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.9rem;
+      padding-bottom: 1rem;
+      margin-bottom: 1.1rem;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .chapter-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      margin-bottom: 0.25rem;
+    }
+
+    .chapter-title {
+      font-size: 1.32rem;
+      font-weight: 800;
+      line-height: 1.4;
+    }
+
+    .chapter-ar-title {
+      font-family: var(--font-ar);
+      font-size: 1.18rem;
+      color: var(--accent-gold);
+      margin-top: 0.2rem;
+    }
+
+    .chapter-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+    }
+
+    .mastery-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      padding: 0.38rem 0.72rem;
+      border-radius: 10px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .mastery-label input {
+      accent-color: var(--accent-emerald);
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+    }
+
+    .mastery-label.done {
+      border-color: var(--accent-emerald);
+      color: var(--accent-emerald);
+      background: var(--proof-bg);
+    }
+
+    /* 4-Layer Pedagogical Blocks */
+    .layer-box {
+      border-radius: var(--radius-md);
+      padding: 1rem 1.1rem;
+      margin-bottom: 1rem;
+      border: 1px solid var(--border-hairline);
+    }
+
+    .layer-claim {
+      background: var(--claim-bg);
+      border-color: var(--claim-border);
+    }
+
+    .layer-proof {
+      background: var(--proof-bg);
+      border-color: var(--proof-border);
+    }
+
+    .layer-debate {
+      background: var(--bg-subtle);
+      border-color: var(--border-hairline);
+    }
+
+    .layer-trap {
+      background: var(--trap-bg);
+      border-color: var(--trap-border);
+    }
+
+    .layer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.65rem;
+      flex-wrap: wrap;
+    }
+
+    .layer-title {
+      font-size: 0.94rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .layer-claim .layer-title { color: var(--accent-cyan); }
+    .layer-proof .layer-title { color: var(--accent-emerald); }
+    .layer-debate .layer-title { color: var(--accent-gold); }
+    .layer-trap .layer-title { color: var(--accent-rose); }
+
+    /* Verbatim Arabic Quote Toggle */
+    .arabic-wrap {
+      margin: 0.7rem 0;
+    }
+
+    .arabic-quote {
+      display: none;
+      margin-top: 0.45rem;
+      padding: 0.85rem 1rem;
+      border-radius: var(--radius-sm);
+      background: var(--arabic-bg);
+      border: 1px solid var(--arabic-border);
+      border-right: 3px solid var(--accent-gold);
+      font-family: var(--font-ar);
+      font-size: 1.12rem;
+      line-height: 2.05;
+      color: var(--text-primary);
+    }
+
+    .arabic-quote.open,
+    html[data-arabic="open"] .arabic-quote {
+      display: block;
+    }
+
+    .ar-inline {
+      font-family: var(--font-ar);
+      font-size: 1.07em;
+      color: var(--accent-gold);
+      padding: 0 0.15rem;
+    }
+
+    /* Logical Step Chain */
+    .step-chain {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      margin: 0.6rem 0;
+    }
+
+    .step-item {
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: 0.65rem;
+      align-items: start;
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      padding: 0.65rem 0.8rem;
+      font-size: 0.89rem;
+    }
+
+    .step-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: rgba(52, 211, 153, 0.16);
+      border: 1px solid var(--proof-border);
+      color: var(--accent-emerald);
+      font-size: 0.78rem;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      margin-top: 2px;
+    }
+
+    /* Lists & Cards */
+    .clean-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.52rem;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .clean-list li {
+      position: relative;
+      padding-right: 1.05rem;
+    }
+
+    .clean-list li::before {
+      content: "•";
+      position: absolute;
+      right: 0;
+      color: var(--accent-cyan);
+      font-weight: 800;
+    }
+
+    .layer-trap .clean-list li::before {
+      color: var(--accent-rose);
+    }
+
+    .layer-proof .clean-list li::before {
+      color: var(--accent-emerald);
+    }
+
+    .sub-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.75rem;
+      margin-top: 0.75rem;
+    }
+
+    .mini-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 0.85rem 0.95rem;
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+    }
+
+    .mini-card h4 {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 0.38rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.14rem 0.52rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+    }
+
+    .tag-cyan { color: var(--accent-cyan); border-color: var(--claim-border); background: var(--claim-bg); }
+    .tag-gold { color: var(--accent-gold); border-color: var(--arabic-border); background: var(--arabic-bg); }
+    .tag-emerald { color: var(--accent-emerald); border-color: var(--proof-border); background: var(--proof-bg); }
+    .tag-rose { color: var(--accent-rose); border-color: var(--trap-border); background: var(--trap-bg); }
+
+    /* QA Objection / Reply Cards */
+    .qa-block {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 0.9rem 1rem;
+      margin-bottom: 0.7rem;
+      font-size: 0.89rem;
+    }
+
+    .qa-q {
+      color: var(--accent-rose);
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .qa-a {
+      color: var(--text-secondary);
+    }
+
+    .qa-a strong {
+      color: var(--accent-emerald);
+    }
+
+    /* Tables */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 0.75rem 0;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-hairline);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+      min-width: 540px;
+    }
+
+    th, td {
+      padding: 0.65rem 0.8rem;
+      text-align: right;
+      border-bottom: 1px solid var(--border-hairline);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    td {
+      color: var(--text-secondary);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Interactive Widgets */
+    .interactive-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glow);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+      margin: 0.85rem 0;
+    }
+
+    .interactive-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .tab-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .tab-btn {
+      font-family: var(--font-fa);
+      font-size: 0.79rem;
+      font-weight: 600;
+      padding: 0.38rem 0.75rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--accent-cyan);
+      color: var(--text-primary);
+    }
+
+    .tab-btn.active {
+      background: var(--accent-cyan);
+      color: #04101a;
+      border-color: var(--accent-cyan);
+    }
+
+    html[data-theme="light"] .tab-btn.active {
+      color: #ffffff;
+    }
+
+    /* Tashkik Interactive Light Ladder */
+    .tashkik-grid {
+      display: grid;
+      grid-template-columns: 230px 1fr;
+      gap: 1rem;
+      align-items: stretch;
+    }
+
+    @media (max-width: 720px) {
+      .tashkik-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .ladder-rungs {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .rung-btn {
+      font-family: var(--font-fa);
+      text-align: right;
+      padding: 0.6rem 0.8rem;
+      border-radius: 10px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.83rem;
+      font-weight: 600;
+    }
+
+    .rung-btn:hover,
+    .rung-btn.active {
+      border-color: var(--accent-gold);
+      box-shadow: 0 0 16px rgba(245, 185, 66, 0.18);
+    }
+
+    .rung-meter {
+      height: 8px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent-gold), #fef08a);
+      flex-shrink: 0;
+    }
+
+    .tashkik-detail {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 0.55rem;
+      font-size: 0.88rem;
+    }
+
+    /* Paradox Dual Comparison */
+    .dual-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+    }
+
+    @media (max-width: 640px) {
+      .dual-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .dual-box {
+      padding: 0.85rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-subtle);
+    }
+
+    .dual-box h5 {
+      font-size: 0.85rem;
+      font-weight: 800;
+      margin-bottom: 0.35rem;
+    }
+
+    /* Rapid Review Mode Hiding */
+    html[data-mode="rapid"] .full-only {
+      display: none !important;
+    }
+
+    .rapid-banner {
+      display: none;
+      margin-bottom: 1rem;
+      padding: 0.7rem 1rem;
+      border-radius: var(--radius-md);
+      background: var(--arabic-bg);
+      border: 1px solid var(--arabic-border);
+      color: var(--accent-gold);
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    html[data-mode="rapid"] .rapid-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    /* Branch Item Hidden by Filter */
+    .branch-card.hidden,
+    .search-hidden {
+      display: none !important;
+    }
+
+    mark.hl {
+      background: rgba(245, 185, 66, 0.34);
+      color: inherit;
+      padding: 0 2px;
+      border-radius: 3px;
+    }
+
+    /* Exam Quiz Section */
+    .quiz-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      padding: 0.75rem 1rem;
+      border-radius: var(--radius-md);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+    }
+
+    .quiz-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.1rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .quiz-q {
+      font-size: 0.93rem;
+      font-weight: 700;
+      margin-bottom: 0.7rem;
+      color: var(--text-primary);
+    }
+
+    .quiz-opts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 0.5rem;
+    }
+
+    .quiz-opt {
+      font-family: var(--font-fa);
+      text-align: right;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 0.58rem 0.78rem;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .quiz-opt:hover:not(:disabled) {
+      border-color: var(--accent-cyan);
+      color: var(--text-primary);
+    }
+
+    .quiz-opt.correct {
+      background: var(--proof-bg);
+      border-color: var(--accent-emerald);
+      color: var(--accent-emerald);
+      font-weight: 700;
+    }
+
+    .quiz-opt.wrong {
+      background: var(--trap-bg);
+      border-color: var(--accent-rose);
+      color: var(--accent-rose);
+    }
+
+    .quiz-exp {
+      display: none;
+      margin-top: 0.65rem;
+      padding: 0.65rem 0.85rem;
+      border-radius: var(--radius-sm);
+      background: var(--bg-subtle);
+      border-right: 3px solid var(--accent-cyan);
+      font-size: 0.83rem;
+      color: var(--text-secondary);
+    }
+
+    .quiz-exp.show {
+      display: block;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 1.25rem;
+      left: 1.25rem;
+      z-index: 90;
+      background: var(--bg-card-solid);
+      color: var(--text-primary);
+      border: 1px solid var(--accent-cyan);
+      border-radius: 12px;
+      padding: 0.72rem 1rem;
+      font-size: 0.82rem;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      transform: translateY(14px);
+      pointer-events: none;
+      transition: all 0.25s ease;
+      max-width: 340px;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Footer */
+    .footer-note {
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 2rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    /* Print / A4 PDF Stylesheet */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 14mm 12mm;
+      }
+
+      body,
+      html[data-theme="dark"] body {
+        background: #ffffff !important;
+        background-image: none !important;
+        color: #111827 !important;
+        font-size: 10.5pt;
+        line-height: 1.75;
+      }
+
+      .topbar,
+      .nav-search-strip,
+      .toolbar-controls,
+      .chapter-actions,
+      .arabic-toggle-btn,
+      .tab-row,
+      .ladder-rungs,
+      .rapid-banner,
+      .quiz-section,
+      .toast,
+      .no-print {
+        display: none !important;
+      }
+
+      .container {
+        max-width: 100%;
+        padding: 0;
+      }
+
+      .glass-card,
+      .layer-box,
+      .mini-card,
+      .qa-block,
+      .step-item,
+      .interactive-panel {
+        background: #ffffff !important;
+        color: #111827 !important;
+        box-shadow: none !important;
+        backdrop-filter: none !important;
+        border: 1px solid #cbd5e1 !important;
+        break-inside: avoid;
+      }
+
+      .chapter-card {
+        page-break-before: always;
+      }
+
+      .chapter-card:first-of-type {
+        page-break-before: auto;
+      }
+
+      .arabic-quote {
+        display: block !important;
+        background: #f8fafc !important;
+        color: #111827 !important;
+        border: 1px solid #cbd5e1 !important;
+        border-right: 3px solid #475569 !important;
+      }
+
+      .branch-card.hidden,
+      .full-only {
+        display: block !important;
+      }
+
+      .ar-inline,
+      .chapter-ar-title,
+      .hero-ar,
+      .layer-title,
+      .qa-q,
+      .qa-a strong,
+      .step-num {
+        color: #0f172a !important;
+      }
+
+      .clean-list,
+      td,
+      p,
+      .hero-desc {
+        color: #1f2937 !important;
+      }
+
+      table {
+        min-width: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">ن۱</div>
+        <div class="brand-text">
+          <span class="brand-title">نهایة الحکمة — مرحله اول</span>
+          <span class="brand-sub">فی أحکام الوجود الکلّیّة (فصول ۱ تا ۵)</span>
+        </div>
+      </div>
+
+      <div class="toolbar-controls">
+        <div class="progress-pill" title="پیشرفت مطالعه پنج فصل">
+          <span>تسلط:</span>
+          <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+          <strong id="progressText">۰/۵</strong>
+        </div>
+        <button type="button" class="btn" id="modeBtn" title="تغییر بین مطالعه کامل و مرور سریع شب امتحان">⚡ مرور سریع شب امتحان</button>
+        <button type="button" class="btn btn-gold" id="arabicAllBtn" title="باز یا بسته کردن تمام متون عربی">📜 همه متون عربی</button>
+        <button type="button" class="btn" id="themeBtn" title="تغییر تم تیره و کاغذی روشن">☀️ حالت روشن</button>
+        <button type="button" class="btn" id="printBtn" title="ذخیره یا چاپ به صورت PDF A4">🖨️ خروجی PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Rapid Mode Notice -->
+    <div class="rapid-banner" id="rapidBanner">
+      <span>⚡ حالت «مرور سریع شب امتحان» فعال است: حواشی و شرح‌های تفصیلی پنهان شده‌اند و فقط مدعا، استخوان‌بندی برهان‌ها و دام‌های امتحانی نمایش داده می‌شود.</span>
+      <button type="button" class="btn" id="exitRapidBtn">بازگشت به مطالعه کامل</button>
+    </div>
+
+    <!-- Navigation & Search -->
+    <div class="nav-search-strip">
+      <nav class="chapter-pills" aria-label="فهرست فصل‌ها">
+        <a class="chap-pill current" href="#roadmap">نقشه کلان</a>
+        <a class="chap-pill" href="#ch1">فصل ۱: اشتراک معنوی</a>
+        <a class="chap-pill" href="#ch2">فصل ۲: اصالت وجود</a>
+        <a class="chap-pill" href="#ch3">فصل ۳: تشکیک وجود</a>
+        <a class="chap-pill" href="#ch4">فصل ۴: احکام عدم</a>
+        <a class="chap-pill" href="#ch5">فصل ۵: عدم تکرار</a>
+        <a class="chap-pill" href="#quiz">آزمونک تسلط (۱۲ سؤال)</a>
+      </nav>
+
+      <div class="search-box">
+        <input type="text" id="searchInput" class="search-input" placeholder="جستجو در مفاهیم، فروع و فیلسوفان (مثلاً: دوانی، نفس‌الامر، کشی)..." aria-label="جستجو در محتوا" />
+        <div class="search-meta">
+          <span id="searchCount"></span>
+          <button type="button" class="search-clear" id="searchClear" aria-label="پاک کردن جستجو">×</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="glass-card hero">
+      <div class="hero-badge">بر پایه متن مصحّح نهایة الحکمة (علامه طباطبایی — تحقیق زارعی سبزواری)</div>
+      <h1>مرحله اول: احکام کلّی وجود</h1>
+      <div class="hero-ar">المرحلةُ الأُولى: في أحكامِ الوجودِ الكلّيّةِ — وفيها خمسةُ فصول</div>
+      <p class="hero-desc">
+        این جزوه‌ی تعاملی با سه اولویت چیده شده است: <strong>۱) دقت کامل محتوایی</strong> بدون حذف هیچ برهان، فرع، اِن‌قلت/قلت یا قول فلسفی؛ <strong>۲) روانی بیان</strong> همراه با عین اصطلاحات عربی متن؛ و <strong>۳) ساختار کم‌حجم و اسکن‌پذیر</strong> برای تسلط سریع و خروجی تمیز A4 PDF.
+      </p>
+      <div class="legend-grid">
+        <div class="legend-item"><span class="dot dot-cyan"></span><span><strong>لایه ۱:</strong> صورت مسأله و مدعا</span></div>
+        <div class="legend-item"><span class="dot dot-emerald"></span><span><strong>لایه ۲:</strong> استخوان‌بندی برهان و فروع</span></div>
+        <div class="legend-item"><span class="dot dot-gold"></span><span><strong>لایه ۳:</strong> اِن قلت / قلت و نقشه اقوال</span></div>
+        <div class="legend-item"><span class="dot dot-rose"></span><span><strong>لایه ۴:</strong> دام‌های امتحانی و ظرائف</span></div>
+      </div>
+    </section>
+
+    <!-- Macro Roadmap -->
+    <section class="glass-card" id="roadmap">
+      <div class="section-eyebrow">معماری منطقی مرحله اول (روی هر گام کلیک کنید)</div>
+      <h2 class="section-title">چگونه پنج فصل مرحله اول مثل یک پلّکان بر هم سوار می‌شوند؟</h2>
+      <div class="roadmap-grid" id="roadmapNodes">
+        <button type="button" class="road-node active" data-step="1" data-target="#ch1">
+          <span class="road-num">گام ۱ · فصل اول</span>
+          <span class="road-name">اشتراک معنوی وجود</span>
+          <span class="road-q">آیا مفهوم «وجود» در همه جا یک معنا دارد؟</span>
+        </button>
+        <button type="button" class="road-node" data-step="2" data-target="#ch2">
+          <span class="road-num">گام ۲ · فصل دوم</span>
+          <span class="road-name">اصالت وجود و فروع ده‌گانه</span>
+          <span class="road-q">در عین خارج، «وجود» اصیل است یا «ماهیت»؟</span>
+        </button>
+        <button type="button" class="road-node" data-step="3" data-target="#ch3">
+          <span class="road-num">گام ۳ · فصل سوم</span>
+          <span class="road-name">تشکیک حقیقت وجود</span>
+          <span class="road-q">وجود اصیل، یک حقیقتِ ذومراتب است یا حقایق متباین؟</span>
+        </button>
+        <button type="button" class="road-node" data-step="4" data-target="#ch4">
+          <span class="road-num">گام ۴ · فصل چهارم</span>
+          <span class="road-name">احکام عدم و شبهات حمل</span>
+          <span class="road-q">وقتی فقط وجود اصیل است، «عدم» چه حکمی دارد؟</span>
+        </button>
+        <button type="button" class="road-node" data-step="5" data-target="#ch5">
+          <span class="road-num">گام ۵ · فصل پنجم</span>
+          <span class="road-name">عدم تکرار و اعاده‌ی معدوم</span>
+          <span class="road-q">آیا یک هویت وجودی می‌تواند دوباره یا هم‌زمان تکرار شود؟</span>
+        </button>
+      </div>
+      <div class="roadmap-bridge" id="roadmapBridge">
+        <span id="roadmapBridgeText"><strong>پل منطقی گام ۱ ← گام ۲:</strong> اگر «وجود» اشتراک معنوی نداشته باشد، اصلاً در فصل دوم نمی‌توانیم وجودِ مشترک را در برابر ماهیاتِ متمایز بگذاریم و برهان اصالت وجود را اقامه کنیم.</span>
+        <a href="#ch1" class="btn" id="roadmapJumpBtn">رفتن به این فصل ↵</a>
+      </div>
+    </section>
+
+    <!-- ==================== CHAPTER 1 ==================== -->
+    <article class="glass-card chapter-card searchable-block" id="ch1" data-chapter="1">
+      <div class="chapter-head">
+        <div>
+          <div class="chapter-kicker">فصل اول از پنج فصل</div>
+          <h2 class="chapter-title">اشتراک معنوی مفهوم وجود</h2>
+          <div class="chapter-ar-title">الفصل الأوّل: في أنّ الوجودَ مشتركٌ معنويّ</div>
+        </div>
+        <div class="chapter-actions">
+          <label class="mastery-label" data-mastery-wrap="ch1">
+            <input type="checkbox" class="mastery-check" data-key="ch1" />
+            <span>مسلط شدم</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Layer 1 -->
+      <div class="layer-box layer-claim">
+        <div class="layer-head">
+          <span class="layer-title">۱. صورت مسأله و مدعای نهایی</span>
+          <span class="tag tag-cyan">بحث عقلی، نه لغوی</span>
+        </div>
+        <p>
+          <strong>مدعا:</strong> مفهوم «وجود» <span class="ar-inline">مشترك معنوي</span> است؛ یعنی در تمام قضایایی که بر موضوعات گوناگون حمل می‌شود، به <strong>یک معنای واحد</strong> به کار می‌رود. نکته کلیدی حاشیه: نزاع در اینجا <em>لغوی</em> نیست (که آیا لفظ «وجود» برای یک معنا وضع شده یا چند معنا)، بلکه <em>عقلی</em> است (آیا معنایی که ذهن به عنوان وجود بر ماهیات حمل می‌کند واحد است یا به تعداد ماهیات متکثر؟).
+        </p>
+        <p class="full-only" style="margin-top:0.5rem;">
+          <strong>نزدیک به بدیهیات:</strong> با مراجعه ساده به وجدان ذهنی هنگام ایجاب (<span class="ar-inline">الإنسان موجود، النبات موجود، الشمس موجودة</span>) یا سلب (<span class="ar-inline">اجتماع النقيضين ليس بموجود، اجتماع الضدين ليس بموجود</span>) می‌بینیم که ذهن در همه این‌ها یک معنا می‌فهمد. به تعبیر ستودنی <strong>صدرالمتألهین</strong>: اشتراک مفهوم وجود میان ماهیات <span class="ar-inline">قريبٌ من الأوّليّات</span> است (و ادله بعدی در حکم تنبیه هستند).
+        </p>
+        <div class="arabic-wrap">
+          <button type="button" class="btn btn-gold arabic-toggle-btn">📜 نمایش متن عربی فصل ۱</button>
+          <div class="arabic-quote">
+            «الوجودُ بمفهومِه مشتركٌ معنويّ يُحملُ على ما يُحملُ عليه بمعنىً واحدٍ. وهو ظاهرٌ بالرجوعِ إلى الذهنِ حينما نحملُه على أشياءَ أو ننفيهِ عن أشياءَ... وقد أجادَ صدرُ المتألّهين (قُدّس سرّه) حيث قال: إنّ كونَ مفهومِ الوجودِ مشتركاً بين الماهيّات قريبٌ من الأوّليّات.»
+          </div>
+        </div>
+      </div>
+
+      <!-- Layer 2 & 3 Combined cleanly -->
+      <div class="layer-box layer-proof">
+        <div class="layer-head">
+          <span class="layer-title">۲. ابطال دو قول اشتراک لفظی (استخوان‌بندی ادله)</span>
+          <span class="tag tag-emerald">۳ دلیل بر ابطال اشعری + برهان تردید بر ابطال کَشّی</span>
+        </div>
+
+        <div class="sub-grid">
+          <div class="mini-card">
+            <h4>
+              <span>قول اول: اشتراک لفظی مطلق</span>
+              <span class="tag tag-rose">ابوالحسن اشعری و ابوالحسین بصری</span>
+            </h4>
+            <p style="margin-bottom:0.5rem;"><strong>ادعای آنان:</strong> وجود مشترک لفظی است و در هر ماهیتی، به معنای عینِ همان ماهیت است (مثلاً وجودِ انسان = انسانیت).</p>
+            <ul class="clean-list">
+              <li><strong>دلیل ۱ (سقوط فایده در هلیّات بسیطه):</strong> اگر «موجود» به معنای عینِ موضوع باشد، قضایایی مانند <span class="ar-inline">الواجب موجود / الممكن موجود / الجوهر موجود / العرض موجود</span> می‌شود مثل «جوهر، جوهر است» (تکرار بی‌فایده؛ بیان فخر رازی).</li>
+              <li><strong>دلیل ۲ (علم به ماهیت همراه با شک در وجود):</strong> گاهی ماهیت چیزی را می‌دانیم ولی در وجودش شک می‌کنیم؛ مانند: <span class="ar-inline">هل الاتفاقُ موجودٌ أو لا؟</span> (آیا تصادف وجود دارد؟). معلومِ قطعی نمی‌تواند عینِ مشکوک باشد.</li>
+              <li><strong>دلیل ۳ (یقین به وجود همراه با شک در ماهیت):</strong> گاهی به وجود چیزی جزم داریم اما در ماهیتش مردّدیم؛ مانند: <span class="ar-inline">هل النفسُ الإنسانيّةُ الموجودةُ جوهرٌ أو عرضٌ؟</span>. تردید در یکی با جزم به دیگری، دلیل تغایر آن دو است.</li>
+            </ul>
+          </div>
+
+          <div class="mini-card">
+            <h4>
+              <span>قول دوم: اشتراک لفظی میان واجب و ممکن</span>
+              <span class="tag tag-rose">کَشّی و پیروانش</span>
+            </h4>
+            <p style="margin-bottom:0.5rem;"><strong>ادعای آنان:</strong> مفهوم وجود میان ممکنات مشترک معنوی است، اما میان <em>واجب</em> و <em>ممکن</em> مشترک لفظی است.</p>
+            <p style="margin-bottom:0.5rem;"><strong>برهان قاطع تردید (حصر عقلی):</strong> وقتی می‌گوییم «واجب موجود است»، یکی از سه حالت ممکن است:</p>
+            <div class="step-chain">
+              <div class="step-item">
+                <span class="step-num">۱</span>
+                <div><strong>هیچ معنایی قصد نکنیم:</strong> مستلزم <span class="ar-inline">تعطیل</span> است (بسته شدن باب معرفت عقل به ذات و صفات حق).</div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">۲</span>
+                <div><strong>نقیضِ معنای وجود در ممکنات را قصد کنیم:</strong> مستلزم <span class="ar-inline">نفی وجود از واجب در عین اثبات وجود برای او</span> است (تناقض).</div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">۳</span>
+                <div><strong>همان معنای وجود در ممکنات را قصد کنیم:</strong> عین <strong>ثبوت مطلوب</strong> (اشتراک معنوی مطلق) است.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Decision Simulator for Kashi -->
+        <div class="interactive-panel no-print">
+          <div class="interactive-head">
+            <strong style="font-size:0.86rem; color:var(--accent-cyan);">🧭 شبیه‌ساز حصر عقلی در ردّ «کَشّی» (روی هر فرض کلیک کنید):</strong>
+          </div>
+          <div class="tab-row" id="kashiTabs">
+            <button type="button" class="tab-btn active" data-kashi="none">فرض ۱: هیچ معنایی اراده نشود</button>
+            <button type="button" class="tab-btn" data-kashi="opp">فرض ۲: نقیض معنای ممکن اراده شود</button>
+            <button type="button" class="tab-btn" data-kashi="same">فرض ۳: همان معنای ممکن اراده شود</button>
+          </div>
+          <div id="kashiResult" style="font-size:0.87rem; color:var(--text-secondary);">
+            <strong>نتیجه ← تعطیل (باطل):</strong> اگر با گفتن «خدا موجود است» هیچ معنایی در ذهن قصد نشود، گزاره تهی از معنا می‌شود و عقل از شناخت ذات و صفات خداوند معطّل می‌ماند.
+          </div>
+        </div>
+      </div>
+
+      <!-- Layer 3 -->
+      <div class="layer-box layer-debate">
+        <div class="layer-head">
+          <span class="layer-title">۳. ریشه‌یابی خطا و جدول مقایسه اقوال</span>
+          <span class="tag tag-gold">حکیم سبزواری</span>
+        </div>
+        <p style="margin-bottom:0.7rem;">
+          <strong>منشأ خطای قائلان به اشتراک لفظی (به بیان حکیم سبزواری):</strong> <span class="ar-inline">الخلطُ بين المفهومِ والمصداق</span>. تفاوت و مغایرتِ میان وجودِ واجب و وجودِ ممکنات (یا وجود ماهیات گوناگون) مربوط به <strong>مصداق</strong> است، نه <strong>مفهوم</strong>. مفهومِ واحدِ وجود می‌تواند بر مصادیق متمایز صادق باشد.
+        </p>
+        <div class="table-wrap full-only">
+          <table>
+            <thead>
+              <tr>
+                <th>دیدگاه</th>
+                <th>صاحب قول</th>
+                <th>موضع درباره مفهوم وجود</th>
+                <th>اشکال و پاسخ علامه</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>اشتراک معنوی مطلق</strong></td>
+                <td>جمهور حکما، ملاصدرا، علامه</td>
+                <td>یک معنای واحد در واجب و همه ممکنات</td>
+                <td>مختار؛ قریب به اوّلیّات و ثابت با وجدان ذهنی</td>
+              </tr>
+              <tr>
+                <td><strong>اشتراک لفظی مطلق</strong></td>
+                <td>ابوالحسن اشعری، ابوالحسین بصری</td>
+                <td>در هر ماهیتی به معنای عینِ همان ماهیت</td>
+                <td>سقوط فایده هلیّات بسیطه + شک در وجود با علم به ماهیت + شک در ماهیت با جزم به وجود</td>
+              </tr>
+              <tr>
+                <td><strong>اشتراک لفظی (واجب/ممکن)</strong></td>
+                <td>کَشّی و پیروانش</td>
+                <td>معنوی بین ممکنات؛ لفظی بین واجب و ممکن</td>
+                <td>دوران بین تعطیل، نفی وجود از واجب، یا ثبوت اشتراک معنوی</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Layer 4 -->
+      <div class="layer-box layer-trap">
+        <div class="layer-head">
+          <span class="layer-title">۴. دام‌های امتحانی فصل اول</span>
+          <span class="tag tag-rose">نکات تستی و تشریحی</span>
+        </div>
+        <ul class="clean-list">
+          <li><strong>دام ۱ (موضوع بحث):</strong> در امتحان بین «اشتراک لفظی/معنوی <em>لغوی</em>» و «<em>عقلی</em>» تفکیک کنید؛ بحث فلسفی درباره وحدت یا کثرت <em>معنا در عقل</em> است، نه وضع لغت‌نامه.</li>
+          <li><strong>دام ۲ (نام مثال‌ها):</strong> مثال شک در وجود با علم به ماهیت در متن، <span class="ar-inline">هل الاتفاق موجود أو لا؟</span> (اتفاق/تصادف) و مثال جزم به وجود با شک در ماهیت، <span class="ar-inline">هل النفس الإنسانية الموجودة جوهر أو عرض؟</span> است.</li>
+          <li><strong>دام ۳ (تعطیل در ردّ کشی):</strong> مراقب باشید که در ردّ کشی، گزینه «معنای مباین غیر از نقیض» جایگاه ندارد؛ چون در مفهوم بسیط وجود، هرچه غیر از معنای وجود باشد یا فاقد معناست یا به نقیض آن (عدم) برمی‌گردد.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- ==================== CHAPTER 2 ==================== -->
+    <article class="glass-card chapter-card searchable-block" id="ch2" data-chapter="2">
+      <div class="chapter-head">
+        <div>
+          <div class="chapter-kicker">فصل دوم از پنج فصل · ستون فقرات مرحله اول</div>
+          <h2 class="chapter-title">اصالت وجود، اعتباریت ماهیت و فروع ده‌گانه</h2>
+          <div class="chapter-ar-title">الفصل الثاني: في أصالةِ الوجودِ واعتباريّةِ الماهيّة</div>
+        </div>
+        <div class="chapter-actions">
+          <label class="mastery-label" data-mastery-wrap="ch2">
+            <input type="checkbox" class="mastery-check" data-key="ch2" />
+            <span>مسلط شدم</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Layer 1 -->
+      <div class="layer-box layer-claim">
+        <div class="layer-head">
+          <span class="layer-title">۱. صورت مسأله و مدعا</span>
+          <span class="tag tag-cyan">قول مشائیان، بهمنیار، میرداماد، ملاصدرا، سبزواری</span>
+        </div>
+        <p>
+          <strong>مدعا:</strong> در عین خارج، <span class="ar-inline">الوجود هو الأصيل دون الماهية</span>؛ یعنی حقیقتِ عینیِ طاردِ عدم که بالضروره آن را اثبات می‌کنیم «وجود» است و «ماهیت» امری اعتباری و منتزَع از آن است. به بیان دقیق‌تر: <strong>وجود، موجود بالذات است</strong> (<span class="ar-inline">موجود بذاته</span>) و <strong>ماهیت، موجود بالعرض و به وجود است</strong> (<span class="ar-inline">موجودة به</span>).
+        </p>
+        <div class="arabic-wrap">
+          <button type="button" class="btn btn-gold arabic-toggle-btn">📜 نمایش متن عربی برهان اصالت وجود</button>
+          <div class="arabic-quote">
+            «وإذ ليس لكلّ واحدٍ من هذه الأشياء إلّا واقعيّةٌ واحدةٌ، كانت إحدى هاتين الحيثيّتين ـ أعني الماهيّةَ والوجودَ ـ بحذاء ما له من الواقعيّة والحقيقة وهو المراد بالأصالة، والحيثيّةُ الأُخرى اعتباريّةٌ منتزعةٌ من الحيثيّة الأصيلة... وإذ كان كلّ شيء إنّما ينال الواقعيّة إذا حُمل عليه الوجود واتّصف به، فالوجود هو الذي يحاذي واقعيّة الأشياء، وأمّا الماهيّة فإذ كانت مع الاتّصاف بالوجود ذات واقعيّة ومع سلبه باطلة الذات فهي في ذاتها غير أصيلة.»
+          </div>
+        </div>
+      </div>
+
+      <!-- Layer 2: Core Proof -->
+      <div class="layer-box layer-proof">
+        <div class="layer-head">
+          <span class="layer-title">۲. استخوان‌بندی برهان اصلی اصالت وجود (۵ گام فشرده)</span>
+          <span class="tag tag-emerald">استدلال محوری علامه</span>
+        </div>
+        <div class="step-chain">
+          <div class="step-item">
+            <span class="step-num">۱</span>
+            <div><strong>اثبات واقعیت پس از دفع سفسطه:</strong> پس از ردّ شک سوفسطایی، اشیا را در خارج می‌بینیم که همگی در «طرد بطلان و داشتن واقعیت» متحدند (<span class="ar-inline">وجود مشترک</span>)، اما در عین حال متمایز و مسلوب از هم‌اند: انسانِ موجود، اسبِ موجود، درختِ موجود (<span class="ar-inline">ماهیات متباین</span>).</div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">۲</span>
+            <div><strong>تغایر ماهیت و وجود (با دو دلیل):</strong> الف) امرِ مختص (ماهیت) غیر از امرِ مشترک (وجود) است؛ ب) ماهیت در ذات خود نه از حمل وجود ابا دارد و نه از سلب آن، در حالی که اگر عین وجود بود سلبِ وجود از آن (= سلب شیء از نفس خود) محال بود.</div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">۳</span>
+            <div><strong>وحدت واقعیتِ هر شیء:</strong> هر شیء خارجی بیش از <em>یک واقعیت</em> ندارد؛ پس یکی از این دو حیثیت (وجود یا ماهیت) محاذی واقعیت عینی (= <strong>اصیل</strong>) و دیگری منتزَع از آن (= <strong>اعتباری</strong>) است.</div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">۴</span>
+            <div><strong>تعیین اصیل:</strong> هر چیزی تنها زمانی به واقعیت می‌رسد که وجود بر آن حمل شود؛ اما ماهیت با وجودْ واقعی است و با سلب وجود، <span class="ar-inline">باطلة الذات</span> است.</div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">۵</span>
+            <div><strong>نتیجه:</strong> <span class="ar-inline">الوجود أصيل والماهية اعتبارية</span>؛ وجود بالذات موجود است و ماهیت بالعرض و به تبع وجود، متأصل می‌شود.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Layer 3: 3 Objections & 2 Rival Views -->
+      <div class="layer-box layer-debate">
+        <div class="layer-head">
+          <span class="layer-title">۳. سه اشکال بر اصالت وجود و ابطال دو نظریه رقیب</span>
+          <span class="tag tag-gold">سهروردی · بهمنیار · ملاصدرا · دوانی</span>
+        </div>
+
+        <div class="qa-block">
+          <div class="qa-q">اشکال ۱ (سهروردی — تسلسل وجود + اشکال لغوی): اگر وجود در خارج تحقق داشته باشد، پس «موجود» است (زیرا تحقق = وجود)، پس وجود هم وجودی دارد و همین‌طور تا بی‌نهایت (تسلسل)! همچنین در عرف لغت، «موجود» فقط به ذاتی گفته می‌شود که وجود بر آن عارض شده باشد، پس خودِ وجود موجود نیست!</div>
+          <div class="qa-a">
+            <strong>پاسخ (ملاصدرا و بهمنیار):</strong> وجود، موجود است اما <strong>به ذاتِ خودش</strong> نه به وجودی زائد (<span class="ar-inline">الوجود عين الموجودية</span>)؛ بر خلاف ماهیت که حیثیت ذاتش غیر از وجودش است. درباره اشکال لغوی نیز حقایق عینی تابع وضع لغوی یا غلبه استعمال نیستند. <span class="full-only">به تعبیر زرّین <strong>بهمنیار در التحصیل</strong>: <span class="ar-inline">«وبالجملة فالوجود حقيقته أنّه في الأعيان لا غير، وكيف لا يكون في الأعيان ما هذه حقيقته؟»</span></span>
+          </div>
+        </div>
+
+        <div class="qa-block">
+          <div class="qa-q">اشکال ۲ (انقلاب ممکن به واجب بالذات): اگر وجودِ ممکن «موجود به ذات خود» باشد، سلب وجود از ذاتش محال می‌شود (چون سلب شیء از خودش محال است) و واجب‌الوجود بالذات چیزی جز «آنچه عدمش لذاته محال است» نیست!</div>
+          <div class="qa-a">
+            <strong>پاسخ (ملاصدرا در اسفار):</strong> ملاکِ وجوب بالذات، «عین ذات بودنِ وجود» نیست، بلکه <strong>مقتضای ذات بودنِ وجود بدون نیاز به غیر</strong> است (<span class="ar-inline">كون وجوده مقتضى ذاته من غير أن يفتقر إلى غيره</span>). وجودِ امکانی در عین اینکه خودش خودش است، ذاتاً نیازمند و افاضه‌شده از غیر است — دقیقاً مانند <strong>معنای حرفی</strong> که خودش خودش است اما تحقق مفهومی آن بی‌قیام به غیر ممکن نیست.
+            <div class="arabic-wrap full-only">
+              <button type="button" class="btn btn-gold arabic-toggle-btn">📜 نص کلام ملاصدرا در اسفار</button>
+              <div class="arabic-quote">
+                «معنى وجودِ الواجب بنفسه أنّه مقتضى ذاتِه من غير احتياجٍ إلى فاعلٍ وقابل، ومعنى تحقّقِ الوجودِ بنفسه أنّه إذا حصل ـ إمّا بذاته كما في الواجب أو بفاعلٍ ـ لم يفتقر تحقّقُه إلى وجودٍ آخرَ يقومُ به، بخلاف غيرِ الوجود.»
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="qa-block">
+          <div class="qa-q">اشکال ۳ (سهروردی — بازگشت به اشتراک لفظی): اگر وجود «موجود به خودش» و ماهیت «موجود به غیر» باشد، مفهوم وجود مشترک بین «ما بنفسه» و «ما بغیره» می‌شود و فرض اشتراک معنوی فرو می‌ریزد!</div>
+          <div class="qa-a">
+            <strong>پاسخ (ملاصدرا):</strong> باز هم <strong>خلط میان مفهوم و مصداق</strong> است؛ تفاوت «بنفسه» و «بغیره» در <em>مصداق</em> است، نه در مفهوم واحد وجود.
+          </div>
+        </div>
+
+        <div class="sub-grid">
+          <div class="mini-card">
+            <h4>
+              <span>ابطال نظریه رقیب ۱: اصالت ماهیت</span>
+              <span class="tag tag-rose">اشراقیون / سهروردی</span>
+            </h4>
+            <p><strong>مدعا:</strong> ماهیت در حد ذاتش اعتباری و وجودِ منتزع از آن نیز اعتباری است، اما وقتی ماهیت طوری شد که وجود از آن انتزاع شود، اصیل می‌گردد.</p>
+            <p style="margin-top:0.4rem;"><strong>ابطال:</strong> اصیل شدنِ ماهیتِ اعتباری به صرفِ انتزاعِ مفهومِ اعتباریِ وجود، <span class="ar-inline">انقلابٌ ضروريّ الاستحالة</span> است.</p>
+          </div>
+
+          <div class="mini-card">
+            <h4>
+              <span>ابطال نظریه رقیب ۲: ذوق التأله</span>
+              <span class="tag tag-rose">محقق دوانی</span>
+            </h4>
+            <p><strong>مدعا:</strong> وجود فقط در «واجب تعالی» اصیل است (یک حقیقت عینی شخصی)، و ماهیات ممکنه به صرفِ <span class="ar-inline">انتساب</span> به واجب متأصل می‌شوند (واجب = عین وجود؛ ممکنات = منتسب به وجود).</p>
+            <p style="margin-top:0.4rem;"><strong>ابطال (دوشقّی):</strong> این انتساب یا حقیقتی عینی بر ماهیت عارض می‌کند (که همان <strong>وجود</strong> است، پس اصالت وجود ثابت شد)، یا هیچ چیزی نمی‌افزاید و حال ماهیت قبل و بعد از انتساب یکسان است (که باز <strong>انقلاب محال</strong> است).</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 10 Branches Interactive Section -->
+      <div class="layer-box layer-proof">
+        <div class="layer-head">
+          <span class="layer-title">فروع ده‌گانه‌ی اصالت وجود و اعتباریت ماهیت (کامل بدون حذف)</span>
+          <span class="tag tag-emerald">فیلتر دسته‌بندی فروع</span>
+        </div>
+
+        <div class="tab-row no-print" id="branchFilters">
+          <button type="button" class="tab-btn active" data-bcat="all">همه فروع (۱۰)</button>
+          <button type="button" class="tab-btn" data-bcat="mahiyat">حمل و ماهیت (۱، ۵، ۶)</button>
+          <button type="button" class="tab-btn" data-bcat="dhat">ذات و بساطت وجود (۲، ۳، ۴، ۸، ۹)</button>
+          <button type="button" class="tab-btn" data-bcat="epist">نفس‌الامر و ذهن (۷، ۱۰)</button>
+        </div>
+
+        <div class="sub-grid" id="branchesContainer">
+          <!-- Branch 1 -->
+          <div class="mini-card branch-card" data-bcat="mahiyat">
+            <h4><span>فرع ۱: وجود، حیثیت تقییدیه در هر حمل ماهوی</span><span class="tag tag-cyan">حمل و ماهیت</span></h4>
+            <p>ماهیت در خودش هالک است؛ پس هر حملی بر ماهیت — اعم از <strong>ذات و ذاتیات</strong>، <strong>لوازم ماهیت</strong> (مانند مفهوم ماهیت برای هر ماهیت و زوجیت برای اربعه که به بیان <em>دوانی</em> در حقیقت <span class="ar-inline">لازم الوجودین</span> خارجی و ذهنی است)، <strong>لازم وجود ذهنی</strong> (نوعیت برای انسان)، <strong>لازم وجود خارجی</strong> (برودت برای برف) و <strong>محمولات مفارق</strong> (کتابت برای انسان) — فقط به واسطه‌ی وجود است. <span class="full-only">اعتبار «ماهیت من حیث هی» (نه موجود و نه معدوم) فقط یعنی وجود در حدّ ماهیت مأخوذ نیست، نه اینکه عارضش نشود؛ پس <strong>وجود از لوازمِ خارج از ذاتِ ماهیت</strong> است.</span></p>
+          </div>
+
+          <!-- Branch 2 -->
+          <div class="mini-card branch-card" data-bcat="dhat">
+            <h4><span>فرع ۲: بی‌اتصافی وجود به احکام ماهیت</span><span class="tag tag-emerald">ذات وجود</span></h4>
+            <p>وجود به هیچ‌یک از احکام ماهیت متصف نمی‌شود: نه کلیت و جزئیت، نه کلیات خمس (جنس، نوع، فصل، عرض خاص و عام)، نه مقولات عشر (جوهر و اعراض نه‌گانه)؛ چون همه این‌ها از صدق/انطباق یا اندراج می‌آیند و وجود عینی نه منطبق می‌شود و نه مندرج (البته <em>مفهوم</em> وجود صدق و اشتراک می‌پذیرد).</p>
+            <p style="margin-top:0.35rem;"><strong>۳ نتیجه مستقیم:</strong> ① <span class="ar-inline">الوجود يساوق الشخصية</span>؛ ② <span class="ar-inline">لا مثل له</span> (چون مِثل نیازمند اشتراک در ماهیت نوعیه است)؛ ③ <span class="ar-inline">لا ضدّ له</span> (چون ضدان دو امر وجودیِ متعاقب بر یک موضوع تحت جنس قریب‌اند و وجود نه موضوع دارد، نه جنس، نه خلاف با چیزی).</p>
+          </div>
+
+          <!-- Branch 3 -->
+          <div class="mini-card branch-card" data-bcat="dhat">
+            <h4><span>فرع ۳: بساطت وجود (نه جزء است، نه جزء دارد)</span><span class="tag tag-emerald">بساطت</span></h4>
+            <p><span class="ar-inline">الوجود لا يكون جزءاً لشيء</span> و <span class="ar-inline">لا جزءَ له</span>؛ زیرا اگر جزء دیگر و کلّ مرکب عین وجود باشند، شیء جزءِ خودش می‌شود (بی‌معنا)، و اگر غیر وجود باشند باطل‌الذات‌اند؛ پس <strong>وجود در ذاتش بسیط است</strong>. <span class="full-only">(حاشیه از بدایة الحکمة: اینکه می‌گویند هر ممکن <span class="ar-inline">زوج ترکیبی</span> از ماهیت و وجود است، صرفاً اعتبار عقلی است.)</span></p>
+          </div>
+
+          <!-- Branch 4 -->
+          <div class="mini-card branch-card" data-bcat="dhat">
+            <h4><span>فرع ۴: عینیت صفات حقیقی وجود با ذات آن</span><span class="tag tag-emerald">ذات وجود</span></h4>
+            <p>هر صفت و محمولی که حقیقتاً به وجود ملحق می‌شود، خارج از ذات وجود نیست؛ زیرا اگر خارج از ذات وجود بود، باطل‌الذات و معدوم بود.</p>
+          </div>
+
+          <!-- Branch 5 -->
+          <div class="mini-card branch-card" data-bcat="mahiyat">
+            <h4><span>فرع ۵: تقسیم موجود به بالذات و بالعرض</span><span class="tag tag-cyan">حمل و ماهیت</span></h4>
+            <p>موجود از حیث اتصاف به وجود دو قسم است: <strong>بالذات</strong> (خود وجود، یعنی عین خودش است) و <strong>بالعرض</strong> (ماهیت؛ یعنی با نظر به ذاتش متصف نیست، گرچه در برابرِ غیرموجود، حقیقتاً به وجودْ موجود است).</p>
+          </div>
+
+          <!-- Branch 6 -->
+          <div class="mini-card branch-card" data-bcat="mahiyat">
+            <h4><span>فرع ۶: عروض وجود بر ماهیت؛ ماهیت = انحاء و حدود وجود</span><span class="tag tag-cyan">حمل و ماهیت</span></h4>
+            <p>وجود بر ماهیت «عارض» است (یعنی عقل می‌تواند ماهیت را بی‌نگاه به وجود تعقل کند؛ نه عین ماهیت است و نه جزء آن). <strong>۳ دلیل عروض:</strong> ① جواز سلب وجود از ماهیت، ② نیاز اتصافش به دلیل، ③ تساوی نسبت ماهیت به وجود و عدم.</p>
+            <p style="margin-top:0.35rem;">این مغایرت صرفاً عقلی است و با اتحاد خارجی و ذهنی منافات ندارد ← از اینجاست که گفته‌اند: <span class="ar-inline">الماهيات أنحاء الوجود</span> و <span class="ar-inline">الماهيات حدود الوجود</span> (یا به تعبیر سبزواری: حکایات الوجودات). هر ماهیتی حدّی است که وجودش از آن فراتر نمی‌رود و مستلزم <strong>سلب‌هایی به تعداد سایر ماهیات</strong> است (انسان یعنی نه اسب، نه درخت، نه سنگ...).</p>
+          </div>
+
+          <!-- Branch 7 -->
+          <div class="mini-card branch-card" data-bcat="epist" style="grid-column: 1 / -1;">
+            <h4><span>فرع ۷: مسأله «نفس‌الامر» و دو توسّع اضطراری عقل</span><span class="tag tag-gold">فوق‌العاده امتحانی</span></h4>
+            <p style="margin-bottom:0.55rem;">ثبوت هر چیز نهایتاً به وجودِ خارجیِ طاردِ عدم برمی‌گردد؛ اما تصدیقاتِ صادق سه ظرف دارند:</p>
+            <div class="sub-grid" style="margin-top:0.3rem; margin-bottom:0.65rem;">
+              <div style="background:var(--bg-subtle); padding:0.6rem; border-radius:8px; border:1px solid var(--border-hairline);">
+                <strong>۱. مطابق در خارج:</strong> <span class="ar-inline">الإنسان موجود، الإنسان كاتب</span>
+              </div>
+              <div style="background:var(--bg-subtle); padding:0.6rem; border-radius:8px; border:1px solid var(--border-hairline);">
+                <strong>۲. مطابق در ذهن:</strong> <span class="ar-inline">الإنسان نوع، الحيوان جنس</span>
+              </div>
+              <div style="background:var(--bg-subtle); padding:0.6rem; border-radius:8px; border:1px solid var(--border-hairline);">
+                <strong>۳. مطابق فقط در نفس‌الامر (نه خارج، نه ذهن):</strong> <span class="ar-inline">عدمُ العلّة علّةٌ لعدم المعلول، العدم باطل الذات</span>
+              </div>
+            </div>
+            <p style="margin-bottom:0.5rem;"><strong>حل علامه (دو توسّع اضطراری عقل):</strong> ① <em>توسّع اضطراری اول:</em> اصیل فقط وجود است، اما چون ماهیات ظهورات وجود برای ذهن‌اند، عقل به ناچار وجود و ثبوت را بر ماهیت و احکامش نیز حمل می‌کند؛ ② <em>توسّع اضطراری دوم:</em> عقل به ناچار «مطلق ثبوت و تحقق» را بر هر مفهومی که به تبع وجود و ماهیت ناگزیر از اعتبار آن است (مانند عدم، قوه و فعل) حمل و به احکام آن تصدیق می‌کند. ظرفِ این مطلق ثبوت، <strong>نفس‌الامر</strong> است (اعم از خارج، ذهن و لوازم عقلیِ متقرر به تقرر ماهیات).</p>
+            <p class="full-only"><strong>ردّ دو دیدگاه معروف در نفس‌الامر:</strong> الف) <strong>خواجه نصیر طوسی</strong> (نفس‌الامر = <span class="ar-inline">عالم الأمر / العقل الكلّي</span> که صور همه معقولات در آن است) ← <em>اشکال علامه:</em> سخن به همان صور معقولِ در عقل کلّی منتقل می‌شود که خودشان نیازمند مطابقی ورای خویش‌اند! ب) <strong>علاءالدین قوشچی</strong> (نفس‌الامر = <span class="ar-inline">نفس الشيء</span> از باب وضع ظاهر جای ضمیر) ← <em>اشکال علامه:</em> آنچه نه در خارج مطابق دارد و نه در ذهن، اصلاً «نفسیت» ندارد تا مطابقِ خودش باشد!</p>
+          </div>
+
+          <!-- Branch 8 -->
+          <div class="mini-card branch-card" data-bcat="dhat">
+            <h4><span>فرع ۸: مساوقت شیئیت با وجود و ردّ معتزله</span><span class="tag tag-emerald">ذات وجود</span></h4>
+            <p><span class="ar-inline">الشيئية مساوقة للوجود</span>؛ پس معدوم از حیث معدومیت، شیء نیست. <strong>دیدگاه معتزله:</strong> برای ماهیت ممکنِ معدوم قائل به «شیئیت و ثبوت در عدم» شدند و بین وجود و عدم واسطه‌ای به نام <span class="ar-inline">حال</span> نهادند (صفتِ موجود که نه موجود است و نه معدوم؛ مانند <span class="ar-inline">ضاحكیة</span> و <span class="ar-inline">كاتبیة</span> برای انسان)، گرچه بین «نفی و اثبات» واسطه را منکر شدند (منفی = محال؛ ثابت = واجب، ممکن موجود، ممکن معدوم، حال). <strong>پاسخ علامه:</strong> صریح عقل آن را رد می‌کند و بیشتر شبیه بازی با اصطلاح است تا نظر علمی.</p>
+          </div>
+
+          <!-- Branch 9 -->
+          <div class="mini-card branch-card" data-bcat="dhat">
+            <h4><span>فرع ۹: بی‌علّتی حقیقت وجود و نبود برهان لمّی در فلسفه</span><span class="tag tag-emerald">ذات وجود</span></h4>
+            <p>حقیقت وجود <span class="ar-inline">بما هي حقيقة الوجود</span> هیچ سببِ تام یا ناقصی ورای خود ندارد (چون ورای آن بطلان محض است). البته توقف برخی مراتب بر مراتب دیگر (توقف ممکن بر واجب و معلول بر علت) بی‌اشکال است. <strong>نتیجه:</strong> در فلسفه الهیِ باحث از احکام «موجود بما هو موجود»، مجرایی برای <strong>برهان لمّی</strong> نیست. <span class="full-only">(نکته حاشیه محقق کتاب: در بخش الهیات بالمعنی الاخص که افعال الهی از صفات عین ذات اثبات می‌شود، برهان لمّی جریان دارد.)</span></p>
+          </div>
+
+          <!-- Branch 10 -->
+          <div class="mini-card branch-card" data-bcat="epist" style="grid-column: 1 / -1;">
+            <h4><span>فرع ۱۰: خارجیتِ وجود، امتناع حلول در ذهن و ۳ نتیجه کلیدی</span><span class="tag tag-gold">معرفت‌شناسی وجود</span></h4>
+            <p>حقیقت وجود عینِ حیثیت ترتب آثار (= عین خارجیت) است؛ پس محال است در ذهن حلول کند و بی‌اثر شود (<span class="ar-inline">انقلاب محال</span>). اما «وجود ذهنی» از آن جهت که طارد عدم از خودش است، در نفس خود <strong>وجود خارجیِ دارای اثر</strong> است و تنها <em>به قیاس به مصداق خارجی‌اش</em> ذهنی و بی‌اثر شمرده می‌شود.</p>
+            <ul class="clean-list" style="margin-top:0.45rem;">
+              <li><strong>نتیجه الف:</strong> حقیقت وجود، <strong>صورت عقلی/ذهنی ندارد</strong> (برخلاف ماهیات خارجی).</li>
+              <li><strong>نتیجه ب:</strong> نسبت <em>مفهوم وجود</em> به وجودات خارجی، مانند نسبت <em>ماهیت کلّی به افرادش</em> نیست.</li>
+              <li><strong>نتیجه ج (ضابطه ماهیت بودن):</strong> یک مفهوم تنها زمانی «ماهیت» است که فردی خارجی داشته باشد که قوام‌بخش آن باشد و آثارش بر آن مترتب گردد.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Layer 4 -->
+      <div class="layer-box layer-trap">
+        <div class="layer-head">
+          <span class="layer-title">۴. دام‌های امتحانی فصل دوم</span>
+          <span class="tag tag-rose">نقاط ریزِ سؤال‌خیز</span>
+        </div>
+        <ul class="clean-list">
+          <li><strong>دام ۱ (ملاک وجوب بالذات):</strong> اگر پرسیدند چرا موجود بالذات بودن وجود ممکن باعث واجب‌الوجود شدن آن نمی‌شود، فقط نگویید «چون ممکن است»؛ کلیدواژه اصلی متن را بیاورید: <strong>ملاک وجوب بالذات «مقتضای ذات بودنِ وجود بلاافتقار الی الغیر» است، نه «عین ذات بودن وجود»</strong>، و وجود ممکن مثل معنای حرفی است.</li>
+          <li><strong>دام ۲ (لازم ماهیت در فرع ۱):</strong> به نقل علامه از <em>دوانی</em>، «لازم ماهیت» (مثل زوجیت اربعه) در واقع <strong>لازم الوجودین</strong> (خارجی و ذهنی) است، چون ماهیت بی‌وجود هیچ ندارد.</li>
+          <li><strong>دام ۳ (نقد طوسی و قوشچی در فرع ۷):</strong> اشکال علامه به «عالم الامر» خواجه، <em>نقل کلام</em> به صور عقلی همان عقل کلّی است؛ و اشکال به «نفس الشیء» قوشچی، <em>نبودِ نفسیت</em> در اموری است که نه مطابق خارجی دارند و نه ذهنی.</li>
+          <li><strong>دام ۴ (وجود ذهنی در فرع ۱۰):</strong> وجود ذهنی فی‌نفسه وجودی <em>خارجی و دارای اثر</em> است؛ فقط <em>بقیاس به مصداق خارجی</em> «ذهنی» نامیده می‌شود.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- ==================== CHAPTER 3 ==================== -->
+    <article class="glass-card chapter-card searchable-block" id="ch3" data-chapter="3">
+      <div class="chapter-head">
+        <div>
+          <div class="chapter-kicker">فصل سوم از پنج فصل</div>
+          <h2 class="chapter-title">تشکیک حقیقت وجود و امور شش‌گانه</h2>
+          <div class="chapter-ar-title">الفصل الثالث: في أنّ الوجودَ حقيقةٌ مشكّكة</div>
+        </div>
+        <div class="chapter-actions">
+          <label class="mastery-label" data-mastery-wrap="ch3">
+            <input type="checkbox" class="mastery-check" data-key="ch3" />
+            <span>مسلط شدم</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Layer 1 -->
+      <div class="layer-box layer-claim">
+        <div class="layer-head">
+          <span class="layer-title">۱. دو نوع کثرت و محل دقیق نزاع</span>
+          <span class="tag tag-cyan">فهلویون و ملاصدرا در برابر مشائیان</span>
+        </div>
+        <p style="margin-bottom:0.5rem;">
+          هویت‌های عینی خارجی به دو جهت متصف به کثرت می‌شوند:
+        </p>
+        <ul class="clean-list" style="margin-bottom:0.65rem;">
+          <li><strong>کثرت ماهوی (انسان، اسب، درخت):</strong> در فصل دوم ثابت شد که این کثرت <span class="ar-inline">بعرض الوجود</span> در خارج موجود است و وجود <span class="ar-inline">بعرض الماهية</span> بدان متصف می‌شود.</li>
+          <li><strong>کثرت وجودی (بالفعل و بالقوه، واحد و کثیر، حادث و قدیم، ممکن و واجب):</strong> این انقسامات به خودِ وجود طاری می‌شوند. از آنجا که وجود <em>بسیط</em> است و <em>غیری</em> ندارد، این کثرت <strong>مقوّم خودِ وجود</strong> است (نه جزء آن و نه خارج از آن).</li>
+        </ul>
+        <p>
+          <strong>سؤال محوری:</strong> آیا این کثرتِ درونیِ وجود، به یک «جهت وحدت» برمی‌گردد تا وجود یک <strong>حقیقتِ واحدِ کثیر (مشکّک و ذومراتب)</strong> باشد که <span class="ar-inline">ما به الامتياز عين ما به الاشتراك</span> است (قول <strong>فهلویون، ملاصدرا و علامه</strong>)، یا هیچ جهت وحدتی ندارد و وجودها <span class="ar-inline">حقائق متباينة بتمام الذات</span> هستند (قول <strong>مشائیان</strong>)؟
+        </p>
+      </div>
+
+      <!-- Layer 2: Proof & Light Analogy -->
+      <div class="layer-box layer-proof">
+        <div class="layer-head">
+          <span class="layer-title">۲. برهان تشکیک و تمثیل نور</span>
+          <span class="tag tag-emerald">استحاله انتزاع واحد از کثیر بما هو کثیر</span>
+        </div>
+        <div class="step-chain">
+          <div class="step-item">
+            <span class="step-num">۱</span>
+            <div><strong>برهان علامه:</strong> ما از تمام مراتب و مصادیق وجود، <strong>یک مفهوم واحد و بدیهی</strong> («وجود عام») انتزاع می‌کنیم (ثابت‌شده در فصل ۱).</div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">۲</span>
+            <div><strong>کبرای عقلی:</strong> محال است یک مفهوم واحد از مصادیق کثیر <em>بما هی کثیرة</em> (بدون بازگشت به نوعی وحدت حقیقی) انتزاع شود.</div>
+          </div>
+          <div class="step-item">
+            <span class="step-num">۳</span>
+            <div><strong>نتیجه:</strong> حقیقت وجود <strong>واحد در عین کثرت و کثیر در عین وحدت</strong> است؛ یعنی حقیقتی مشکّک با مراتب مختلف به <span class="ar-inline">الشدة والضعف، التقدم والتأخر، العلو والدنو</span> و مانند آن.</div>
+          </div>
+        </div>
+        <p class="full-only" style="margin-top:0.65rem; font-size:0.89rem; color:var(--text-secondary);">
+          <strong>تمثیل نور (به فهم ساذج / عرفی):</strong> نور قوی، متوسط و ضعیف یک حقیقتِ واحدِ بسیط‌اند؛ مرتبه قوی چیزی زائد بر نوریت ندارد، و مرتبه ضعیف نه چیزی از حقیقت نور کم دارد و نه با ظلمت (= عدم نور) مخلوط شده است. هر مرتبه، همان نورِ مشترک است که با عینِ ذاتِ نوریِ خود از مرتبه دیگر ممتاز می‌شود.
+        </p>
+        <div class="arabic-wrap">
+          <button type="button" class="btn btn-gold arabic-toggle-btn">📜 نمایش متن عربی برهان و تمثیل نور</button>
+          <div class="arabic-quote">
+            «الحقّ أنّها حقيقةٌ واحدةٌ في عين أنّها كثيرةٌ، لأنّا ننتزعُ من جميعِ مراتبها ومصاديقها مفهومَ الوجودِ العامّ الواحدِ البديهيّ، ومن الممتنعِ انتزاعُ مفهومٍ واحدٍ من مصاديقَ كثيرةٍ بما هي كثيرةٌ غيرُ راجعةٍ إلى وحدةٍ ما... فالنورُ حقيقةٌ واحدةٌ بسيطةٌ متكثّرةٌ في عين وحدتها ومتوحّدةٌ في عين كثرتها.»
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Tashkik Light-Ladder -->
+      <div class="interactive-panel">
+        <div class="interactive-head">
+          <strong style="font-size:0.9rem; color:var(--accent-gold);">✨ شبیه‌ساز نردبان تشکیک و امور شش‌گانه (روی هر مرتبه کلیک کنید)</strong>
+          <span class="tag tag-gold">اطلاق/تقیید · سعه/ضیق · حاشیتان</span>
+        </div>
+        <div class="tashkik-grid">
+          <div class="ladder-rungs" id="tashkikRungs">
+            <button type="button" class="rung-btn active" data-rung="top">
+              <span>۱. أعلی المراتب (صِرافت)</span>
+              <span class="rung-meter" style="width:66px; opacity:1;"></span>
+            </button>
+            <button type="button" class="rung-btn" data-rung="high">
+              <span>۲. مرتبه‌ی شدید (عالی)</span>
+              <span class="rung-meter" style="width:50px; opacity:0.82;"></span>
+            </button>
+            <button type="button" class="rung-btn" data-rung="mid">
+              <span>۳. مرتبه‌ی متوسط</span>
+              <span class="rung-meter" style="width:36px; opacity:0.62;"></span>
+            </button>
+            <button type="button" class="rung-btn" data-rung="low">
+              <span>۴. مرتبه‌ی ضعیف</span>
+              <span class="rung-meter" style="width:22px; opacity:0.42;"></span>
+            </button>
+            <button type="button" class="rung-btn" data-rung="bottom">
+              <span>۵. أدنی المراتب (حاشیه نازله)</span>
+              <span class="rung-meter" style="width:10px; opacity:0.25;"></span>
+            </button>
+          </div>
+          <div class="tashkik-detail" id="tashkikDetail">
+            <h4 style="color:var(--accent-gold); font-size:0.96rem;">أعلی المراتب — حاشیه‌ی عالیه و صرافتِ محض</h4>
+            <p><strong>اطلاق و تقیید:</strong> مطلقِ بی‌حد و بی‌نهایت است؛ هیچ مرتبه‌ای فوق آن نیست و تنها حدّش این است که <span class="ar-inline">لا حدّ له</span>.</p>
+            <p><strong>نکته زرّین تعلیقه خود علامه:</strong> از آنجا که «حد» به معنای <em>سلب</em> است، نفی حد می‌شود <strong>سلبِ سلب = ایجاب</strong>؛ پس به «محوضت وجود» یعنی <strong>صرافت</strong> برمی‌گردد.</p>
+            <p><strong>سعه و ضیق:</strong> نهایتِ سعه‌ی وجودی؛ مشتمل بر تمام کمالات وجودی بدون هیچ تحدید.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 Corollaries -->
+      <div class="layer-box layer-proof">
+        <div class="layer-head">
+          <span class="layer-title">امور شش‌گانه‌ی متفرع بر تشکیک وجود (الأمور الستة)</span>
+          <span class="tag tag-emerald">تمامی ۶ امر به ترتیب متن</span>
+        </div>
+        <div class="sub-grid">
+          <div class="mini-card">
+            <h4><span>امر ۱: تمایز بالذات و نسبت عقلی به کثرت/وحدت</span></h4>
+            <p>تمایز هر مرتبه از مرتبه دیگر به عینِ ذات بسیط آن است (<span class="ar-inline">ما به الاشتراك عین ما به الامتیاز</span>)؛ با این حال مانعی ندارد عقل در تحلیل، تمایز وجودی را به <em>جهت کثرت</em> و سنخیت و اشتراک را به <em>جهت وحدت</em> نسبت دهد.</p>
+          </div>
+          <div class="mini-card">
+            <h4><span>امر ۲: اطلاق و تقییدِ نسبی تا دو نهایت</span></h4>
+            <p>مرتبه ضعیف برخی کمالات شدید را ندارد، اما شدید تمام کمالات ضعیف را واجد است؛ پس ضعیف نسبت به شدید <em>مقید/محدود</em> و شدید نسبت به ضعیف <em>مطلق</em> است (و شدید خود نسبت به مافوقش محدود است). در صعود به <strong>أعلی المراتب</strong> (مطلقِ بی‌حد = صرافت) و در نزول به مرتبه‌ای می‌رسیم که فعلیتش جز <span class="ar-inline">فعلیة أن لا فعلیة لها</span> نیست (هیولای اولی).</p>
+          </div>
+          <div class="mini-card">
+            <h4><span>امر ۳: حدود عدمی ناشی از ضیق تعبیر + نوع جدید بساطت و ترکیب</span></h4>
+            <p>نسبت دادنِ حدودِ عدمی و فقدان به مراتب بسیط و اصیل وجود، صرفاً از <span class="ar-inline">ضيق التعبير</span> است؛ وگرنه عدم (نقیض وجود) محال است در وجود تخلل یابد. با این حال، همین راه یافتنِ تحدیدات عدمی در مراتب نازل و نبودنِ آن در صرافت، <strong>نوعی جدید از بساطت و ترکیب در وجود</strong> است، غیر از ترکیب از اجزای <em>خارجی، عقلی یا وهمی</em>.</p>
+          </div>
+          <div class="mini-card">
+            <h4><span>امر ۴: قانون معکوس نزول و عروج</span></h4>
+            <p>هرچه مرتبه تنزّل یابد، حدودش <strong>بیشتر</strong> و وجودش <strong>تنگ‌تر (ضَیّق)</strong> می‌شود؛ و هرچه عروج کند، حدودش <strong>کمتر</strong> و وجودش <strong>وسیع‌تر</strong> می‌گردد تا به اعلی المراتب برسد. <span class="full-only">(تعلیقه علامه: مراد از سعه و ضیق وجود، اشتمال مرتبه بر کمالِ بیشتر یا کمتر است.)</span></p>
+          </div>
+          <div class="mini-card">
+            <h4><span>امر ۵: دو حاشیه برای وجود</span></h4>
+            <p>مقتضای تشکیک وجود آن است که وجود از حیث شدت و ضعف دارای <strong>دو حاشیه</strong> (<span class="ar-inline">حاشيتين</span>) باشد: حاشیه‌ی عالیه (صرافت و فعلیت محض) و حاشیه‌ی نازله (قوّه محض).</p>
+          </div>
+          <div class="mini-card">
+            <h4><span>امر ۶: سه‌گونه تخصص وجود</span></h4>
+            <p>وجود به سبب سعه و انبساطش، سه نوع تخصص می‌یابد: ① تخصص به <strong>حقیقت عینی بسیط خودش</strong> (بالذات)؛ ② تخصص به <strong>مرتبه‌ای از مراتب بسیطش</strong> (بالذات)؛ ③ تخصص به <strong>ماهیات منبعث و محدِّد آن</strong> (بالعرض، به عرضِ ماهیات).</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Layer 3: 8 Historical Views Table -->
+      <div class="layer-box layer-debate full-only">
+        <div class="layer-head">
+          <span class="layer-title">۳. نقشه‌ی جامع اقوال هشت‌گانه در حقیقت وجود (از تعلیقه متن)</span>
+          <span class="tag tag-gold">مرور سریع تاریخ فلسفه و کلام</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>دیدگاه</th>
+                <th>صاحب قول</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>۱</td><td>اشتراک لفظی مطلق در واجب و ممکنات</td><td>اشاعره</td></tr>
+              <tr><td>۲</td><td>اشتراک لفظی بین واجب و ممکن؛ معنوی بین ممکنات</td><td>جمعی از متأخرین (کَشّی)</td></tr>
+              <tr><td>۳</td><td>اشتراک معنوی بی‌فرد حقیقی؛ تکثر فقط به «حِصَص» (وجودات مضاف به ماهیات)</td><td>جمعی از متکلمان</td></tr>
+              <tr><td>۴</td><td>اشتراک معنوی؛ فقط واجب موجود خارجی است و بقیه امور خارجیِ غیرقائم‌بذات‌اند</td><td>سید شریف و محقق لاهیجی</td></tr>
+              <tr><td>۵</td><td>یک فرد حقیقی ورای حصص (= واجب) و ممکنات فقط حصص دارند (وجود واحد و موجود کثیر)</td><td>محقق دوانی (ذوق التأله)</td></tr>
+              <tr><td>۶</td><td>افراد متعدد اصیل، ولی حقایق بسیطِ متباین بتمام الذات (فقط مشترک در مفهوم)</td><td>مشائیان</td></tr>
+              <tr><td>۷</td><td>در حقیقت فقط یک موجود (= حق تعالی) هست و بقیه شؤون و اطوار اویند (وحدت شخصی)</td><td>صوفیه / عرفا</td></tr>
+              <tr><td>۸</td><td>افراد متعدد اصیل در عین اینکه یک حقیقت واحدِ مشکّکِ ذومراتب‌اند</td><td>فهلویون، ملاصدرا و علامه (مختار)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Layer 4 -->
+      <div class="layer-box layer-trap">
+        <div class="layer-head">
+          <span class="layer-title">۴. دام‌های امتحانی فصل سوم</span>
+          <span class="tag tag-rose">دقیق‌ترین نکات تستی</span>
+        </div>
+        <ul class="clean-list">
+          <li><strong>دام ۱ (نوع جدید بساطت و ترکیب در امر ۳):</strong> در کنار ترکیب‌های معروف (خارجی، عقلی، وهمی)، علامه ترکیبِ <em>وجدان و فقدان</em> در مراتب محدود و <em>صرافتِ</em> اعلی المراتب را نوع چهارم (جدیدی) از ترکیب و بساطت می‌داند.</li>
+          <li><strong>دام ۲ (تخصص بالذات vs بالعرض در امر ۶):</strong> از سه تخصصِ وجود، <strong>دو قسم اول</strong> (تخصص به حقیقت عینی + تخصص به مرتبه) <em>بالذات</em> و فقط <strong>قسم سوم</strong> (تخصص به ماهیات) <em>بالعرض</em> است.</li>
+          <li><strong>دام ۳ (تفسیر لا حدّ له):</strong> «محدود بودنِ اعلی المراتب به اینکه حد ندارد» به معنای محدودیت نیست؛ زیرا حد = سلب است، و سلبِ سلب = ایجاب و صرافت است.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- ==================== CHAPTER 4 ==================== -->
+    <article class="glass-card chapter-card searchable-block" id="ch4" data-chapter="4">
+      <div class="chapter-head">
+        <div>
+          <div class="chapter-kicker">فصل چهارم از پنج فصل</div>
+          <h2 class="chapter-title">احکام عدم، عدم‌العدم و حل شبهات تناقض</h2>
+          <div class="chapter-ar-title">الفصل الرابع: في شطرٍ من أحكامِ العدم</div>
+        </div>
+        <div class="chapter-actions">
+          <label class="mastery-label" data-mastery-wrap="ch4">
+            <input type="checkbox" class="mastery-check" data-key="ch4" />
+            <span>مسلط شدم</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Layer 1 -->
+      <div class="layer-box layer-claim">
+        <div class="layer-head">
+          <span class="layer-title">۱. اصل بنیادین فصل: عدم = محض هلاک و بطلان</span>
+          <span class="tag tag-cyan">مبتنی بر فرع ۸ فصل دوم</span>
+        </div>
+        <p>
+          چون شیئیت مساوق وجود است، عدم هیچ شیئیتی ندارد (<span class="ar-inline">محضُ الهلاك والبطلان</span>). از این اصل، دو حکم پایه و دو شبهه معروف پدید می‌آید:
+        </p>
+        <ul class="clean-list" style="margin-top:0.45rem;">
+          <li><strong>حکم ۱ (نفی تمایز در عدم مطلق):</strong> تمایز میان دو چیز از سه راه بیرون نیست: الف) به <em>تمام ذات</em> (دو نوع تحت دو مقوله)؛ ب) به <em>بعض ذات</em> (دو نوع تحت یک مقوله)؛ ج) به <em>عوارض ذات</em> (دو فرد از یک نوع). عدم هیچ ذاتی ندارد ← پس <strong>در عدم مطلق تمایزی نیست</strong> (برخلاف <em>محقق طوسی</em> که به تمایز اعدام قائل شد).</li>
+          <li><strong>حکم ۲ (استثنای عدم مضاف و مقیّد + مجاز در علیّت عدم):</strong> وقتی عدم به وجودی اضافه شود (<span class="ar-inline">عدم مضاف</span>: مثل نابینایی = عدم بصر در برابر ناشنوایی = عدم سمع، یا عدم زید در برابر عدم عمرو) یا به قیدی مقیّد شود (<span class="ar-inline">عدم مقیّد</span>: عدم ذاتی، زمانی، ازلی)، به اعتبارِ آن مضاف‌الیه یا قید، در ذهن حظّی از تمایز می‌یابد. بر همین اساس، گفتار <span class="ar-inline">عدم العلة علة لعدم المعلول</span> نوعی <strong>تجوّز (مجاز)</strong> است که حقیقتش اشاره به توقفِ میان دو وجود (علت و معلول) است.</li>
+        </ul>
+      </div>
+
+      <!-- Layer 2 & 3: Interactive Paradox Resolvers -->
+      <div class="layer-box layer-debate">
+        <div class="layer-head">
+          <span class="layer-title">۲. حل شبهه «عدمُ العدم» و ۴ شبهه‌ی معروف تناقض (حمل أوّلی در برابر حمل شایع)</span>
+          <span class="tag tag-gold">ملاصدرا · کاتبی · ابن‌سینا</span>
+        </div>
+
+        <!-- Adam al-Adam interactive toggle -->
+        <div class="interactive-panel">
+          <div class="interactive-head">
+            <strong style="font-size:0.88rem; color:var(--accent-emerald);">🧩 شبهه ۱: «عدمُ العدم» چطور هم نوعی از عدم است و هم نقیض آن؟ (پاسخ ملاصدرا)</strong>
+          </div>
+          <p style="font-size:0.86rem; color:var(--text-secondary); margin-bottom:0.65rem;">
+            <strong>صورت شبهه:</strong> «عدمِ عدم» عدمی مضاف به عدم است، پس <em>نوعی</em> از مطلق عدم است؛ از طرفی رافعِ عدمِ مضاف‌الیه است، پس <em>نقیض</em> آن است. نوعیت و تقابل تناقض هیچ‌گاه جمع نمی‌شوند!
+          </p>
+          <div class="tab-row no-print" id="adamTabs">
+            <button type="button" class="tab-btn active" data-adam="concept">حیثیت اول (مفهومی): چرا نوع است؟</button>
+            <button type="button" class="tab-btn" data-adam="ref">حیثیت دوم (رافع ثبوت مفروض): چرا نقیض است؟</button>
+          </div>
+          <div id="adamBox" style="font-size:0.87rem; color:var(--text-secondary); padding:0.7rem; background:var(--bg-subtle); border-radius:8px; border:1px solid var(--border-hairline);">
+            <strong>از حیث مفهومی:</strong> مفهوم «عدمِ عدم» مفهومی أخصّ از «مطلق عدم» است که مفهوم عدم در آن اخذ شده؛ پس از این جهت، <em>نوعی از عدم</em> است. (و در حیثیت دیگر که رافع ثبوتِ مفروضِ مضاف‌الیه است، نقیض آن است؛ پس با <strong>اختلاف جهت</strong>، تناقض دفع می‌شود.)
+          </div>
+        </div>
+
+        <!-- 4 Paradoxes Interactive Switcher -->
+        <div class="interactive-panel">
+          <div class="interactive-head">
+            <strong style="font-size:0.88rem; color:var(--accent-cyan);">⚖️ شبهه ۲: کاتبی بر «المعدوم المطلق لا یُخبر عنه» و سه قضیه‌ی مشابه (حل با تفکیک دو حمل)</strong>
+          </div>
+          <div class="tab-row no-print" id="paradoxTabs">
+            <button type="button" class="tab-btn active" data-px="p1">۱. المعدوم المطلق لا یُخبر عنه</button>
+            <button type="button" class="tab-btn" data-px="p2">۲. الجزئی جزئی</button>
+            <button type="button" class="tab-btn" data-px="p3">۳. اجتماع النقیضین ممتنع ⚠️</button>
+            <button type="button" class="tab-btn" data-px="p4">۴. اللاثابت فی الذهن</button>
+          </div>
+
+          <div id="paradoxView">
+            <p style="font-size:0.87rem; color:var(--text-secondary); margin-bottom:0.7rem;" id="pxDesc">
+              <strong>اشکال کاتبی (در حکمة العین) بر کلام ابن‌سینا:</strong> وقتی می‌گویید «از معدوم مطلق نمی‌توان خبر داد»، همین جمله خودش خبر دادن از معدوم مطلق است، پس قضیه خودش را نقض می‌کند!
+            </p>
+            <div class="dual-grid">
+              <div class="dual-box" style="border-color:var(--claim-border);">
+                <h5 style="color:var(--accent-cyan);" id="pxAwwaliTitle">به حمل أوّلی (نگاه به مفهوم)</h5>
+                <p style="font-size:0.86rem; color:var(--text-secondary);" id="pxAwwaliBody">مفهومِ «معدوم مطلق» چون ثبوتی ذهنی دارد، از آن خبر داده می‌شود به اینکه «از آن خبر داده نمی‌شود».</p>
+              </div>
+              <div class="dual-box" style="border-color:var(--proof-border);">
+                <h5 style="color:var(--accent-emerald);" id="pxShayeTitle">به حمل شایع صناعی (نگاه به مصداق)</h5>
+                <p style="font-size:0.86rem; color:var(--text-secondary);" id="pxShayeBody">مصداقِ معدوم مطلق (که بطلان محض در واقع است) حقیقتاً هیچ خبری از آن داده نمی‌شود.</p>
+              </div>
+            </div>
+            <div id="pxAlert" style="display:none; margin-top:0.7rem; padding:0.75rem; border-radius:8px; background:var(--trap-bg); border:1px solid var(--trap-border); font-size:0.84rem; color:var(--text-primary);"></div>
+          </div>
+
+          <!-- Static summary table for print & rapid scan -->
+          <div class="table-wrap full-only" style="margin-top:0.9rem;">
+            <table>
+              <thead>
+                <tr>
+                  <th>قضیه‌ی موهِم تناقض</th>
+                  <th>به حمل أوّلی (مفهومی)</th>
+                  <th>به حمل شایع (مصداقی/وجود ذهنی)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>المعدوم المطلق لا یُخبر عنه</strong></td>
+                  <td>از مفهومش خبر داده می‌شود (به اینکه لا یُخبر عنه)</td>
+                  <td>از مصداقش (بطلان محض) خبر داده نمی‌شود</td>
+                </tr>
+                <tr>
+                  <td><strong>الجزئی جزئی</strong></td>
+                  <td>جزئی است (مفهومِ جزئی، عین جزئی است)</td>
+                  <td>کلّی است (بر افرادِ جزئیِ کثیر صدق می‌کند)</td>
+                </tr>
+                <tr>
+                  <td><strong>اجتماع النقیضین ممتنع</strong></td>
+                  <td><em>در متن چاپی ص ۳۲:</em> ممکن (!) — <strong>دقت منطقی/مرحله ۳:</strong> ممتنع (مفهوماً محال)</td>
+                  <td><em>در متن چاپی ص ۳۲:</em> ممتنع (!) — <strong>دقت منطقی/مرحله ۳:</strong> ممکن و موجود به وجود ذهنی (کیف نفسانی)</td>
+                </tr>
+                <tr>
+                  <td><strong>اللاثابت فی الذهن</strong></td>
+                  <td>لاثابت فی الذهن است</td>
+                  <td>ثابت در ذهن است (چون معقول و موجود به وجود ذهنی است)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="arabic-wrap">
+          <button type="button" class="btn btn-gold arabic-toggle-btn">📜 نمایش متن عربی حل شبهه کاتبی</button>
+          <div class="arabic-quote">
+            «المعدومُ المطلقُ بما أنّه بطلانٌ محضٌ في الواقع لا خبرَ عنه، وبما أنّ لمفهومِه ثبوتاً ما ذهنيّاً يُخبرُ عنه بأنّه لا يُخبرُ عنه، فالجهتان مختلفتان. وبتعبيرٍ آخر: المعدومُ المطلقُ بالحملِ الشائع لا يُخبر عنه، وبالحملِ الأوّليّ يُخبر عنه بأنّه لا يُخبر عنه.»
+          </div>
+        </div>
+      </div>
+
+      <!-- Layer 4 -->
+      <div class="layer-box layer-trap">
+        <div class="layer-head">
+          <span class="layer-title">۴. دام‌های امتحانی فصل چهارم (هشدار حیاتی!)</span>
+          <span class="tag tag-rose">مهم‌ترین نکته‌ی چالشی کتاب</span>
+        </div>
+        <ul class="clean-list">
+          <li><strong>دام ۱ (لغزش مشهور متن چاپی در «اجتماع النقیضین»):</strong> در متن چاپی فصل چهارم (ص ۳۲ چاپ زارعی) عبارت <span class="ar-inline">«واجتماع النقيضين ممكنٌ بالحمل الأوّلي، ممتنعٌ بالحمل الشائع»</span> آمده که در میان اساتید نهایة الحکمة به عنوان <strong>سبق قلم / جابه‌جاییِ</strong> عبارت شناخته می‌شود؛ زیرا خودِ علامه در مرحله سوم (بحث شریک الباری) و طبق قاعده منطقی تصریح می‌کند که محال (مانند اجتماع نقیضین) <strong>به حمل أوّلی «ممتنع»</strong> است و <strong>به حمل شایع «ممکن و کیف نفسانیِ موجود در ذهن»</strong> است! در امتحان هر دو را دقیق توضیح دهید تا برتری علمی شما کاملاً روشن باشد.</li>
+          <li><strong>دام ۲ (جایگاه دو حمل در «معدوم مطلق»):</strong> دقت کنید که در «معدوم مطلق»، علامه در اینجا «لا یُخبر عنه» را به <em>حمل شایع</em> (مصداق واقعی = بطلان محض) و «یُخبر عنه» را به <em>حمل أوّلی</em> (مفهومِ دارای ثبوت ذهنی) نسبت داده است (برخلاف تعبیر برخی شروح منظومه که جهتش را برعکس تقریر می‌کنند) — حتماً طبق متن نهایه بنویسید.</li>
+          <li><strong>دام ۳ (علّیت عدم):</strong> چرا جمله «عدم العلة علة لعدم المعلول» صادق است در حالی که عدم هیچ اثری ندارد؟ جواب دقیق متن: <strong>نوعی تجوّز (مجاز)</strong> برای اشاره به توقف وجودِ معلول بر وجودِ علت است.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- ==================== CHAPTER 5 ==================== -->
+    <article class="glass-card chapter-card searchable-block" id="ch5" data-chapter="5">
+      <div class="chapter-head">
+        <div>
+          <div class="chapter-kicker">فصل پنجم از پنج فصل · پایان مرحله اول</div>
+          <h2 class="chapter-title">عدم تکرار در وجود و امتناع اعاده‌ی معدوم</h2>
+          <div class="chapter-ar-title">الفصل الخامس: في أنّه لا تكرّرَ في الوجود</div>
+        </div>
+        <div class="chapter-actions">
+          <label class="mastery-label" data-mastery-wrap="ch5">
+            <input type="checkbox" class="mastery-check" data-key="ch5" />
+            <span>مسلط شدم</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Layer 1 -->
+      <div class="layer-box layer-claim">
+        <div class="layer-head">
+          <span class="layer-title">۱. مدعا و دو برهان کوتاه آغازین</span>
+          <span class="tag tag-cyan">لا تکرارَ فی التجلّی</span>
+        </div>
+        <p style="margin-bottom:0.55rem;">
+          <strong>مدعا:</strong> محال است یک موجودِ واحد با بیش از یک وجود تحقق یابد — چه هم‌زمان (بدون تخلل عدم) و چه در دو زمان (با تخلل عدم = <span class="ar-inline">إعادة المعدوم بعينه</span>).
+        </p>
+        <div class="dual-grid">
+          <div class="dual-box" style="border-color:var(--proof-border);">
+            <h5 style="color:var(--accent-emerald);">برهان ۱: امتناع دو وجود برای یک موجود</h5>
+            <p style="font-size:0.86rem; color:var(--text-secondary);">هویت عینی هر موجود = وجود آن است (اصالت وجود)، و هویت عینی ذاتاً از صدق بر کثیرین ابا دارد (= <strong>تشخص بالذات</strong>). اگر یک موجود دو وجود داشته باشد، یک هویتِ واحد در عین وحدت، کثیر خواهد بود (محال).</p>
+          </div>
+          <div class="dual-box" style="border-color:var(--claim-border);">
+            <h5 style="color:var(--accent-cyan);">برهان ۲: امتناع وجود دو مِثل از جمیع جهات</h5>
+            <p style="font-size:0.86rem; color:var(--text-secondary);">لازمه‌ی فرض «دوتا بودن» (اثنینیّت)، <em>تمایز</em> میان آن دو است؛ و لازمه‌ی «تماثل از جمیع جهات»، <em>عدم تمایز</em> است ← اجتماع نقیضین (محال).</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Layer 2: 2 Defenses Refuted + 4 Tanbihat -->
+      <div class="layer-box layer-proof">
+        <div class="layer-head">
+          <span class="layer-title">۲. ابطال دو توجیه برای تکرار با تخلل عدم + تنبیهات چهارگانه اعاده‌ی معدوم</span>
+          <span class="tag tag-emerald">تحلیل عمیق «إحاطه‌ی عدم» + تنبیهات شیخ‌الرئیس</span>
+        </div>
+
+        <div class="qa-block">
+          <div class="qa-q">توجیه اول: وجود دوم به این متمایز است که «مسبوق به عدمِ پس از وجود» است (پس اثنینیت درست می‌شود) و چون تمایزش به عدم است، به عینیت ضرر نمی‌زند!</div>
+          <div class="qa-a">
+            <strong>ردّ عمیق علامه:</strong> عدم بطلان محض است و هیچ تمایزی ندارد؛ این‌ها اعتبار عقلی به کمک <strong>وهم</strong> است. <strong>حقیقتِ احاطه‌ی عدم از قبل و بعد</strong> به یک شیء آن است که <em>وجودِ آن شیء به یک ظرف از ظروف واقع اختصاص دارد و از انبساط بر سایر ظروف قاصر است</em> — نه اینکه عدم، تقرّری واقعی داشته باشد و بیاید وجود را از جایش بیرون براند و خودش آنجا بنشیند (که این یعنی اصالت عدم و اجتماع نقیضین!). <strong>جمع‌بندی دوشقّی:</strong> تمایز وجود دوم یا <em>وهمی</em> است (پس تمایز حقیقی و اثنینیتی رخ نمی‌دهد)، یا <em>حقیقی</em> است (که بینونت می‌آورد و عینیت باطل می‌شود).
+          </div>
+        </div>
+
+        <div class="qa-block">
+          <div class="qa-q">توجیه دوم: چرا نشود فاعل (یا مبادی عالیه) «صورت علمی» آن شخص را نزد خود نگه دارد و پس از انعدام، دوباره دقیقاً همان را ایجاد کند تا عینیت به وسیله‌ی صورت علمی حفظ شود؟</div>
+          <div class="qa-a">
+            <strong>ردّ علامه:</strong> وجود دوم به هر نحو فرض شود، <strong>وجودٍ پس از وجود</strong> است؛ پس غیرّیت و بینونت آن با وجود اول به صرفِ «بعدیت»، ضروری است و <strong>عینیت و غیرّیت هرگز جمع نمی‌شوند</strong>.
+          </div>
+        </div>
+
+        <h4 style="font-size:0.94rem; color:var(--accent-emerald); margin:0.9rem 0 0.55rem;">تنبیهات چهارگانه بر امتناع اعاده‌ی معدوم (ابن‌سینا آن را بدیهی/ضروری می‌داند):</h4>
+        <div class="sub-grid">
+          <div class="mini-card">
+            <h4><span>تنبیه ۱: تخلل عدم بین شیء و خودش</span><span class="tag tag-emerald">تخلل عدم</span></h4>
+            <p>اگر موجودی در زمان اول معدوم شود و در زمان دوم بعینه بازگردد، <strong>عدم میان شیء و خودش</strong> فاصله افتاده است (وجود یک شیء در دو زمان با عدمِ متخلل) که محال است.</p>
+          </div>
+          <div class="mini-card">
+            <h4><span>تنبیه ۲: استلزام ایجاد مِثلِ هم‌زمان (ابتداءً)</span><span class="tag tag-emerald">حکم الأمثال</span></h4>
+            <p>شیءِ مُعاد بعینه و مِثلِ آن از جمیع وجوه، «مِثلان» هستند و <span class="ar-inline">حكمُ الأمثال فيما يجوز وما لا يجوز واحدٌ</span>؛ پس اگر اعاده جایز بود، ایجادِ مِثل هم‌زمانِ آن هم ابتداءً جایز بود — در حالی که اجتماع مثلین (دو چیزِ بی‌تمایز) محال است.</p>
+          </div>
+          <div class="mini-card">
+            <h4><span>تنبیه ۳: برگشتنِ مُعاد به مُبتدأ</span><span class="tag tag-emerald">قلبِ زمان</span></h4>
+            <p>فرض عینیت ایجاب می‌کند که مُعاد در ذات و تمام خصوصیاتِ مُشخِّص <strong>حتی زمان</strong> عینِ مبتدأ باشد؛ پس مُعاد می‌شود همان مبتدأ و حیثیت اعاده عینِ حیثیت ابتدا می‌گردد (خلفِ فرض).</p>
+          </div>
+          <div class="mini-card">
+            <h4><span>تنبیه ۴: بی‌تعیّنیِ عددِ عود (لاتناهی)</span><span class="tag tag-emerald">تعیّن عدد</span></h4>
+            <p>اگر اعاده جایز بود، تفاوتی میان عود اول، دوم، سوم... تا بی‌نهایت نبود (همچنان‌که فرقی میان مُعاد و مبتدأ نیست) و عددِ عود به حد معینی نمی‌ایستاد؛ در حالی که <strong>تعیّن عدد از لوازم وجودِ شیءِ متشخص</strong> است.</p>
+          </div>
+        </div>
+
+        <div class="arabic-wrap">
+          <button type="button" class="btn btn-gold arabic-toggle-btn">📜 نمایش متن عربی حقیقت «إحاطة العدم»</button>
+          <div class="arabic-quote">
+            «وحقيقةُ كونِ الشيءِ مسبوقَ الوجودِ بعدمٍ وملحوقَ الوجودِ به ـ وبالجملة إحاطةُ العدمِ به من قبلٍ ومن بعد ـ اختصاصُ وجودِه بظرفٍ من ظروفِ الواقعِ وقصورُه عن الانبساطِ على سائرِ الظروفِ من الأعيان... والحاصلُ أنّ تميّزَ الوجودِ الثاني تميّزٌ وهميّ لا يوجبُ تميّزاً حقيقيّاً، ولو أوجبَ ذلك أوجبَ البينونةَ بين الوجودين وبطلتِ العينيّة.»
+          </div>
+        </div>
+      </div>
+
+      <!-- Layer 3: Mutakallimun & Resurrection -->
+      <div class="layer-box layer-debate">
+        <div class="layer-head">
+          <span class="layer-title">۳. شبهه‌ی متکلمان درباره «معاد» و پاسخ خواجه نصیر و علامه</span>
+          <span class="tag tag-gold">اشاعره و معتزله در برابر حکما</span>
+        </div>
+        <p style="margin-bottom:0.65rem; font-size:0.89rem;">
+          جمعی از متکلمان (اشاعره و مشایخ معتزله، مانند صاحب مواقف و تفتازانی — برخلاف حکما و نیز ابوالحسین بصری و محمود خوارزمی و برخی کرّامیه) به گمان اینکه «معادِ شرایع» یعنی اعاده‌ی معدوم، به جواز آن قائل شدند و استدلال سه‌شقّی آوردند:
+        </p>
+
+        <div class="interactive-panel">
+          <div class="tab-row no-print" id="kalamTabs">
+            <button type="button" class="tab-btn active" data-kalam="dilemma">استدلال سه‌شقّی متکلمان</button>
+            <button type="button" class="tab-btn" data-kalam="reply">پاسخ دقیق خواجه نصیر و علامه</button>
+            <button type="button" class="tab-btn" data-kalam="maad">حقیقت حشر و معاد در شرایع</button>
+          </div>
+          <div id="kalamBox" style="font-size:0.88rem; color:var(--text-secondary);">
+            <strong>استدلال متکلمان:</strong> اگر اعاده‌ی معدوم محال باشد، منشأ امتناع یکی از سه چیز است: ① <em>خود ماهیت</em> آن، ② <em>لازمِ ماهیت</em> آن (در هر دو صورت، اصلاً نباید بار اول هم موجود می‌شد!)، ③ <em>عرضِ مفارق</em> از ماهیت (که با زوال آن عرض، امتناع هم زائل می‌شود و اعاده ممکن می‌گردد!).
+          </div>
+        </div>
+
+        <div class="full-only" style="margin-top:0.6rem; font-size:0.88rem; color:var(--text-secondary);">
+          <strong>پاسخ خواجه نصیر (تجرید) و علامه:</strong> حصر متکلمان ناقص است! منشأ امتناع، <strong>امری لازمِ «وجودِ» آن شیء است (پس از تحقق)، نه لازم «ماهیت» آن</strong> (<span class="ar-inline">لأمرٍ لازمٍ لوجوده لا لماهيّته</span>). و اما معاد و حشر در شرایع حقه، <span class="ar-inline">انتقالٌ من نشأةٍ إلى نشأةٍ أُخرى</span> است، نه ایجادِ دوباره پس از اعدامِ مطلق.
+        </div>
+      </div>
+
+      <!-- Layer 4 -->
+      <div class="layer-box layer-trap">
+        <div class="layer-head">
+          <span class="layer-title">۴. دام‌های امتحانی فصل پنجم</span>
+          <span class="tag tag-rose">نکات طلایی شب امتحان</span>
+        </div>
+        <ul class="clean-list">
+          <li><strong>دام ۱ (برهان vs تنبیه):</strong> چون ابن‌سینا امتناع اعاده معدوم را <em>ضروری (بدیهی)</em> می‌داند، حجت‌های چهارگانه در اصطلاح دقیق، <strong>«تنبیه»</strong> نامیده می‌شوند نه برهان به معنای اخص.</li>
+          <li><strong>دام ۲ (شق چهارمِ فراموش‌شده متکلمان):</strong> در پاسخ به متکلمان دقیق بنویسید: امتناع ناشی از <strong>لازمِ وجود</strong> (یا به تعبیر کشف المراد: لازمِ ماهیتِ معدوم <em>پس از وجود</em>) است، نه ماهیت، نه لازم ماهیت و نه عرض مفارق.</li>
+          <li><strong>دام ۳ (مخالفت درون‌کلامی):</strong> همه متکلمان قائل به جواز اعاده نبودند؛ در حاشیه متن تصریح شده که <em>ابوالحسین بصری، محمود خوارزمی (از معتزله) و برخی کرّامیه</em> نیز همراه حکما به امتناع اعاده قائل‌اند.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- ==================== INTERACTIVE EXAM QUIZ ==================== -->
+    <section class="glass-card quiz-section no-print" id="quiz">
+      <div class="chapter-head" style="margin-bottom:0.9rem;">
+        <div>
+          <div class="chapter-kicker">ارزیابی تسلط پیش از امتحان</div>
+          <h2 class="chapter-title">آزمونک ۱۲ سؤالی مرحله اول (طراحی‌شده از دام‌های متن)</h2>
+        </div>
+        <button type="button" class="btn" id="resetQuizBtn">🔄 شروع مجدد آزمون</button>
+      </div>
+
+      <div class="quiz-meta">
+        <span>پاسخ‌داده‌شده: <strong id="quizAnswered">۰</strong> از <strong>۱۲</strong></span>
+        <span>پاسخ درست: <strong id="quizScore" style="color:var(--accent-emerald);">۰</strong></span>
+        <span id="quizVerdict" style="color:var(--accent-gold); font-weight:600;">پاسخ هر سؤال را انتخاب کنید تا تحلیل دقیق متن نمایش داده شود.</span>
+      </div>
+
+      <div id="quizContainer"></div>
+    </section>
+
+    <footer class="footer-note">
+      تدوین‌شده بر اساس متن مصحّح <strong>نهایة الحکمة</strong> (علامه سید محمدحسین طباطبایی، تحقیق شیخ عباسعلی زارعی سبزواری، صفحات ۱۲ تا ۳۵) — آماده برای مطالعه تعاملی و خروجی چاپی A4 PDF.
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const STORAGE_PREFIX = 'nahayat_s1_v1_';
+
+      function safeGet(key, fallback) {
+        try {
+          const val = window.localStorage.getItem(STORAGE_PREFIX + key);
+          return val !== null ? val : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+
+      function safeSet(key, val) {
+        try {
+          window.localStorage.setItem(STORAGE_PREFIX + key, String(val));
+        } catch (e) {
+          // ignore storage block
+        }
+      }
+
+      function toFaNum(n) {
+        return String(n).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[Number(d)]);
+      }
+
+      // Toast helper
+      const toastEl = document.getElementById('toast');
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        if (toastTimer) window.clearTimeout(toastTimer);
+        toastTimer = window.setTimeout(() => {
+          toastEl.classList.remove('show');
+        }, 3800);
+      }
+
+      // 1. Theme toggle
+      const themeBtn = document.getElementById('themeBtn');
+      function applyTheme(theme) {
+        document.documentElement.setAttribute('data-theme', theme);
+        themeBtn.textContent = theme === 'dark' ? '☀️ حالت روشن' : '🌙 حالت تیره';
+        safeSet('theme', theme);
+      }
+      applyTheme(safeGet('theme', 'dark'));
+      themeBtn.addEventListener('click', () => {
+        const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        applyTheme(next);
+      });
+
+      // 2. Rapid Review Mode toggle
+      const modeBtn = document.getElementById('modeBtn');
+      const exitRapidBtn = document.getElementById('exitRapidBtn');
+      function applyMode(mode) {
+        document.documentElement.setAttribute('data-mode', mode);
+        modeBtn.classList.toggle('active', mode === 'rapid');
+        modeBtn.textContent = mode === 'rapid' ? '📖 بازگشت به حالت کامل' : '⚡ مرور سریع شب امتحان';
+        safeSet('mode', mode);
+      }
+      applyMode(safeGet('mode', 'full'));
+      modeBtn.addEventListener('click', () => {
+        const next = document.documentElement.getAttribute('data-mode') === 'full' ? 'rapid' : 'full';
+        applyMode(next);
+      });
+      exitRapidBtn.addEventListener('click', () => applyMode('full'));
+
+      // 3. Arabic text toggles (global & per-block)
+      const arabicAllBtn = document.getElementById('arabicAllBtn');
+      function setAllArabic(isOpen) {
+        document.documentElement.setAttribute('data-arabic', isOpen ? 'open' : 'closed');
+        arabicAllBtn.classList.toggle('active', isOpen);
+        arabicAllBtn.textContent = isOpen ? '📜 بستن همه متون عربی' : '📜 همه متون عربی';
+        document.querySelectorAll('.arabic-quote').forEach((q) => {
+          q.classList.toggle('open', isOpen);
+        });
+        document.querySelectorAll('.arabic-toggle-btn').forEach((b) => {
+          b.classList.toggle('active', isOpen);
+        });
+      }
+      arabicAllBtn.addEventListener('click', () => {
+        const isOpen = document.documentElement.getAttribute('data-arabic') === 'open';
+        setAllArabic(!isOpen);
+      });
+
+      document.querySelectorAll('.arabic-toggle-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const quote = btn.nextElementSibling;
+          if (!quote) return;
+          const willOpen = !quote.classList.contains('open');
+          quote.classList.toggle('open', willOpen);
+          btn.classList.toggle('active', willOpen);
+        });
+      });
+
+      // 4. Print / PDF button
+      const printBtn = document.getElementById('printBtn');
+      printBtn.addEventListener('click', () => {
+        showToast('پنجره چاپ باز شد؛ در مقصد چاپ گزینه «Save as PDF» با قطع A4 را انتخاب کنید.');
+        window.setTimeout(() => {
+          window.print();
+        }, 220);
+      });
+
+      // 5. Mastery checkboxes & progress bar
+      const checks = Array.from(document.querySelectorAll('.mastery-check'));
+      const progressFill = document.getElementById('progressFill');
+      const progressText = document.getElementById('progressText');
+
+      function updateMasteryUI() {
+        let doneCount = 0;
+        checks.forEach((chk) => {
+          const key = chk.getAttribute('data-key');
+          const wrap = document.querySelector(`[data-mastery-wrap="${key}"]`);
+          if (chk.checked) doneCount += 1;
+          if (wrap) wrap.classList.toggle('done', chk.checked);
+        });
+        const pct = Math.round((doneCount / checks.length) * 100);
+        progressFill.style.width = pct + '%';
+        progressText.textContent = toFaNum(doneCount) + '/' + toFaNum(checks.length);
+      }
+
+      checks.forEach((chk) => {
+        const key = chk.getAttribute('data-key');
+        chk.checked = safeGet('done_' + key, '0') === '1';
+        chk.addEventListener('change', () => {
+          safeSet('done_' + key, chk.checked ? '1' : '0');
+          updateMasteryUI();
+        });
+      });
+      updateMasteryUI();
+
+      // 6. Active nav pill on scroll
+      const navLinks = Array.from(document.querySelectorAll('.chap-pill'));
+      const sections = navLinks
+        .map((a) => document.querySelector(a.getAttribute('href')))
+        .filter(Boolean);
+
+      function updateActiveNav() {
+        let activeId = sections[0] ? sections[0].id : '';
+        const y = window.scrollY + 130;
+        sections.forEach((sec) => {
+          if (sec.offsetTop <= y) activeId = sec.id;
+        });
+        navLinks.forEach((a) => {
+          a.classList.toggle('current', a.getAttribute('href') === '#' + activeId);
+        });
+      }
+      window.addEventListener('scroll', updateActiveNav, { passive: true });
+
+      // 7. Macro Roadmap Interactive Bridge
+      const roadmapBridges = {
+        '1': {
+          text: '<strong>پل منطقی گام ۱ ← گام ۲:</strong> اگر «وجود» اشتراک معنوی نداشته باشد، در فصل دوم نمی‌توانیم وجودِ مشترک را در برابر ماهیاتِ متمایز بگذاریم و برهان اصالت وجود را اقامه کنیم.',
+          href: '#ch1'
+        },
+        '2': {
+          text: '<strong>پل منطقی گام ۲ ← گام ۳:</strong> پس از اثبات اینکه وجود اصیل و بسیط است و غیری ندارد، این پرسش پیش می‌آید که کثرتِ درونیِ وجود (واجب/ممکن، بالفعل/بالقوه) چگونه با وحدتِ آن جمع می‌شود ← تشکیک وجود.',
+          href: '#ch2'
+        },
+        '3': {
+          text: '<strong>پل منطقی گام ۳ ← گام ۴:</strong> وقتی تمام واقعیت، حقیقتِ واحدِ مشکّکِ وجود است و در مراتب آن از «حدود عدمی» سخن گفتیم، باید تکلیفِ خودِ «عدم» و شبهات مربوط به آن را روشن کنیم.',
+          href: '#ch3'
+        },
+        '4': {
+          text: '<strong>پل منطقی گام ۴ ← گام ۵:</strong> با اثباتِ تشخصِ بالذاتِ وجود (فصل ۲) و بطلان محض و بی‌تمایزیِ عدم (فصل ۴)، نتیجه می‌گیریم که هیچ هویت وجودی نه هم‌زمان و نه با تخلل عدم تکرار نمی‌شود.',
+          href: '#ch4'
+        },
+        '5': {
+          text: '<strong>جمع‌بندی مرحله اول:</strong> با پایان فصل ۵، پنج حکم کلّیِ «موجود بما هو موجود» کامل می‌شود و زمینه برای مرحله دوم (وجود مستقل و رابط) فراهم می‌گردد.',
+          href: '#ch5'
+        }
+      };
+
+      const roadNodes = Array.from(document.querySelectorAll('.road-node'));
+      const roadmapBridgeText = document.getElementById('roadmapBridgeText');
+      const roadmapJumpBtn = document.getElementById('roadmapJumpBtn');
+
+      roadNodes.forEach((node) => {
+        node.addEventListener('click', () => {
+          const step = node.getAttribute('data-step');
+          roadNodes.forEach((n) => n.classList.toggle('active', n === node));
+          const info = roadmapBridges[step];
+          if (info) {
+            roadmapBridgeText.innerHTML = info.text;
+            roadmapJumpBtn.setAttribute('href', info.href);
+          }
+        });
+      });
+
+      // 8. Ch 1 Kashi Decision Tree
+      const kashiData = {
+        none: '<strong>نتیجه ← تعطیل (باطل):</strong> اگر با گفتن «خدا موجود است» هیچ معنایی در ذهن قصد نشود، گزاره تهی از معنا می‌گردد و باب معرفت عقل به ذات و صفات حق بسته (معطّل) می‌شود.',
+        opp: '<strong>نتیجه ← تناقض (باطل):</strong> اگر نقیضِ معنای وجودِ ممکنات را قصد کنیم، دقیقاً هنگام اثبات وجود برای خداوند، وجود را از او نفی کرده‌ایم (<span class="ar-inline">نفيُ الوجودِ عنه عند إثباتِ الوجودِ له</span>).',
+        same: '<strong>نتیجه ← ثبوت مطلوب:</strong> اگر همان معنای وجودِ محمول بر ممکنات را اراده کنیم، اشتراک معنوی مفهوم وجود میان واجب و ممکن ثابت می‌شود.'
+      };
+      const kashiTabs = Array.from(document.querySelectorAll('#kashiTabs .tab-btn'));
+      const kashiResult = document.getElementById('kashiResult');
+      kashiTabs.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          kashiTabs.forEach((b) => b.classList.toggle('active', b === btn));
+          kashiResult.innerHTML = kashiData[btn.getAttribute('data-kashi')] || '';
+        });
+      });
+
+      // 9. Ch 2 10-Branch Filter
+      const branchBtns = Array.from(document.querySelectorAll('#branchFilters .tab-btn'));
+      const branchCards = Array.from(document.querySelectorAll('#branchesContainer .branch-card'));
+      branchBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const cat = btn.getAttribute('data-bcat');
+          branchBtns.forEach((b) => b.classList.toggle('active', b === btn));
+          branchCards.forEach((card) => {
+            const match = cat === 'all' || card.getAttribute('data-bcat') === cat;
+            card.classList.toggle('hidden', !match);
+          });
+        });
+      });
+
+      // 10. Ch 3 Tashkik Interactive Light Ladder
+      const tashkikData = {
+        top: {
+          title: 'أعلی المراتب — حاشیه‌ی عالیه و صرافتِ محض',
+          lines: [
+            '<strong>اطلاق و تقیید:</strong> مطلقِ بی‌حد و بی‌نهایت است؛ هیچ مرتبه‌ای فوق آن نیست و تنها حدّش این است که <span class="ar-inline">لا حدّ له</span>.',
+            '<strong>نکته زرّین تعلیقه خود علامه:</strong> از آنجا که «حد» به معنای <em>سلب</em> است، نفی حد می‌شود <strong>سلبِ سلب = ایجاب</strong>؛ پس به «محوضت وجود» یعنی <strong>صرافت</strong> برمی‌گردد.',
+            '<strong>سعه و ضیق:</strong> نهایتِ سعه‌ی وجودی؛ مشتمل بر تمام کمالات وجودی بدون هیچ تحدید.'
+          ]
+        },
+        high: {
+          title: 'مرتبه‌ی شدید (مراتب عالیِ امکانی)',
+          lines: [
+            '<strong>اطلاق و تقیید نسبی:</strong> نسبت به مراتب مادون، <em>مطلق</em> و واجد تمام کمالات آن‌هاست؛ اما نسبت به مافوق خود، <em>محدود و مقید</em> است.',
+            '<strong>حدود عدمی:</strong> تعداد سلب‌ها و حدود عدمی در آن اندک است (البته نسبت دادن عدم به آن از <em>ضیق تعبیر</em> است).',
+            '<strong>سعه و ضیق:</strong> هرچه به اعلی المراتب نزدیک‌تر شود، سعه وجودی‌اش بیشتر و کمالاتش فزون‌تر است.'
+          ]
+        },
+        mid: {
+          title: 'مرتبه‌ی متوسط (میانه‌ی طیف تشکیک)',
+          lines: [
+            '<strong>وجدان و فقدان:</strong> مانند مرکّبی از «وجدان» (واجد کمالات مادون) و «فقدان» (فاقد کمالات مافوق) جلوه می‌کند؛ این همان <strong>نوع جدید ترکیب در وجود</strong> (امر ۳) است.',
+            '<strong>بساطت در عین رتبه:</strong> در حقیقت خارجی بسیط است و از اجزای خارجی یا اختلاط با ظلمت/عدم ساخته نشده است.',
+            '<strong>تمایز:</strong> با عین ذات وجودی‌اش از مراتب بالاتر و پایین‌تر متمایز می‌شود.'
+          ]
+        },
+        low: {
+          title: 'مرتبه‌ی ضعیف (مراتب نازلِ مادی)',
+          lines: [
+            '<strong>قانون معکوس (امر ۴):</strong> هرچه مرتبه تنزّل یابد، حدود و قیود عدمی آن <strong>بیشتر</strong> و وجودش <strong>تنگ‌تر (ضَیّق)</strong> می‌شود.',
+            '<strong>ظهور ماهیات:</strong> در این مراتب، حدود وجودی (= ماهیات) کثرت و تنوع بیشتری نشان می‌دهند و هر ماهیت، سلب‌هایی به تعداد غیر خود در پی دارد.',
+            '<strong>نور ضعیف:</strong> همچنان تمام حقیقت نوریت/وجود را دارد و چیزی از سنخ ظلمت در آن مخلوط نیست.'
+          ]
+        },
+        bottom: {
+          title: 'أدنی المراتب — حاشیه‌ی نازله (قوّه محض)',
+          lines: [
+            '<strong>تعبیر دقیق متن (امر ۲):</strong> در مسیر نزول به مرتبه‌ای می‌رسیم که از فعلیت هیچ ندارد جز <span class="ar-inline">فعلیّةُ أن لا فعلیّةَ لها</span> (هیولای اولی).',
+            '<strong>حاشیه‌ی دوم (امر ۵):</strong> در برابر حاشیه‌ی عالیه (صرافت)، این حاشیه‌ی نازله‌ی سلسله‌ی تشکیک وجود است.',
+            '<strong>سعه و ضیق:</strong> نهایت ضیقِ وجودی و بیشترین تحدید در سلسله‌ی مراتب.'
+          ]
+        }
+      };
+
+      const rungBtns = Array.from(document.querySelectorAll('#tashkikRungs .rung-btn'));
+      const tashkikDetail = document.getElementById('tashkikDetail');
+      rungBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-rung');
+          rungBtns.forEach((b) => b.classList.toggle('active', b === btn));
+          const info = tashkikData[key];
+          if (!info) return;
+          tashkikDetail.innerHTML =
+            `<h4 style="color:var(--accent-gold); font-size:0.96rem;">${info.title}</h4>` +
+            info.lines.map((l) => `<p>${l}</p>`).join('');
+        });
+      });
+
+      // 11. Ch 4 Adam al-Adam & 4 Paradoxes
+      const adamData = {
+        concept: '<strong>از حیث مفهومی:</strong> مفهوم «عدمِ عدم» مفهومی أخصّ از «مطلق عدم» است که مفهوم عدم در آن اخذ شده؛ پس از این جهت، <em>نوعی از عدم</em> است.',
+        ref: '<strong>از حیث مصداقِ مفروض (رافعیت):</strong> چون برای عدمِ مضاف‌الیه نوعی «ثبوت مفروض» در نظر گرفته می‌شود و عدمِ مضاف آن را رفعِ نقیض می‌کند، از این جهت <em>نقیض</em> آن است. با اختلاف جهت، هیچ تناقضی رخ نمی‌دهد.'
+      };
+      const adamTabs = Array.from(document.querySelectorAll('#adamTabs .tab-btn'));
+      const adamBox = document.getElementById('adamBox');
+      adamTabs.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          adamTabs.forEach((b) => b.classList.toggle('active', b === btn));
+          adamBox.innerHTML = adamData[btn.getAttribute('data-adam')] || '';
+        });
+      });
+
+      const paradoxData = {
+        p1: {
+          desc: '<strong>اشکال کاتبی (در حکمة العین) بر کلام ابن‌سینا:</strong> وقتی می‌گویید «از معدوم مطلق نمی‌توان خبر داد»، همین جمله خودش خبر دادن از معدوم مطلق است، پس قضیه خودش را نقض می‌کند!',
+          awwali: 'مفهومِ «معدوم مطلق» چون ثبوتی ذهنی دارد، از آن خبر داده می‌شود به اینکه «از آن خبر داده نمی‌شود».',
+          shaye: 'مصداقِ معدوم مطلق (که بطلان محض در واقع است) حقیقتاً هیچ خبری از آن داده نمی‌شود.',
+          alert: ''
+        },
+        p2: {
+          desc: '<strong>شبهه‌ی «الجزئی جزئی»:</strong> می‌گوییم «جزئی، جزئی است»؛ در حالی که خود مفهوم «جزئی» بر مصادیق فراوانی (زید، عمرو، این کتاب...) صدق می‌کند، پس «کلّی» است!',
+          awwali: 'مفهومِ جزئی، عینِ «جزئی» است؛ پس به حمل أوّلی <strong>جزئی</strong> است.',
+          shaye: 'چون مفهوم جزئی در ذهن بر کثیرین (افرادِ جزئی) صدق می‌کند، به حمل شایع <strong>کلّی</strong> است.',
+          alert: ''
+        },
+        p3: {
+          desc: '<strong>شبهه‌ی «اجتماع النقیضین ممتنع»:</strong> می‌گوییم اجتماع نقیضین «ممتنع» است، اما در همین حال در ذهن ما تصور و موجود شده، پس «ممکن» است!',
+          awwali: '<strong>تصحیح منطقی (همسو با مرحله ۳):</strong> مفهوماً عینِ محال و <strong>ممتنع</strong> است. (در چاپ متداول فصل ۴ ص ۳۲ به سبق قلم «ممکن» چاپ شده است!)',
+          shaye: '<strong>تصحیح منطقی (همسو با مرحله ۳):</strong> به عنوان یک صورتِ ذهنی (کیف نفسانی)، <strong>ممکن و موجود در ذهن</strong> است. (در چاپ متداول فصل ۴ ص ۳۲ به سبق قلم «ممتنع» چاپ شده است!)',
+          alert: '⚠️ <strong>هشدار امتحانی مهم:</strong> در متن چاپی ص ۳۲ نهایة الحکمة به صورت برعکس چاپ شده («اجتماع النقيضين ممكن بالحمل الأولي، ممتنع بالحمل الشائع»)، اما از نظر منطقی و به تصریح خود علامه در مرحله سوم (بحث شریک الباری)، جهتِ درست آن عکس این است: <em>ممتنع بالحمل الأوّلی و ممکنٌ (و کیفٌ نفسانی) بالحمل الشائع</em>. حتماً در امتحان به این نکته اشاره کنید!'
+        },
+        p4: {
+          desc: '<strong>شبهه‌ی «اللاثابت فی الذهن»:</strong> هر چیزی یا در ذهن ثابت است یا نیست؛ اما خودِ «لاثابت فی الذهن» چون همین الان در ذهن ما معقول شده، پس ثابت در ذهن است!',
+          awwali: 'مفهومِ «لاثابت فی الذهن» به حمل أوّلی عینِ <strong>لاثابت فی الذهن</strong> است.',
+          shaye: 'چون این مفهوم به وجود ذهنی در ذهن حاضر و معقول شده، به حمل شایع <strong>ثابت فی الذهن</strong> است.',
+          alert: ''
+        }
+      };
+
+      const paradoxTabs = Array.from(document.querySelectorAll('#paradoxTabs .tab-btn'));
+      const pxDesc = document.getElementById('pxDesc');
+      const pxAwwaliBody = document.getElementById('pxAwwaliBody');
+      const pxShayeBody = document.getElementById('pxShayeBody');
+      const pxAlert = document.getElementById('pxAlert');
+
+      paradoxTabs.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          paradoxTabs.forEach((b) => b.classList.toggle('active', b === btn));
+          const p = paradoxData[btn.getAttribute('data-px')];
+          if (!p) return;
+          pxDesc.innerHTML = p.desc;
+          pxAwwaliBody.innerHTML = p.awwali;
+          pxShayeBody.innerHTML = p.shaye;
+          if (p.alert) {
+            pxAlert.innerHTML = p.alert;
+            pxAlert.style.display = 'block';
+          } else {
+            pxAlert.style.display = 'none';
+          }
+        });
+      });
+
+      // 12. Ch 5 Mutakallimun tabs
+      const kalamData = {
+        dilemma: '<strong>استدلال سه‌شقّی متکلمان:</strong> اگر اعاده‌ی معدوم محال باشد، منشأ امتناع یکی از سه چیز است: ① <em>خود ماهیت</em> آن، ② <em>لازمِ ماهیت</em> آن (در هر دو صورت، اصلاً نباید بار اول هم موجود می‌شد!)، ③ <em>عرضِ مفارق</em> از ماهیت (که با زوال آن عرض، امتناع هم زائل می‌شود و اعاده ممکن می‌گردد!).',
+        reply: '<strong>پاسخ خواجه نصیر (تجرید) و علامه:</strong> حصر متکلمان ناقص است! منشأ امتناع نه ماهیت است، نه لازم ماهیت و نه عرض مفارق؛ بلکه <strong>امری لازمِ «وجودِ» آن شیء است (پس از تحقق یافتن)</strong> (<span class="ar-inline">لأمرٍ لازمٍ لوجوده لا لماهيته</span>)؛ زیرا تشخصِ وجودی پس از تحقق، تکرار و عود را برنمی‌تابد.',
+        maad: '<strong>حقیقت حشر و معاد در ادیان الهی:</strong> آنچه شرایع حقه از حشر و معاد خبر داده‌اند، <strong>انتقال از نشأه‌ای به نشأه‌ی دیگر</strong> (<span class="ar-inline">انتقال من نشأة إلى نشأة أخرى</span>) است، نه ایجادِ دوباره پس از اعدام و نابودیِ محض!'
+      };
+      const kalamTabs = Array.from(document.querySelectorAll('#kalamTabs .tab-btn'));
+      const kalamBox = document.getElementById('kalamBox');
+      kalamTabs.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          kalamTabs.forEach((b) => b.classList.toggle('active', b === btn));
+          kalamBox.innerHTML = kalamData[btn.getAttribute('data-kalam')] || '';
+        });
+      });
+
+      // 13. Live Search across chapters
+      const searchInput = document.getElementById('searchInput');
+      const searchCount = document.getElementById('searchCount');
+      const searchClear = document.getElementById('searchClear');
+      const searchableBlocks = Array.from(document.querySelectorAll('.searchable-block'));
+
+      function runSearch() {
+        const q = searchInput.value.trim();
+        searchClear.classList.toggle('visible', q.length > 0);
+        if (!q) {
+          searchableBlocks.forEach((b) => b.classList.remove('search-hidden'));
+          searchCount.textContent = '';
+          return;
+        }
+        const normQ = q.replace(/ي/g, 'ی').replace(/ك/g, 'ک').toLowerCase();
+        let matches = 0;
+        searchableBlocks.forEach((block) => {
+          const text = block.textContent.replace(/ي/g, 'ی').replace(/ك/g, 'ک').toLowerCase();
+          const hit = text.includes(normQ);
+          block.classList.toggle('search-hidden', !hit);
+          if (hit) matches += 1;
+        });
+        searchCount.textContent = matches > 0 ? toFaNum(matches) + ' فصل' : 'یافت نشد';
+      }
+
+      searchInput.addEventListener('input', runSearch);
+      searchClear.addEventListener('click', () => {
+        searchInput.value = '';
+        runSearch();
+        searchInput.focus();
+      });
+
+      // 14. 12-Question Exam Self-Check Quiz
+      const quizQuestions = [
+        {
+          ch: 'فصل ۱',
+          q: '۱. در ردّ دیدگاه «کَشّی» (اشتراک لفظی میان واجب و ممکن)، اگر از حمل وجود بر واجب هیچ معنایی قصد نکنیم، چه محذوری لازم می‌آید؟',
+          opts: ['سقوط فایده در هلیّات بسیطه', 'تعطیل عقل از معرفت ذات و صفات واجب', 'خلط میان حمل أوّلی و حمل شایع', 'تسلسل وجودات'],
+          ans: 1,
+          exp: 'در برهان تردید علیه کَشّی، قصد نکردنِ هیچ معنایی مستلزم «تعطیل» است؛ قصد نقیض آن مستلزم نفی وجود از واجب، و قصد همان معنا مستلزم ثبوت اشتراک معنوی است.'
+        },
+        {
+          ch: 'فصل ۱',
+          q: '۲. مثال «هل النفسُ الإنسانية الموجودة جوهرٌ أو عرض؟» در فصل اول برای اثبات کدام مقدمه آمده است؟',
+          opts: ['تردید در وجود با علم به ماهیت', 'جزم به وجود با تردید در ماهیت (دلیل تغایر آن دو)', 'تفاوت مفهوم و مصداق', 'اشتراک معنوی بین ممکنات'],
+          ans: 1,
+          exp: 'علامه دو مثال متقابل می‌آورد: «هل الاتفاق موجود أو لا؟» (علم به ماهیت با شک در وجود) و «هل النفس الإنسانية الموجودة جوهر أو عرض؟» (جزم به وجود با تردید در ماهیت).'
+        },
+        {
+          ch: 'فصل ۲',
+          q: '۳. پاسخ دقیق ملاصدرا و علامه به این اشکال که «موجود بالذات بودن وجودِ ممکن، مستلزم واجب بالذات شدن آن است» چیست؟',
+          opts: ['وجود ممکن اصلاً موجود بالذات نیست بلکه موجود بالعرض است', 'ملاک وجوب بالذات، مقتضای ذات بودنِ وجود بدون افتقار به غیر است، نه عین ذات بودن وجود', 'این اشکال صرفاً ناشی از غلبه استعمال لغوی است', 'ماهیتِ ممکن مانع واجب شدن وجود آن می‌شود'],
+          ans: 1,
+          exp: 'وجود امکانی در عین اینکه خودش خودش است، ذاتاً نیازمند به غیر است (مانند معنای حرفی)؛ ملاک وجوب بالذات، بی‌نیازی ذاتی و مقتضای ذات بودنِ وجود است.'
+        },
+        {
+          ch: 'فصل ۲',
+          q: '۴. اشکال علامه به نظریه «ذوق التأله» (دوانی) چیست؟',
+          opts: ['مستلزم تسلسل در عروض وجود می‌شود', 'انتساب ماهیت به واجب یا حقیقت عینی (= وجود) می‌افزاید یا نمی‌افزاید (= انقلاب محال)', 'مستلزم اشتراک لفظی بین ممکنات است', 'موجب انکار وجود ذهنی می‌شود'],
+          ans: 1,
+          exp: 'انتساب اگر حقیقتی عینی بر ماهیت عارض کند همان «وجود» است (اصالت وجود)، و اگر هیچ نیفزاید و حال ماهیت قبل و بعد یکی باشد، متأصل شدن آن «انقلاب محال» است.'
+        },
+        {
+          ch: 'فصل ۲ · فرع ۱',
+          q: '۵. طبق فرع اول (به نقل از محقق دوانی)، «لازم ماهیت» مانند زوجیت برای اربعه در حقیقت چیست؟',
+          opts: ['لازم وجود خارجی', 'لازم وجود ذهنی', 'لازم الوجودین (خارجی و ذهنی)', 'عرض مفارق از ماهیت'],
+          ans: 2,
+          exp: 'چون ماهیت در خودش هالک است و بی‌وجود چیزی ندارد، لوازم ذاتِ ماهیت (مانند زوجیت اربعه) در حقیقت «لازم الوجودین» خارجی و ذهنی هستند.'
+        },
+        {
+          ch: 'فصل ۲ · فرع ۷',
+          q: '۶. اشکال علامه به تفسیر «علاءالدین قوشچی» از نفس‌الامر (نفس‌الامر = نفس الشیء) کدام است؟',
+          opts: ['کلام به صور معقوله در عقل کلّی منتقل می‌شود', 'آنچه نه در خارج مطابق دارد و نه در ذهن، اصلاً «نفسیت» ندارد تا مطابقِ خودش باشد', 'باعث اثبات واسطه‌ی «حال» می‌شود', 'مستلزم انکار قضایای ذهنی است'],
+          ans: 1,
+          exp: 'اشکالِ «نقل کلام به صور عقلی» مربوط به قول خواجه نصیر (عقل کلّی) است؛ اما اشکال به قول قوشچی (نفس الشیء) این است که معدوماتی که نه مطابق خارجی دارند و نه ذهنی، هیچ «نفسیتی» ندارند.'
+        },
+        {
+          ch: 'فصل ۲ · فرع ۱۰',
+          q: '۷. کدام گزینه درباره «وجود ذهنی» طبق فرع دهم دقیقاً مطابق بیان علامه است؟',
+          opts: ['وجود ذهنی حقیقتاً فاقد هرگونه اثر است', 'وجود ذهنی فی‌نفسه وجودی خارجی و دارای اثر است و تنها بقیاس به مصداق خارجی «ذهنی» شمرده می‌شود', 'حقیقت وجود دارای صورت عقلی در ذهن است', 'نسبت مفهوم وجود به افرادش مانند نسبت ماهیت کلّی به افرادش است'],
+          ans: 1,
+          exp: 'حقیقت وجود عین خارجیت است و محال است بی‌اثر شود؛ وجود ذهنی از آن جهت که طارد عدم از خودش است وجودی خارجی با آثار خاص خود است و فقط بقیاس به مصداق خارجی‌اش «ذهنی» نامیده می‌شود.'
+        },
+        {
+          ch: 'فصل ۳',
+          q: '۸. در امور شش‌گانه‌ی فصل سوم، کدام‌یک از سه نوع تخصصِ وجود، «بالعرض» است؟',
+          opts: ['تخصص به حقیقت عینی بسیط خودش', 'تخصص به مرتبه‌ای از مراتب بسیطش', 'تخصص به ماهیات منبعث و محدّد آن', 'هر سه تخصص بالذات هستند'],
+          ans: 2,
+          exp: 'طبق امر ششم، دو تخصص اول (به حقیقت عینی و به مرتبه) بالذات‌اند، و تنها تخصص سوم (به ماهیات منبعث از آن) به عرضِ ماهیات عارض وجود می‌شود.'
+        },
+        {
+          ch: 'فصل ۳',
+          q: '۹. چرا در تعلیقه‌ی امر دوم، «محدود بودنِ اعلی المراتب به اینکه حدّی ندارد» به صرافت برمی‌گردد؟',
+          opts: ['چون حد از اعراض مفارق است', 'چون حد به معنای سلب است و نفی حد، سلبِ سلب یعنی ایجاب و محوضت وجود است', 'چون اعلی المراتب دارای ماهیت است', 'چون حدود از اجزای عقلی‌اند'],
+          ans: 1,
+          exp: 'تعلیقه خود علامه در ص ۲۸: «ولمّا كان الحدّ في معنى السلب كان نفي الحدّ سلباً للسلب وهو الإيجاب، فيؤول إلى محوضة الوجود وهو الصرافة».'
+        },
+        {
+          ch: 'فصل ۴',
+          q: '۱۰. پاسخ ملاصدرا به اشکال «چگونه عدمُ العدم هم نوعی از عدم و هم نقیض عدم است» چیست؟',
+          opts: ['عدمُ العدم اصلاً معقول نیست', 'عدمُ العدم صرفاً به نحو مجاز نقیض خوانده می‌شود', 'اختلاف جهت: مفهوماً أخصّ از مطلق عدم (= نوع) و نسبت به ثبوت مفروضِ مضاف‌الیه (= رافع و نقیض)', 'عدمُ العدم در خارج وجود دارد'],
+          ans: 2,
+          exp: 'با اختلاف دو جهت، تناقض دفع می‌شود: از حیث مفهوم أخصّ (که مفهوم عدم در آن مأخوذ است) نوع است، و از حیث رفع ثبوتِ مفروضِ عدمِ مضاف‌الیه، نقیض آن است.'
+        },
+        {
+          ch: 'فصل ۵',
+          q: '۱۱. حقیقتِ «احاطه‌ی عدم از قبل و بعد به یک موجود» در تحلیل علامه چیست؟',
+          opts: ['تقرّر واقعی عدم در اطراف وجود و بیرون راندن وجود از جایگاهش', 'اختصاص وجود آن شیء به یک ظرف از ظروف واقع و قصورش از انبساط بر سایر ظروف', 'تبدیل شدن وجود به ماهیت معدوم', 'حفظ شدن صورت علمی شیء نزد فاعل'],
+          ans: 1,
+          exp: 'علامه توضیح می‌دهد که عدم تقرّر واقعی ندارد که وجود را کنار بزند (که مستلزم اصالت عدم است)؛ بلکه حقیقت احاطه‌ی عدم، اختصاص وجود شیء به یک ظرف و قصور آن از انبساط بر ظروف دیگر است.'
+        },
+        {
+          ch: 'فصل ۵',
+          q: '۱۲. پاسخ خواجه نصیر و علامه به برهان سه‌شقّی متکلمان بر جواز اعاده‌ی معدوم چیست؟',
+          opts: ['امتناع به دلیل عرض مفارق است', 'امتناع به دلیل امری لازمِ «وجودِ» شیء است، نه لازم «ماهیت» آن', 'امتناع به دلیل خود ماهیت است', 'اعاده‌ی معدوم فقط در معاد جایز است'],
+          ans: 1,
+          exp: 'حصر متکلمان در «ماهیت / لازم ماهیت / عرض مفارق» ناقص است؛ امتناع اعاده ناشی از لازمِ «وجود» شیء است. و حشر و معاد نیز انتقال از نشأه‌ای به نشأه‌ی دیگر است، نه ایجاد پس از اعدام.'
+        }
+      ];
+
+      const quizContainer = document.getElementById('quizContainer');
+      const quizAnsweredEl = document.getElementById('quizAnswered');
+      const quizScoreEl = document.getElementById('quizScore');
+      const quizVerdictEl = document.getElementById('quizVerdict');
+      const resetQuizBtn = document.getElementById('resetQuizBtn');
+
+      let quizState = {};
+
+      function updateQuizSummary() {
+        const keys = Object.keys(quizState);
+        const answered = keys.length;
+        const correct = keys.filter((k) => quizState[k] === true).length;
+        quizAnsweredEl.textContent = toFaNum(answered);
+        quizScoreEl.textContent = toFaNum(correct);
+        if (answered === 0) {
+          quizVerdictEl.textContent = 'پاسخ هر سؤال را انتخاب کنید تا تحلیل دقیق متن نمایش داده شود.';
+        } else if (answered < quizQuestions.length) {
+          quizVerdictEl.textContent = `تا الان ${toFaNum(correct)} پاسخ درست از ${toFaNum(answered)} سؤال.`;
+        } else {
+          const pct = Math.round((correct / quizQuestions.length) * 100);
+          if (pct >= 85) {
+            quizVerdictEl.textContent = `عالی! نمره ${toFaNum(correct)} از ۱۲ (${toFaNum(pct)}٪) — تسلط کامل برای امتحان!`;
+          } else if (pct >= 60) {
+            quizVerdictEl.textContent = `خوب (${toFaNum(correct)} از ۱۲) — دام‌های فصل‌های اشتباه را یک بار دیگر مرور کنید.`;
+          } else {
+            quizVerdictEl.textContent = `نمره ${toFaNum(correct)} از ۱۲ — یک دور حالت «مرور سریع شب امتحان» را بخوانید و دوباره آزمون دهید.`;
+          }
+        }
+      }
+
+      function renderQuiz() {
+        quizContainer.innerHTML = '';
+        quizQuestions.forEach((item, idx) => {
+          const card = document.createElement('div');
+          card.className = 'quiz-item';
+
+          const qEl = document.createElement('div');
+          qEl.className = 'quiz-q';
+          qEl.innerHTML = `<span class="tag tag-cyan" style="margin-left:0.45rem;">${item.ch}</span>${item.q}`;
+          card.appendChild(qEl);
+
+          const optsWrap = document.createElement('div');
+          optsWrap.className = 'quiz-opts';
+
+          const expEl = document.createElement('div');
+          expEl.className = 'quiz-exp';
+          expEl.innerHTML = `<strong>تحلیل دقیق متن:</strong> ${item.exp}`;
+
+          item.opts.forEach((optText, oIdx) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'quiz-opt';
+            btn.textContent = optText;
+            btn.addEventListener('click', () => {
+              if (quizState[idx] !== undefined) return;
+              const isCorrect = oIdx === item.ans;
+              quizState[idx] = isCorrect;
+              const siblings = optsWrap.querySelectorAll('.quiz-opt');
+              siblings.forEach((sb, sIdx) => {
+                sb.disabled = true;
+                if (sIdx === item.ans) sb.classList.add('correct');
+                if (sIdx === oIdx && !isCorrect) sb.classList.add('wrong');
+              });
+              expEl.classList.add('show');
+              updateQuizSummary();
+            });
+            optsWrap.appendChild(btn);
+          });
+
+          card.appendChild(optsWrap);
+          card.appendChild(expEl);
+          quizContainer.appendChild(card);
+        });
+        updateQuizSummary();
+      }
+
+      resetQuizBtn.addEventListener('click', () => {
+        quizState = {};
+        renderQuiz();
+        showToast('آزمونک ۱۲ سؤالی از نو تنظیم شد.');
+      });
+
+      renderQuiz();
+    })();
+  </script>
+</body>
+</html>
