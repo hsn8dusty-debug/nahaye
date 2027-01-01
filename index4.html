@@ -1,0 +1,3347 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>نهایة الحکمة · مرحله چهارم (موادّ قضایا — فصول ۱ تا ۷)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* ==================== STAGE 4 SIGNATURE PALETTE: ROYAL AMETHYST / DEEP PLUM & PEARL LAVENDER ==================== */
+    :root {
+      --bg: #08060f;
+      --card-bg: rgba(174, 146, 255, 0.045);
+      --card-border: rgba(214, 198, 255, 0.12);
+      --text: #f6f3fc;
+      --text-soft: rgba(238, 232, 252, 0.84);
+      --muted: rgba(196, 184, 224, 0.62);
+      --accent: #b28dff;
+      --accent-strong: #e4d6ff;
+      --accent-mid: #865ee0;
+      --accent-soft: rgba(178, 141, 255, 0.14);
+      --silver: #c6bfd4;
+      --frost: #d8a8ff;
+      --danger: #f08098;
+      --scroll-thumb: rgba(198, 180, 240, 0.24);
+      --scroll-thumb-hover: rgba(178, 141, 255, 0.52);
+      --scroll-track: rgba(255, 255, 255, 0.02);
+      --spring: cubic-bezier(0.22, 1, 0.36, 1);
+      --spring-cine: cubic-bezier(0.16, 1, 0.3, 1);
+      --spring-bounce: cubic-bezier(0.30, 1.20, 0.46, 1);
+    }
+
+    html[data-theme="light"] {
+      --bg: #f3effa;
+      --card-bg: rgba(255, 255, 255, 0.78);
+      --card-border: rgba(74, 42, 134, 0.10);
+      --text: #1a122b;
+      --text-soft: rgba(26, 18, 43, 0.84);
+      --muted: rgba(76, 58, 114, 0.64);
+      --accent: #6c3fd1;
+      --accent-strong: #452194;
+      --accent-mid: #8256e0;
+      --accent-soft: rgba(108, 63, 209, 0.11);
+      --silver: #5f5278;
+      --frost: #7d3cc2;
+      --danger: #c73e5a;
+      --scroll-thumb: rgba(74, 42, 134, 0.20);
+      --scroll-thumb-hover: rgba(108, 63, 209, 0.48);
+      --scroll-track: rgba(74, 42, 134, 0.03);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scrollbar-width: thin;
+      scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+    }
+
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: var(--scroll-track); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb {
+      background: var(--scroll-thumb);
+      border-radius: 999px;
+      border: 1px solid transparent;
+      background-clip: padding-box;
+    }
+    ::-webkit-scrollbar-thumb:hover { background: var(--scroll-thumb-hover); }
+    ::-webkit-scrollbar-corner { background: transparent; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Vazirmatn", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+      line-height: 1.95;
+    }
+
+    /* ==================== HARMONIOUS ROYAL AMETHYST & PEARL ATMOSPHERE ==================== */
+    .ambient-world {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .aurora-orb {
+      position: absolute;
+      border-radius: 999px;
+      filter: blur(88px);
+      opacity: 0.56;
+      will-change: transform;
+    }
+    html[data-theme="light"] .aurora-orb { opacity: 0.36; filter: blur(96px); }
+
+    .orb-1 {
+      width: 54vw; height: 54vw; max-width: 680px; max-height: 680px;
+      top: -20vh; right: -12vw;
+      background: radial-gradient(circle, rgba(138, 92, 246, 0.48), rgba(76, 42, 162, 0.18) 58%, transparent 74%);
+    }
+    .orb-2 {
+      width: 50vw; height: 50vw; max-width: 640px; max-height: 640px;
+      top: 10vh; left: -16vw;
+      background: radial-gradient(circle, rgba(196, 164, 248, 0.34), rgba(110, 74, 194, 0.15) 56%, transparent 74%);
+    }
+    .orb-3 {
+      width: 46vw; height: 46vw; max-width: 580px; max-height: 580px;
+      bottom: -18vh; right: 12vw;
+      background: radial-gradient(circle, rgba(168, 108, 224, 0.34), rgba(88, 48, 138, 0.14) 56%, transparent 74%);
+    }
+    .orb-4 {
+      width: 44vw; height: 44vw; max-width: 540px; max-height: 540px;
+      bottom: 4vh; left: 8vw;
+      background: radial-gradient(circle, rgba(146, 128, 232, 0.32), rgba(206, 188, 244, 0.12) 56%, transparent 74%);
+    }
+
+    .grain-layer {
+      position: absolute;
+      inset: 0;
+      opacity: 0.08;
+      mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+    html[data-theme="light"] .grain-layer { opacity: 0.055; mix-blend-mode: multiply; }
+
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(214, 198, 255, 0.032) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(214, 198, 255, 0.032) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse 85% 65% at 50% 18%, black 12%, transparent 78%);
+      -webkit-mask-image: radial-gradient(ellipse 85% 65% at 50% 18%, black 12%, transparent 78%);
+    }
+    html[data-theme="light"] .hero-grid {
+      background-image:
+        linear-gradient(to right, rgba(74, 42, 134, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(74, 42, 134, 0.04) 1px, transparent 1px);
+    }
+
+    /* ==================== TRUE APPLE LIQUID GLASS (Corner-Grazing Specular Arcs — NEVER a Uniform White Ring) ==================== */
+    .lg-crystal {
+      position: relative;
+      border: none;
+      overflow: hidden;
+      backdrop-filter: blur(8px) saturate(145%) brightness(1.04);
+      -webkit-backdrop-filter: blur(8px) saturate(145%) brightness(1.04);
+      background: linear-gradient(
+        175deg,
+        rgba(255, 255, 255, 0.09) 0%,
+        rgba(255, 255, 255, 0.025) 45%,
+        rgba(0, 0, 0, 0.08) 100%
+      );
+      box-shadow:
+        0 18px 42px rgba(0, 0, 0, 0.44),
+        0 3px 10px rgba(0, 0, 0, 0.24),
+        inset 0 -8px 16px rgba(0, 0, 0, 0.16),
+        inset 0 6px 14px rgba(255, 255, 255, 0.045);
+    }
+
+    html[data-theme="light"] .lg-crystal {
+      background: linear-gradient(
+        175deg,
+        rgba(255, 255, 255, 0.58) 0%,
+        rgba(255, 255, 255, 0.30) 52%,
+        rgba(232, 222, 248, 0.36) 100%
+      );
+      box-shadow:
+        0 16px 36px rgba(48, 24, 96, 0.11),
+        0 2px 6px rgba(48, 24, 96, 0.06),
+        inset 0 -8px 16px rgba(48, 24, 96, 0.05),
+        inset 0 6px 12px rgba(255, 255, 255, 0.48);
+    }
+
+    .lg-crystal::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1.15px;
+      background:
+        radial-gradient(ellipse 34% 110% at 10% 0%, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0.26) 44%, transparent 74%),
+        radial-gradient(ellipse 34% 110% at 90% 100%, rgba(255, 255, 255, 0.64) 0%, rgba(255, 255, 255, 0.18) 44%, transparent 74%),
+        rgba(255, 255, 255, 0.055);
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      mask-composite: exclude;
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    html[data-theme="light"] .lg-crystal::before {
+      background:
+        radial-gradient(ellipse 36% 115% at 10% 0%, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0.45) 45%, transparent 74%),
+        radial-gradient(ellipse 36% 115% at 90% 100%, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.32) 45%, transparent 74%),
+        rgba(56, 28, 108, 0.08);
+    }
+
+    .lg-crystal::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: radial-gradient(155px 76px at var(--mx, 18%) var(--my, 12%), rgba(255, 255, 255, 0.12), transparent 66%);
+      pointer-events: none;
+      mix-blend-mode: screen;
+      z-index: 1;
+    }
+
+    /* Calm Frosted Reading Card */
+    .lg-card {
+      position: relative;
+      background: var(--card-bg);
+      backdrop-filter: blur(22px) saturate(135%);
+      -webkit-backdrop-filter: blur(22px) saturate(135%);
+      border: 1px solid var(--card-border);
+      border-radius: 30px;
+      box-shadow:
+        0 20px 54px rgba(0, 0, 0, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.10);
+    }
+    html[data-theme="light"] .lg-card {
+      box-shadow:
+        0 18px 46px rgba(48, 24, 96, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.92);
+    }
+
+    /* ==================== SHELL & TOP BAR ==================== */
+    .app-shell {
+      position: relative;
+      z-index: 2;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 16px 76px;
+    }
+
+    .top-bar-wrap {
+      position: sticky;
+      top: 12px;
+      z-index: 40;
+      margin-bottom: 16px;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 9px 14px;
+      border-radius: 77px;
+      min-height: 54px;
+      background: linear-gradient(
+        172deg,
+        rgba(26, 18, 44, 0.58) 0%,
+        rgba(14, 10, 26, 0.48) 55%,
+        rgba(24, 16, 42, 0.56) 100%
+      );
+    }
+    .top-bar::before {
+      background:
+        radial-gradient(ellipse 18% 120% at 4% 0%, rgba(255, 255, 255, 0.84) 0%, rgba(255, 255, 255, 0.22) 45%, transparent 74%),
+        radial-gradient(ellipse 18% 120% at 96% 100%, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.16) 45%, transparent 74%),
+        rgba(255, 255, 255, 0.05);
+    }
+    html[data-theme="light"] .top-bar {
+      background: linear-gradient(
+        172deg,
+        rgba(255, 255, 255, 0.68) 0%,
+        rgba(244, 238, 255, 0.48) 55%,
+        rgba(255, 255, 255, 0.60) 100%
+      );
+    }
+    html[data-theme="light"] .top-bar::before {
+      background:
+        radial-gradient(ellipse 18% 120% at 4% 0%, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0.42) 46%, transparent 74%),
+        radial-gradient(ellipse 18% 120% at 96% 100%, rgba(255, 255, 255, 0.90) 0%, rgba(255, 255, 255, 0.30) 46%, transparent 74%),
+        rgba(56, 28, 108, 0.08);
+    }
+    .top-bar > * { position: relative; z-index: 2; }
+
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand-gem {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(178, 141, 255, 0.26), rgba(216, 168, 255, 0.14));
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: var(--accent-strong);
+      flex-shrink: 0;
+    }
+    html[data-theme="light"] .brand-gem {
+      background: linear-gradient(135deg, rgba(108, 63, 209, 0.14), rgba(178, 141, 255, 0.22));
+      border-color: rgba(108, 63, 209, 0.20);
+    }
+
+    .brand-text { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; line-height: 1.3; min-width: 0; }
+    .brand-title { font-size: 14.5px; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap; }
+    .brand-sub { font-size: 12px; color: var(--muted); font-weight: 500; white-space: nowrap; }
+
+    .top-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .glass-icon-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.055);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: transform 0.2s var(--spring), background 0.2s ease, border-color 0.2s ease;
+    }
+    html[data-theme="light"] .glass-icon-btn {
+      border-color: rgba(56, 28, 108, 0.11);
+      background: rgba(255, 255, 255, 0.60);
+    }
+    .glass-icon-btn:hover { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-strong); }
+    .glass-icon-btn:active { transform: scale(0.92); }
+
+    /* ==================== HERO (CLEAN — ZERO META PILL) + NESTED TRANSLUCENT LIQUID GLASS SWITCH ==================== */
+    .hero {
+      text-align: center;
+      padding: 16px 8px 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hero-title {
+      font-size: clamp(23px, 4.6vw, 37px);
+      font-weight: 800;
+      line-height: 1.32;
+      letter-spacing: -0.02em;
+      background: linear-gradient(125deg, #ffffff 18%, var(--accent-strong) 58%, var(--accent) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    html[data-theme="light"] .hero-title {
+      background: linear-gradient(125deg, #1b1033 14%, #5528ba 62%, #8256e0 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-sub {
+      font-size: clamp(13.5px, 2vw, 15.5px);
+      color: var(--muted);
+      font-weight: 500;
+      margin-top: -2px;
+    }
+
+    .mode-switch-stage {
+      position: relative;
+      margin-top: 2px;
+      padding: 18px 40px;
+      background:
+        radial-gradient(closest-side at 30% 50%, rgba(146, 102, 248, 0.34), transparent 96%),
+        radial-gradient(closest-side at 70% 50%, rgba(206, 168, 255, 0.28), transparent 96%),
+        radial-gradient(closest-side at 50% 50%, rgba(164, 120, 242, 0.24), transparent 96%);
+    }
+    html[data-theme="light"] .mode-switch-stage {
+      background:
+        radial-gradient(closest-side at 30% 50%, rgba(108, 63, 209, 0.22), transparent 96%),
+        radial-gradient(closest-side at 70% 50%, rgba(154, 108, 232, 0.20), transparent 96%);
+    }
+
+    /* Outer Liquid Glass Capsule */
+    .mode-switch {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      width: min(372px, 88vw);
+      height: 58px;
+      padding: 5px;
+      border-radius: 77px;
+      user-select: none;
+      -webkit-user-select: none;
+      background: linear-gradient(
+        172deg,
+        rgba(255, 255, 255, 0.10) 0%,
+        rgba(178, 141, 255, 0.05) 54%,
+        rgba(0, 0, 0, 0.10) 100%
+      );
+    }
+    html[data-theme="light"] .mode-switch {
+      background: linear-gradient(
+        172deg,
+        rgba(255, 255, 255, 0.48) 0%,
+        rgba(232, 222, 252, 0.30) 54%,
+        rgba(218, 206, 244, 0.34) 100%
+      );
+    }
+
+    /* Inner Nested Liquid Glass Thumb — corner-lit specular arcs, NO full white ring */
+    .mode-thumb {
+      position: absolute;
+      top: 5px;
+      bottom: 5px;
+      right: 5px;
+      width: calc((100% - 10px) / 3);
+      border-radius: 77px;
+      background: linear-gradient(
+        165deg,
+        rgba(255, 255, 255, 0.28) 0%,
+        rgba(255, 255, 255, 0.13) 54%,
+        rgba(255, 255, 255, 0.20) 100%
+      );
+      backdrop-filter: blur(12px) saturate(150%) brightness(1.10);
+      -webkit-backdrop-filter: blur(12px) saturate(150%) brightness(1.10);
+      box-shadow:
+        0 8px 22px rgba(10, 5, 24, 0.34),
+        inset 0 -6px 12px rgba(0, 0, 0, 0.12),
+        inset 0 5px 10px rgba(255, 255, 255, 0.14);
+      transition: transform 0.46s var(--spring-bounce);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    html[data-theme="light"] .mode-thumb {
+      background: linear-gradient(
+        165deg,
+        rgba(255, 255, 255, 0.92) 0%,
+        rgba(246, 240, 255, 0.72) 54%,
+        rgba(255, 255, 255, 0.84) 100%
+      );
+      box-shadow:
+        0 8px 20px rgba(56, 28, 108, 0.14),
+        inset 0 -6px 12px rgba(56, 28, 108, 0.05),
+        inset 0 5px 10px rgba(255, 255, 255, 0.76);
+    }
+
+    .mode-thumb::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1.1px;
+      background:
+        radial-gradient(ellipse 46% 110% at 14% 0%, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.30) 44%, transparent 74%),
+        radial-gradient(ellipse 46% 110% at 86% 100%, rgba(255, 255, 255, 0.70) 0%, rgba(255, 255, 255, 0.22) 44%, transparent 74%),
+        rgba(255, 255, 255, 0.08);
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      mask-composite: exclude;
+    }
+
+    .mode-switch[data-active="content"] .mode-thumb { transform: translateX(0%); }
+    .mode-switch[data-active="chart"] .mode-thumb { transform: translateX(-100%); }
+    .mode-switch[data-active="present"] .mode-thumb { transform: translateX(-200%); }
+
+    .mode-tab {
+      position: relative;
+      z-index: 3;
+      border: none;
+      background: transparent;
+      color: rgba(236, 228, 252, 0.68);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      border-radius: 77px;
+      transition: color 0.25s ease, transform 0.18s var(--spring);
+    }
+    .mode-tab:active { transform: scale(0.95); }
+    .mode-tab.active { color: #ffffff; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.24); }
+    html[data-theme="light"] .mode-tab { color: rgba(44, 24, 86, 0.64); }
+    html[data-theme="light"] .mode-tab.active { color: #3c1b86; text-shadow: none; }
+    .mode-tab svg { width: 16px; height: 16px; flex-shrink: 0; }
+
+    /* ==================== VIEWS ==================== */
+    .view-panel { display: none; animation: panelIn 0.4s var(--spring) both; }
+    .view-panel.active { display: block; }
+    @keyframes panelIn {
+      from { opacity: 0; transform: translateY(10px) scale(0.992); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* ==================== TAB 1: CONTENT ==================== */
+    .chapter-strip {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 4px 2px 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .ch-pill {
+      border: 1px solid var(--card-border);
+      background: var(--card-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12.8px;
+      font-weight: 600;
+      padding: 9px 15px;
+      border-radius: 77px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      white-space: nowrap;
+      transition: all 0.24s var(--spring);
+    }
+    .ch-pill:hover { border-color: rgba(178, 141, 255, 0.50); color: var(--text); transform: translateY(-1px); }
+    .ch-pill.active {
+      background: linear-gradient(135deg, rgba(178, 141, 255, 0.22), rgba(216, 168, 255, 0.12));
+      border-color: var(--accent);
+      color: var(--text);
+    }
+    .ch-pill .done-dot { width: 7px; height: 7px; border-radius: 999px; background: var(--frost); display: none; }
+    .ch-pill.mastered .done-dot { display: inline-block; }
+
+    .chapter-card { padding: clamp(20px, 4vw, 38px); }
+
+    .ch-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-bottom: 22px;
+      margin-bottom: 26px;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .ch-num-tag { font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
+    .ch-title { font-size: clamp(20px, 3.6vw, 27px); font-weight: 800; line-height: 1.38; }
+    .ch-lead-sub { font-size: 14px; color: var(--muted); margin-top: 6px; line-height: 1.8; }
+
+    .launch-present-btn {
+      border: 1px solid rgba(178, 141, 255, 0.44);
+      background: linear-gradient(135deg, rgba(178, 141, 255, 0.22), rgba(198, 191, 212, 0.12));
+      color: var(--accent-strong);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 77px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.2s var(--spring), box-shadow 0.25s ease;
+    }
+    .launch-present-btn:hover { transform: translateY(-1px); box-shadow: 0 10px 24px rgba(178, 141, 255, 0.20); }
+    .launch-present-btn:active { transform: scale(0.96); }
+
+    .content-block {
+      margin-bottom: 28px;
+      padding-bottom: 26px;
+      border-bottom: 1px solid var(--card-border);
+    }
+    .content-block:last-of-type { margin-bottom: 18px; border-bottom: none; padding-bottom: 4px; }
+
+    .block-head { display: flex; align-items: center; gap: 11px; margin-bottom: 12px; }
+    .block-badge {
+      width: 28px; height: 28px; border-radius: 999px;
+      border: 1px solid rgba(178, 141, 255, 0.38);
+      background: var(--accent-soft); color: var(--accent-strong);
+      font-size: 12.5px; font-weight: 800; display: grid; place-items: center; flex-shrink: 0;
+    }
+    .block-head h3 { font-size: 17px; font-weight: 800; line-height: 1.48; }
+    .block-text { font-size: 15px; color: var(--text-soft); line-height: 2.08; }
+    .block-list { list-style: none; margin-top: 12px; display: flex; flex-direction: column; gap: 12px; }
+    .block-list li { position: relative; padding-right: 18px; font-size: 14.8px; color: var(--text-soft); line-height: 2.02; }
+    .block-list li::before { content: ""; position: absolute; right: 0; top: 13px; width: 6px; height: 6px; border-radius: 999px; background: var(--accent); }
+    .ar-term { font-family: "Amiri", serif; font-size: 1.1em; color: var(--accent-strong); padding: 0 3px; }
+
+    .example-callout {
+      margin-top: 14px; padding: 14px 18px; border-radius: 20px;
+      background: rgba(216, 168, 255, 0.085); border: 1px solid rgba(216, 168, 255, 0.24);
+      font-size: 14.3px; color: var(--text-soft); line-height: 1.98;
+    }
+    .example-callout strong { color: var(--frost); }
+
+    /* Scannable Comparison Tables inside Content Blocks */
+    .info-table-wrap {
+      margin-top: 14px;
+      overflow-x: auto;
+      border-radius: 20px;
+      border: 1px solid var(--card-border);
+      background: rgba(255, 255, 255, 0.024);
+    }
+    html[data-theme="light"] .info-table-wrap { background: rgba(255, 255, 255, 0.65); }
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.7px;
+      line-height: 1.85;
+      min-width: 480px;
+    }
+    .info-table th, .info-table td {
+      padding: 11px 14px;
+      text-align: right;
+      border-bottom: 1px solid var(--card-border);
+      vertical-align: top;
+    }
+    .info-table tr:last-child td { border-bottom: none; }
+    .info-table th {
+      font-weight: 800;
+      color: var(--accent-strong);
+      background: rgba(178, 141, 255, 0.09);
+      white-space: nowrap;
+    }
+    html[data-theme="light"] .info-table th { background: rgba(108, 63, 209, 0.08); }
+    .info-table td { color: var(--text-soft); }
+    .info-table td strong { color: var(--text); }
+
+    .quiz-box { margin-top: 22px; padding: clamp(18px, 3vw, 26px); border-radius: 26px; border: 1px solid var(--card-border); background: rgba(255, 255, 255, 0.028); }
+    .quiz-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
+    .quiz-top h4 { font-size: 15.5px; font-weight: 800; }
+    .quiz-count { font-size: 12px; color: var(--muted); }
+    .q-item { margin-bottom: 18px; }
+    .q-text { font-size: 14.3px; font-weight: 700; margin-bottom: 10px; line-height: 1.82; }
+    .q-opts { display: flex; flex-direction: column; gap: 8px; }
+    .q-opt {
+      text-align: right; font-family: inherit; font-size: 13.6px; line-height: 1.78;
+      padding: 11px 15px; border-radius: 16px; border: 1px solid var(--card-border);
+      background: rgba(255, 255, 255, 0.028); color: var(--text-soft); cursor: pointer;
+      transition: all 0.2s var(--spring);
+    }
+    .q-opt:hover { border-color: rgba(178, 141, 255, 0.50); color: var(--text); }
+    .q-opt.selected { border-color: var(--accent); background: var(--accent-soft); color: var(--text); }
+    .q-opt.correct { border-color: var(--frost); background: rgba(216, 168, 255, 0.20); color: var(--text); }
+    .q-opt.wrong { border-color: var(--danger); background: rgba(240, 128, 152, 0.16); color: var(--text); }
+
+    .quiz-actions { display: flex; align-items: center; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+    .btn-primary {
+      border: 1px solid rgba(178, 141, 255, 0.50);
+      background: linear-gradient(135deg, rgba(178, 141, 255, 0.26), rgba(134, 94, 224, 0.18));
+      color: var(--text); font-family: inherit; font-size: 13px; font-weight: 700;
+      padding: 10px 20px; border-radius: 77px; cursor: pointer;
+      transition: transform 0.18s var(--spring), box-shadow 0.2s ease;
+    }
+    .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(178, 141, 255, 0.20); }
+    .btn-primary:active { transform: scale(0.96); }
+    .btn-ghost {
+      border: 1px solid var(--card-border); background: transparent; color: var(--muted);
+      font-family: inherit; font-size: 12.5px; font-weight: 600;
+      padding: 10px 16px; border-radius: 77px; cursor: pointer; transition: color 0.2s ease, border-color 0.2s ease;
+    }
+    .btn-ghost:hover { color: var(--text); border-color: var(--accent); }
+    .quiz-result { margin-top: 14px; padding: 14px 16px; border-radius: 18px; font-size: 13.8px; line-height: 1.9; display: none; }
+    .quiz-result.show { display: block; }
+    .quiz-result.pass { background: rgba(216, 168, 255, 0.15); border: 1px solid rgba(216, 168, 255, 0.36); }
+    .quiz-result.warn { background: rgba(178, 141, 255, 0.14); border: 1px solid rgba(178, 141, 255, 0.34); }
+    .chapter-pager { margin-top: 18px; display: flex; justify-content: space-between; gap: 10px; }
+
+    /* ==================== TAB 2: UNSCRAMBLED RTL TREE DIAGRAM ==================== */
+    .diagram-card { padding: 18px; }
+    .diagram-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+    .diagram-filters { display: flex; flex-wrap: wrap; gap: 6px; }
+    .filter-pill {
+      border: 1px solid var(--card-border); background: rgba(255, 255, 255, 0.04);
+      color: var(--muted); font-family: inherit; font-size: 12px; font-weight: 600;
+      padding: 7px 12px; border-radius: 77px; cursor: pointer; transition: all 0.2s var(--spring);
+    }
+    .filter-pill.active, .filter-pill:hover { border-color: var(--accent); background: var(--accent-soft); color: var(--text); }
+
+    .zoom-group {
+      display: inline-flex; align-items: center; gap: 4px; padding: 4px;
+      border-radius: 77px; border: 1px solid var(--card-border); background: rgba(255, 255, 255, 0.04);
+    }
+    .zoom-btn {
+      border: none; background: transparent; color: var(--text); font-family: inherit;
+      font-size: 12.5px; font-weight: 700; min-width: 32px; height: 28px;
+      padding: 0 8px; border-radius: 77px; cursor: pointer;
+    }
+    .zoom-btn:hover { background: var(--accent-soft); color: var(--accent-strong); }
+
+    .diagram-viewport {
+      width: 100%;
+      height: 520px;
+      overflow: auto;
+      direction: ltr;
+      border-radius: 22px;
+      border: 1px solid var(--card-border);
+      background: rgba(10, 7, 18, 0.56);
+      position: relative;
+      cursor: grab;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-overflow-scrolling: touch;
+    }
+    html[data-theme="light"] .diagram-viewport { background: rgba(255, 255, 255, 0.68); }
+    .diagram-viewport.is-panning, .diagram-viewport.is-panning * { cursor: grabbing !important; }
+
+    .diagram-canvas {
+      display: inline-block;
+      transform-origin: top left;
+      transition: transform 0.2s var(--spring);
+      padding: 18px;
+    }
+
+    .svg-node rect { transition: filter 0.2s ease, stroke-width 0.2s ease; }
+    .svg-node:hover rect { filter: brightness(1.12); }
+    .svg-node.is-selected rect { stroke-width: 2.6 !important; stroke-opacity: 1 !important; filter: drop-shadow(0 0 10px rgba(178, 141, 255, 0.40)); }
+
+    .diagram-inspector {
+      margin-top: 14px; padding: 14px 18px; border-radius: 22px;
+      border: 1px solid var(--card-border); background: rgba(255, 255, 255, 0.035);
+      display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+    }
+    .insp-title { font-size: 14.5px; font-weight: 800; color: var(--accent-strong); }
+    .insp-sub { font-size: 13.5px; color: var(--text-soft); margin-top: 2px; line-height: 1.75; }
+    .insp-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    /* ==================== TAB 3: MONOCHROME APPLE KEYNOTE MOTION ENGINE (DESKTOP + MOBILE) ==================== */
+    .keynote-wrapper {
+      position: relative;
+      border-radius: 32px;
+      overflow: hidden;
+      background: #020305;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: 0 38px 96px rgba(0, 0, 0, 0.80);
+      min-height: 670px;
+      display: flex;
+      flex-direction: column;
+      color: #ffffff;
+      touch-action: pan-y;
+    }
+    .keynote-wrapper:fullscreen { border-radius: 0; border: none; min-height: 100dvh; }
+
+    .kn-studio-light {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(620px 360px at var(--lx, 50%) var(--ly, 44%), rgba(255, 255, 255, 0.088), transparent 70%),
+        radial-gradient(480px 300px at 50% 96%, rgba(192, 206, 228, 0.048), transparent 70%);
+      transition: opacity 0.6s ease;
+    }
+
+    .kn-studio-grid {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.022) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(ellipse 74% 64% at 50% 50%, black 10%, transparent 76%);
+      -webkit-mask-image: radial-gradient(ellipse 74% 64% at 50% 50%, black 10%, transparent 76%);
+    }
+
+    .kn-top {
+      position: relative;
+      z-index: 8;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 18px 22px 10px;
+    }
+
+    .kn-ch-pills {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+
+    .kn-ch-btn {
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.035);
+      color: rgba(255, 255, 255, 0.56);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 77px;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all 0.24s var(--spring);
+    }
+    .kn-ch-btn:hover { color: rgba(255, 255, 255, 0.88); border-color: rgba(255, 255, 255, 0.30); }
+    .kn-ch-btn.active {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.48);
+      color: #ffffff;
+    }
+
+    .kn-progress-bar {
+      position: relative;
+      z-index: 8;
+      display: flex;
+      gap: 6px;
+      padding: 0 22px;
+    }
+    .kn-seg { flex: 1; height: 1.5px; border-radius: 999px; background: rgba(255, 255, 255, 0.12); overflow: hidden; }
+    .kn-seg-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0.58), #ffffff);
+      transition: width 0.58s var(--spring-cine);
+    }
+
+    .kn-stage {
+      position: relative;
+      z-index: 4;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 18px clamp(16px, 4.2vw, 52px) 84px;
+      cursor: pointer;
+      user-select: none;
+      -webkit-user-select: none;
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+
+    .kn-hero-anchor {
+      position: relative;
+      width: 100%;
+      min-height: 62px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      z-index: 6;
+      flex-shrink: 0;
+    }
+
+    .kn-hero-block {
+      position: relative;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      max-width: min(760px, 100%);
+      transform-origin: right top;
+      will-change: transform, opacity, filter;
+      transition:
+        transform 0.92s var(--spring-cine),
+        opacity 0.55s ease,
+        filter 0.72s var(--spring-cine);
+    }
+
+    .kn-hero-block.is-entering {
+      opacity: 0;
+      filter: blur(22px);
+    }
+
+    .kn-hero-block.is-docked {
+      align-items: flex-start;
+      text-align: right;
+    }
+
+    .kn-kicker {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: rgba(206, 214, 226, 0.60);
+      margin-bottom: 8px;
+      transition: font-size 0.6s var(--spring-cine), margin-bottom 0.6s var(--spring-cine);
+    }
+    .kn-hero-block.is-docked .kn-kicker {
+      font-size: 11px;
+      margin-bottom: 3px;
+    }
+
+    .kn-title {
+      font-size: clamp(23px, 4.6vw, 44px);
+      font-weight: 900;
+      line-height: 1.3;
+      letter-spacing: -0.025em;
+      background: linear-gradient(180deg, #ffffff 34%, #b5c0cf 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .kn-sub-line {
+      font-size: clamp(14px, 2vw, 17px);
+      color: rgba(202, 210, 222, 0.58);
+      margin-top: 10px;
+      max-height: 54px;
+      overflow: hidden;
+      transition: opacity 0.42s ease, max-height 0.52s var(--spring-cine), margin-top 0.52s var(--spring-cine);
+    }
+    .kn-hero-block.is-docked .kn-sub-line {
+      opacity: 0;
+      max-height: 0;
+      margin-top: 0;
+    }
+
+    .kn-dock-rule {
+      width: 100%;
+      height: 1px;
+      margin-top: 10px;
+      background: linear-gradient(270deg, rgba(255, 255, 255, 0.34), rgba(255, 255, 255, 0.08) 55%, transparent);
+      transform-origin: right center;
+      transform: scaleX(0);
+      opacity: 0;
+      transition: transform 0.85s var(--spring-cine) 0.14s, opacity 0.5s ease 0.14s;
+    }
+    .kn-stage.is-open .kn-dock-rule { transform: scaleX(1); opacity: 1; }
+
+    .kn-center-arena {
+      flex: 1;
+      width: 100%;
+      max-width: 740px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      padding-top: 12px;
+      transition: opacity 0.25s ease, transform 0.32s var(--spring), filter 0.25s ease;
+    }
+
+    .kn-center-arena.is-exiting {
+      opacity: 0;
+      filter: blur(12px);
+      transform: translate3d(0, -18px, 0) scale(0.975);
+    }
+
+    .kn-copy-stage {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
+      transition: transform 0.78s var(--spring-cine);
+    }
+    .kn-center-arena.has-motion .kn-copy-stage {
+      transform: translate3d(0, -4px, 0);
+    }
+
+    .kn-stagger-1 { animation: knBlurRise 0.62s var(--spring-cine) 0.04s both; }
+    .kn-stagger-2 { animation: knBlurRise 0.72s var(--spring-cine) 0.14s both; }
+    .kn-stagger-3 { animation: knBlurRise 0.78s var(--spring-cine) 0.26s both; }
+    .kn-stagger-4 { animation: knBlurRise 0.78s var(--spring-cine) 0.38s both; }
+
+    @keyframes knBlurRise {
+      from { opacity: 0; transform: translate3d(0, 26px, 0) scale(0.985); filter: blur(12px); }
+      to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); filter: blur(0px); }
+    }
+
+    .kn-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: rgba(218, 226, 238, 0.78);
+      padding: 4px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: rgba(255, 255, 255, 0.045);
+    }
+
+    .kn-lead {
+      font-size: clamp(18px, 3vw, 26px);
+      font-weight: 800;
+      line-height: 1.48;
+      color: #ffffff;
+      max-width: 670px;
+      letter-spacing: -0.015em;
+    }
+
+    .kn-desc {
+      font-size: clamp(13.8px, 2vw, 16.5px);
+      font-weight: 400;
+      line-height: 1.95;
+      color: rgba(216, 223, 234, 0.82);
+      max-width: 630px;
+    }
+    .kn-desc strong { color: #ffffff; font-weight: 700; }
+
+    .kn-key-pill {
+      font-size: clamp(13px, 1.8vw, 15px);
+      font-weight: 700;
+      color: rgba(235, 240, 248, 0.90);
+      padding: 4px 15px;
+      border-right: 1.5px solid rgba(255, 255, 255, 0.38);
+    }
+
+    .kn-motion-slot {
+      width: 100%;
+      max-width: 630px;
+      min-height: 0;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transform: translate3d(0, 28px, 0) scale(0.95);
+      filter: blur(10px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition:
+        max-height 0.78s var(--spring-cine),
+        opacity 0.68s var(--spring-cine) 0.06s,
+        transform 0.82s var(--spring-cine) 0.04s,
+        filter 0.68s var(--spring-cine) 0.06s;
+    }
+
+    .kn-motion-slot.is-visible {
+      max-height: 270px;
+      min-height: 175px;
+      opacity: 1;
+      overflow: visible;
+      transform: translate3d(0, 0, 0) scale(1);
+      filter: blur(0px);
+    }
+
+    .kn-motion-slot svg {
+      width: 100%;
+      max-width: 610px;
+      height: auto;
+      display: block;
+      overflow: visible;
+    }
+
+    /* ==================== 60FPS GPU LIVING MONOCHROME MOTION PRIMITIVES ==================== */
+    .m-draw {
+      stroke-dasharray: 900;
+      stroke-dashoffset: 900;
+      animation: mDraw 1.05s var(--spring-cine) var(--d, 0.14s) forwards;
+    }
+    @keyframes mDraw { to { stroke-dashoffset: 0; } }
+
+    .m-pop {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+      transform: scale(0.72) translateY(10px);
+      animation: mPop 0.76s var(--spring-bounce) var(--d, 0.08s) forwards;
+    }
+    @keyframes mPop { to { opacity: 1; transform: scale(1) translateY(0); } }
+
+    .m-slide-r {
+      opacity: 0;
+      transform: translateX(-56px);
+      animation: mSlideZero 0.90s var(--spring-cine) var(--d, 0.08s) forwards;
+    }
+    .m-slide-l {
+      opacity: 0;
+      transform: translateX(56px);
+      animation: mSlideZero 0.90s var(--spring-cine) var(--d, 0.08s) forwards;
+    }
+    .m-rise {
+      opacity: 0;
+      transform: translateY(28px);
+      animation: mRiseZero 0.92s var(--spring-cine) var(--d, 0.14s) forwards;
+    }
+    @keyframes mSlideZero { to { opacity: 1; transform: translateX(0); } }
+    @keyframes mRiseZero { to { opacity: 1; transform: translateY(0); } }
+
+    .m-ripple {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mRipple 2.7s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+    @keyframes mRipple {
+      0% { transform: scale(0.84); opacity: 0.72; }
+      100% { transform: scale(1.75); opacity: 0; }
+    }
+
+    .m-orbit {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mSpin 14s linear infinite;
+    }
+    .m-orbit-rev {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mSpinRev 10s linear infinite;
+    }
+    @keyframes mSpin { to { transform: rotate(360deg); } }
+    @keyframes mSpinRev { to { transform: rotate(-360deg); } }
+
+    .m-flow {
+      stroke-dasharray: 7 13;
+      animation: mFlow 1.45s linear infinite;
+    }
+    .m-flow-rev {
+      stroke-dasharray: 7 13;
+      animation: mFlowRev 1.45s linear infinite;
+    }
+    @keyframes mFlow { to { stroke-dashoffset: -40; } }
+    @keyframes mFlowRev { to { stroke-dashoffset: 40; } }
+
+    .m-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mPulse 2.4s ease-in-out infinite;
+    }
+    @keyframes mPulse {
+      0%, 100% { opacity: 0.55; transform: scale(0.97); }
+      50% { opacity: 1; transform: scale(1.04); }
+    }
+
+    .m-tilt {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mTilt 3.2s var(--spring-cine) infinite alternate;
+    }
+    @keyframes mTilt {
+      0% { transform: rotate(0deg); }
+      45% { transform: rotate(-8deg); }
+      100% { transform: rotate(-16deg); }
+    }
+
+    .m-shatter {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mShatter 2.2s var(--spring-cine) 0.45s infinite alternate;
+    }
+    @keyframes mShatter {
+      0% { transform: scale(0.86); opacity: 0.5; }
+      100% { transform: scale(1.14); opacity: 1; }
+    }
+
+    /* ==================== COMPACT BOTTOM-CORNER LIQUID GLASS PREV/NEXT + MINIMAL FOOTER ==================== */
+    .kn-corner-btn {
+      position: absolute;
+      bottom: 18px;
+      z-index: 10;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: transform 0.22s var(--spring), opacity 0.24s ease;
+    }
+    .kn-corner-btn.prev-corner { right: 18px; }
+    .kn-corner-btn.next-corner { left: 18px; }
+    .kn-corner-btn:hover { transform: scale(1.08); }
+    .kn-corner-btn:active { transform: scale(0.92); }
+    .kn-corner-btn svg { position: relative; z-index: 3; width: 18px; height: 18px; }
+
+    .kn-corner-btn::before {
+      background:
+        radial-gradient(circle 22px at 18% 12%, rgba(255, 255, 255, 0.90) 0%, rgba(255, 255, 255, 0.22) 48%, transparent 78%),
+        radial-gradient(circle 22px at 82% 88%, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.14) 48%, transparent 78%),
+        rgba(255, 255, 255, 0.06);
+    }
+
+    html[data-theme="light"] .keynote-wrapper .kn-corner-btn {
+      background: linear-gradient(172deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0.03) 52%, rgba(0, 0, 0, 0.12) 100%);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.54), inset 0 -6px 12px rgba(0, 0, 0, 0.22);
+      color: #ffffff;
+    }
+    html[data-theme="light"] .keynote-wrapper .kn-corner-btn::before {
+      background:
+        radial-gradient(circle 22px at 18% 12%, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0.22) 48%, transparent 78%),
+        radial-gradient(circle 22px at 82% 88%, rgba(255, 255, 255, 0.60) 0%, rgba(255, 255, 255, 0.14) 48%, transparent 78%),
+        rgba(255, 255, 255, 0.06);
+    }
+
+    .kn-bottom-meta {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 8;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      pointer-events: none;
+      max-width: calc(100% - 140px);
+    }
+
+    .kn-dots { display: flex; align-items: center; gap: 5px; flex-wrap: nowrap; }
+    .kn-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.20);
+      transition: width 0.36s var(--spring), background 0.36s ease;
+    }
+    .kn-dot.on { width: 16px; background: rgba(255, 255, 255, 0.88); }
+
+    .kn-meta-text {
+      font-size: 11px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.44);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      padding: 10px 18px;
+      border-radius: 77px;
+      background: rgba(18, 12, 32, 0.94);
+      color: #f6f3fc;
+      border: 1px solid rgba(214, 198, 255, 0.22);
+      font-size: 12.5px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.32s var(--spring);
+      z-index: 80;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* ==================== MOBILE EXCELLENCE (360px - 640px) ==================== */
+    @media (max-width: 640px) {
+      .app-shell { padding: 10px 11px 64px; }
+      .top-bar-wrap { top: 8px; margin-bottom: 10px; }
+      .top-bar { padding: 7px 11px; min-height: 50px; gap: 8px; }
+      .brand-gem { width: 30px; height: 30px; }
+      .brand-text { flex-direction: column; align-items: flex-start; gap: 0; line-height: 1.25; }
+      .brand-title { font-size: 13.5px; }
+      .brand-sub { font-size: 10.5px; }
+
+      .hero { padding: 10px 4px 16px; gap: 8px; }
+      .mode-switch-stage { padding: 12px 14px; }
+      .mode-switch { height: 52px; width: min(352px, 92vw); }
+      .mode-tab { font-size: 12.5px; gap: 5px; }
+
+      .chapter-strip { justify-content: flex-start; flex-wrap: nowrap; padding-bottom: 10px; -webkit-overflow-scrolling: touch; }
+      .ch-pill { padding: 8px 13px; font-size: 12px; }
+      .chapter-card { padding: 18px 16px; border-radius: 24px; }
+      .diagram-card { padding: 13px; border-radius: 24px; }
+      .diagram-viewport { height: 420px; }
+
+      .keynote-wrapper {
+        min-height: min(630px, calc(100dvh - 148px));
+        border-radius: 24px;
+      }
+      .kn-top {
+        padding: 13px 13px 8px;
+        gap: 8px;
+      }
+      .kn-ch-pills {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 2px;
+      }
+      .kn-ch-pills::-webkit-scrollbar { display: none; }
+      .kn-ch-btn { font-size: 11px; padding: 5px 10px; }
+      .kn-progress-bar { padding: 0 13px; gap: 4px; }
+
+      .kn-stage { padding: 12px 14px 76px; }
+      .kn-hero-anchor { min-height: 46px; }
+      .kn-dock-rule { margin-top: 8px; }
+      .kn-center-arena { gap: 14px; padding-top: 8px; }
+      .kn-copy-stage { gap: 8px; }
+      .kn-lead { font-size: clamp(16.5px, 4.6vw, 22px); line-height: 1.48; }
+      .kn-desc { font-size: 13.4px; line-height: 1.88; }
+      .kn-key-pill { font-size: 13px; padding: 3px 11px; }
+      .kn-motion-slot.is-visible {
+        max-height: 245px;
+        min-height: 150px;
+      }
+
+      .kn-corner-btn { width: 40px; height: 40px; bottom: 13px; }
+      .kn-corner-btn.prev-corner { right: 13px; }
+      .kn-corner-btn.next-corner { left: 13px; }
+      .kn-bottom-meta { bottom: 15px; max-width: calc(100% - 116px); }
+      .kn-meta-text { font-size: 10.2px; }
+    }
+
+    @media print {
+      .ambient-world, .top-bar-wrap, .mode-switch-stage, .chapter-strip, .quiz-box, .chapter-pager, .launch-present-btn, .toast, #viewChart, #viewPresent {
+        display: none !important;
+      }
+      body, html { background: #fff !important; color: #111 !important; }
+      .lg-card { background: #fff !important; border: 1px solid #ddd !important; box-shadow: none !important; }
+      .block-text, .block-list li, .info-table td { color: #111 !important; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Pure Achromatic Liquid Glass SVG Filters (Clean Snell Edge Refraction, ZERO Rainbow Text Smear) -->
+  <svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true">
+    <defs>
+      <filter id="lg-top-filter" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feImage id="lgTopMap" x="0" y="0" width="888" height="54" preserveAspectRatio="none" result="dispMap" />
+        <feDisplacementMap in="SourceGraphic" in2="dispMap" scale="22" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+
+      <filter id="lg-pill-filter" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feImage id="lgPillMap" x="0" y="0" width="372" height="58" preserveAspectRatio="none" result="dispMap" />
+        <feDisplacementMap in="SourceGraphic" in2="dispMap" scale="28" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+
+      <filter id="lg-btn-prev-filter" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feImage id="lgPrevMap" x="0" y="0" width="44" height="44" preserveAspectRatio="none" result="dispMap" />
+        <feDisplacementMap in="SourceGraphic" in2="dispMap" scale="18" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+
+      <filter id="lg-btn-next-filter" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feImage id="lgNextMap" x="0" y="0" width="44" height="44" preserveAspectRatio="none" result="dispMap" />
+        <feDisplacementMap in="SourceGraphic" in2="dispMap" scale="18" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- Living Royal Amethyst & Pearl Atmosphere -->
+  <div class="ambient-world" aria-hidden="true">
+    <div class="aurora-orb orb-1" id="orb1"></div>
+    <div class="aurora-orb orb-2" id="orb2"></div>
+    <div class="aurora-orb orb-3" id="orb3"></div>
+    <div class="aurora-orb orb-4" id="orb4"></div>
+    <div class="hero-grid"></div>
+    <div class="grain-layer"></div>
+  </div>
+
+  <div class="app-shell">
+    <!-- Top Bar: Corner-Lit Apple Liquid Glass -->
+    <div class="top-bar-wrap">
+      <header class="top-bar lg-crystal" id="lgTopBar">
+        <div class="brand">
+          <div class="brand-gem" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+              <polyline points="2 17 12 22 22 17"></polyline>
+              <polyline points="2 12 12 17 22 12"></polyline>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-title">نهایة الحکمة</span>
+            <span class="brand-sub">سامانه مطالعه راحت</span>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button type="button" class="glass-icon-btn" id="themeBtn" aria-label="تغییر حالت تاریک و روشن" title="تغییر حالت تاریک و روشن">
+            <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </button>
+          <button type="button" class="glass-icon-btn" id="printBtn" aria-label="چاپ یا ذخیره PDF" title="چاپ / ذخیره PDF">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+          </button>
+        </div>
+      </header>
+    </div>
+
+    <!-- Hero (Zero Meta Pill Above Title) + Nested Translucent Liquid Glass Switch -->
+    <section class="hero">
+      <h1 class="hero-title">مرحله چهارم: موادّ قضایا (وجوب، امکان، امتناع)</h1>
+      <div class="hero-sub">فصل ۱ تا پایان فصل ۷ · فقط نکات کلیدی و امتحانی با بیان ساده و سریع</div>
+
+      <div class="mode-switch-stage">
+        <div class="mode-switch lg-crystal" id="modeSwitch" data-active="content" role="tablist" aria-label="حالت مطالعه">
+          <div class="mode-thumb" aria-hidden="true"></div>
+
+          <button type="button" class="mode-tab active" id="tabContent" role="tab" aria-selected="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+            <span>محتوا</span>
+          </button>
+
+          <button type="button" class="mode-tab" id="tabChart" role="tab" aria-selected="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"></rect><rect x="14" y="3" width="7" height="7" rx="2"></rect><rect x="14" y="14" width="7" height="7" rx="2"></rect><path d="M10 6.5h4M17.5 10v4"></path></svg>
+            <span>نمودار</span>
+          </button>
+
+          <button type="button" class="mode-tab" id="tabPresent" role="tab" aria-selected="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+            <span>نمایش</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 1: CONTENT ==================== -->
+    <main id="viewContent" class="view-panel active">
+      <nav class="chapter-strip" id="chapterStrip" aria-label="فصول مرحله چهارم"></nav>
+      <article class="lg-card chapter-card" id="chapterStage"></article>
+      <div class="chapter-pager">
+        <button type="button" class="btn-ghost" id="prevChBtn">فصل قبلی</button>
+        <button type="button" class="btn-ghost" id="nextChBtn">فصل بعدی</button>
+      </div>
+    </main>
+
+    <!-- ==================== TAB 2: CLEAN RTL TREE DIAGRAM ==================== -->
+    <section id="viewChart" class="view-panel">
+      <div class="lg-card diagram-card">
+        <div class="diagram-toolbar">
+          <div class="diagram-filters" id="diagramFilters"></div>
+          <div class="zoom-group">
+            <button type="button" class="zoom-btn" id="zoomOutBtn" aria-label="کوچک‌نمایی">−</button>
+            <button type="button" class="zoom-btn" id="zoomResetBtn" aria-label="اندازه اصلی">۱۰۰٪</button>
+            <button type="button" class="zoom-btn" id="zoomInBtn" aria-label="بزرگ‌نمایی">+</button>
+          </div>
+        </div>
+        <div class="diagram-viewport" id="diagramViewport">
+          <div class="diagram-canvas" id="diagramCanvas">
+            <svg id="stageDiagramSvg" dir="ltr" width="1040" height="760" viewBox="0 0 1040 760" xmlns="http://www.w3.org/2000/svg"></svg>
+          </div>
+        </div>
+        <div class="diagram-inspector">
+          <div>
+            <div class="insp-title" id="inspTitle">مرحله چهارم: موادّ قضایا (فصول ۱ تا ۷)</div>
+            <div class="insp-sub" id="inspSub">روی هر گره کلیک کن تا توضیح خلاصه‌اش را ببینی؛ روی نمودار بکش تا جابه‌جا شوی.</div>
+          </div>
+          <div class="insp-actions">
+            <button type="button" class="btn-primary" id="inspJumpBtn">رفتن به این فصل</button>
+            <button type="button" class="btn-ghost" id="inspPresentBtn">پخش نمایش</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: MONOCHROME APPLE KEYNOTE MOTION STAGE ==================== -->
+    <section id="viewPresent" class="view-panel">
+      <div class="keynote-wrapper" id="keynoteWrap">
+        <div class="kn-studio-light" id="knStudioLight" aria-hidden="true"></div>
+        <div class="kn-studio-grid" aria-hidden="true"></div>
+
+        <div class="kn-top">
+          <div class="kn-ch-pills" id="knChPills"></div>
+          <button type="button" class="kn-ch-btn" id="knFullscreenBtn" aria-label="تمام‌صفحه">تمام‌صفحه</button>
+        </div>
+
+        <div class="kn-progress-bar" id="knProgressBar"></div>
+
+        <div class="kn-stage" id="knStage" tabindex="0" aria-label="صحنه نمایش — برای گام بعدی لمس یا کلیک کن">
+          <div class="kn-hero-anchor" id="knHeroAnchor">
+            <div class="kn-hero-block" id="knHeroBlock">
+              <div class="kn-kicker" id="knKicker"></div>
+              <h2 class="kn-title" id="knTitle"></h2>
+              <div class="kn-sub-line" id="knSubLine"></div>
+            </div>
+            <div class="kn-dock-rule" aria-hidden="true"></div>
+          </div>
+
+          <div class="kn-center-arena" id="knCenterArena">
+            <div class="kn-copy-stage" id="knCopyStage"></div>
+            <div class="kn-motion-slot" id="knMotionSlot"></div>
+          </div>
+        </div>
+
+        <!-- Compact Bottom-Right Liquid Glass Previous Button -->
+        <button type="button" class="kn-corner-btn prev-corner lg-crystal" id="knPrevBtn" aria-label="گام قبلی" title="قبلی">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+
+        <!-- Minimal Center Progress Pips -->
+        <div class="kn-bottom-meta">
+          <div class="kn-dots" id="knDots"></div>
+          <div class="kn-meta-text" id="knMetaText"></div>
+        </div>
+
+        <!-- Compact Bottom-Left Liquid Glass Next Button -->
+        <button type="button" class="kn-corner-btn next-corner lg-crystal" id="knNextBtn" aria-label="گام بعدی" title="بعدی">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const STORE = 'nahayat_s4_v1_';
+      const getStore = (k, fb) => { try { const v = localStorage.getItem(STORE + k); return v !== null ? v : fb; } catch (e) { return fb; } };
+      const setStore = (k, v) => { try { localStorage.setItem(STORE + k, String(v)); } catch (e) {} };
+      const fa = (n) => String(n).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[Number(d)]);
+
+      const toastEl = document.getElementById('toast');
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2800);
+      }
+
+      // ==================== ACHROMATIC SNELL BEVEL REFRACTION ====================
+      const isChromium = Boolean(window.chrome) || /Edg\/|Chrome\/|CriOS\/|Chromium\//.test(navigator.userAgent);
+
+      function squircleHeight(t) {
+        const c = Math.max(0, Math.min(1, t));
+        return Math.pow(Math.max(0, 1 - Math.pow(1 - c, 4)), 0.25);
+      }
+
+      function snellOffset(t) {
+        const eps = 0.004;
+        const deriv = (squircleHeight(t + eps) - squircleHeight(t - eps)) / (2 * eps);
+        const nLen = Math.hypot(-deriv, 1);
+        const sin1 = Math.min(0.99, Math.abs(deriv) / nLen);
+        const sin2 = sin1 / 1.5;
+        const cos2 = Math.sqrt(Math.max(0.0001, 1 - sin2 * sin2));
+        return Math.min(1, (sin1 - sin2 * cos2) * 1.35 * (t * t));
+      }
+
+      const snellLUT = new Float32Array(256);
+      (function () {
+        let maxD = 0.0001;
+        for (let i = 0; i < 256; i++) { snellLUT[i] = snellOffset(i / 255); if (snellLUT[i] > maxD) maxD = snellLUT[i]; }
+        for (let i = 0; i < 256; i++) snellLUT[i] /= maxD;
+      })();
+
+      function buildDispMap(w, h, radius, bezel) {
+        const W = Math.max(36, Math.round(w)), H = Math.max(36, Math.round(h));
+        const c = document.createElement('canvas');
+        c.width = W; c.height = H;
+        const ctx = c.getContext('2d');
+        const img = ctx.createImageData(W, H);
+        const d = img.data;
+
+        const r = Math.max(4, Math.min(radius, Math.min(W, H) / 2));
+        const bz = Math.max(5, Math.min(bezel, Math.min(W, H) / 2));
+        const hw = W / 2, hh = H / 2, ix = hw - r, iy = hh - r;
+
+        for (let py = 0; py < H; py++) {
+          for (let px = 0; px < W; px++) {
+            const lx = px - hw, ly = py - hh;
+            const qx = Math.abs(lx) - ix, qy = Math.abs(ly) - iy;
+            const ox = Math.max(qx, 0), oy = Math.max(qy, 0);
+            const sdf = Math.hypot(ox, oy) + Math.min(Math.max(qx, qy), 0) - r;
+            let nx = 0, ny = 0, mag = 0;
+            if (sdf <= 0 && sdf > -bz) {
+              const t = 1 + sdf / bz;
+              mag = snellLUT[Math.max(0, Math.min(255, Math.round(t * 255)))];
+              if (qx > 0 && qy > 0) {
+                const len = Math.max(0.0001, Math.hypot(ox, oy));
+                nx = (ox / len) * (lx < 0 ? -1 : 1);
+                ny = (oy / len) * (ly < 0 ? -1 : 1);
+              } else if (qx > qy) { nx = lx < 0 ? -1 : 1; }
+              else { ny = ly < 0 ? -1 : 1; }
+            }
+            const i = (py * W + px) * 4;
+            d[i] = Math.round(128 + nx * mag * 127);
+            d[i + 1] = Math.round(128 + ny * mag * 127);
+            d[i + 2] = 128;
+            d[i + 3] = 255;
+          }
+        }
+        ctx.putImageData(img, 0, 0);
+        return { url: c.toDataURL('image/png'), W, H };
+      }
+
+      const opticalTargets = [
+        { el: document.getElementById('lgTopBar'), mapEl: document.getElementById('lgTopMap'), filterId: 'lg-top-filter', bezel: 9, radius: 77, blur: 6 },
+        { el: document.getElementById('modeSwitch'), mapEl: document.getElementById('lgPillMap'), filterId: 'lg-pill-filter', bezel: 10, radius: 77, blur: 3 },
+        { el: document.getElementById('knPrevBtn'), mapEl: document.getElementById('lgPrevMap'), filterId: 'lg-btn-prev-filter', bezel: 8, radius: 22, blur: 4 },
+        { el: document.getElementById('knNextBtn'), mapEl: document.getElementById('lgNextMap'), filterId: 'lg-btn-next-filter', bezel: 8, radius: 22, blur: 4 }
+      ];
+
+      function refreshOpticalGlass() {
+        if (!isChromium) return;
+        opticalTargets.forEach((t) => {
+          if (!t.el || !t.mapEl) return;
+          const rect = t.el.getBoundingClientRect();
+          if (rect.width < 20 || rect.height < 20) return;
+          const m = buildDispMap(rect.width, rect.height, t.radius, t.bezel);
+          t.mapEl.setAttribute('width', String(m.W));
+          t.mapEl.setAttribute('height', String(m.H));
+          t.mapEl.setAttribute('href', m.url);
+          const bf = `url(#${t.filterId}) blur(${t.blur}px) saturate(145%) brightness(1.04)`;
+          t.el.style.backdropFilter = bf;
+          t.el.style.webkitBackdropFilter = bf;
+        });
+      }
+
+      document.addEventListener('pointermove', (e) => {
+        const el = e.target.closest('.lg-crystal');
+        if (!el) return;
+        const r = el.getBoundingClientRect();
+        el.style.setProperty('--mx', ((e.clientX - r.left) / Math.max(1, r.width) * 100).toFixed(1) + '%');
+        el.style.setProperty('--my', ((e.clientY - r.top) / Math.max(1, r.height) * 100).toFixed(1) + '%');
+      }, { passive: true });
+
+      (function initAurora() {
+        const orbs = ['orb1', 'orb2', 'orb3', 'orb4'].map((id) => document.getElementById(id));
+        let smoothP = 0, vel = 0, lastS = window.scrollY, t = 0;
+        function tick() {
+          t += 0.006;
+          const maxS = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+          const curS = window.scrollY;
+          vel = vel * 0.86 + (curS - lastS) * 0.035;
+          lastS = curS;
+          smoothP += (Math.max(0, Math.min(1, curS / maxS)) - smoothP) * 0.055;
+          const kick = Math.max(-20, Math.min(20, vel));
+          orbs[0].style.transform = `translate3d(${(Math.sin(t) * 24 - smoothP * 50).toFixed(1)}px, ${(Math.cos(t * 0.8) * 18 + smoothP * 48 + kick).toFixed(1)}px, 0)`;
+          orbs[1].style.transform = `translate3d(${(Math.cos(t * 0.9) * 28 + smoothP * 60).toFixed(1)}px, ${(Math.sin(t * 0.7) * 20 - smoothP * 36 - kick).toFixed(1)}px, 0)`;
+          orbs[2].style.transform = `translate3d(${(Math.sin(t * 0.7 + 1) * 26 - smoothP * 42).toFixed(1)}px, ${(Math.cos(t * 0.85) * 22 - smoothP * 54 + kick * 0.8).toFixed(1)}px, 0)`;
+          orbs[3].style.transform = `translate3d(${(Math.cos(t * 0.75 + 2) * 22 + smoothP * 46).toFixed(1)}px, ${(Math.sin(t * 0.9) * 18 + smoothP * 36 - kick * 0.7).toFixed(1)}px, 0)`;
+          requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      })();
+
+      // ==================== HIGH-YIELD STAGE 4 DATA (CHAPTERS 1 TO 7 — EXAM ESSENTIALS ONLY) ====================
+      const chapters = [
+        /* ==================== CHAPTER 1 ==================== */
+        {
+          id: 1,
+          short: 'فصل ۱ · موادّ سه‌گانه',
+          title: 'انحصار موادّ قضایا در سه حالت: وجوب، امتناع و امکان',
+          subLine: 'تعریف ساده، جایگاهِ امکان در ماهیت، و جدولِ اقسام ضرورت و امکان',
+          blocks: [
+            {
+              heading: 'سه حالتِ هر مفهوم در برابرِ وجود (و بداهت آن‌ها)',
+              text: 'هر مفهومی را روبه‌روی «وجود» بگذاری، دقیقاً یکی از سه حالت زیر را دارد و حالت چهارمی ممکن نیست:',
+              list: [
+                '<strong>۱. وجوب (واجب):</strong> وجود برایش حتمی و ضروری است و نبودنش شدنی نیست (مثل خداوند).',
+                '<strong>۲. امتناع (ممتنع):</strong> عدم برایش حتمی و ضروری است و بودنش شدنی نیست (مثل جمعِ نقیضین).',
+                '<strong>۳. امکان (ممکن):</strong> نه وجودش حتمی است و نه عدمش؛ هر دو طرف برایش راه دارد (مثل انسان و درخت).'
+              ],
+              example: '<strong>نکته‌ی مهم امتحانی (بداهت):</strong> این جمله‌ها فقط توضیحِ لغوی هستند، نه تعریفِ حقیقی! چون معنای «ضرورت» و «لاضرورت» بدیهی است و هر کس بخواهد تعریف حقیقی بیاورد، توی تله‌ی <strong>دُور</strong> می‌افتد (مثلاً ممکن را با ممتنع و ممتنع را با واجب تعریف می‌کند).'
+            },
+            {
+              heading: 'سه حکمِ کلیدی درباره‌ی «امکان»',
+              list: [
+                '<strong>۱. موضوعِ امکان فقط «ماهیت» است:</strong> تنها چیزی که در ذات خودش نه موجود است و نه معدوم، «ماهیت من‌حیثُ هی» است. پس هر ممکنی یک <strong>زوج ترکیبی</strong> (ماهیت + وجود) است.',
+                '<strong>۲. امکان لازمِ همیشگیِ ماهیت است (ولی جزءِ ذاتش نیست):</strong> همین که ماهیت را فرض کنی، بی‌هیچ عامل اضافه‌ای ممکن است؛ البته با <strong>حمل شایع</strong> (نه حمل اولی، پس داخل در اجزای ذات نیست).',
+                '<strong>۳. امکان «معقول ثانی فلسفی» است:</strong> نه یک شیءِ مستقل کنارِ ماهیت است و نه یک خیالِ بی‌ربط به واقع؛ بلکه در ذهن انتزاع می‌شود و ماهیت <strong>در خارج به وجودِ خودش</strong> به آن متصف است.'
+              ]
+            },
+            {
+              heading: 'چهار نوعِ «ضرورت» و مهم‌ترین معانیِ «امکان»',
+              table: {
+                headers: ['نوع ضرورت', 'قید و شرط', 'مثالِ سریع'],
+                rows: [
+                  ['<strong>۱. ضرورت ازلی</strong>', 'بی‌هیچ قید و شرط (مخصوص خدا)', 'واجب‌الوجود بالضروره موجود است.'],
+                  ['<strong>۲. ضرورت ذاتی</strong>', 'به شرطِ وجودِ موضوع', 'انسان (تا وقتی موجود است) بالضروره جاندار است.'],
+                  ['<strong>۳. ضرورت وصفی</strong>', 'تا وقتی موضوع یک وصفِ خاص دارد', 'نویسنده (تا وقتی می‌نویسد) انگشتش متحرک است.'],
+                  ['<strong>۴. ضرورت وقتی</strong>', 'در زمانِ معین (برمی‌گردد به وصفی)', 'ماه هنگام حایل شدن زمین بالضروره می‌گیرد.']
+                ]
+              },
+              example: '<strong>چهار معنای کلیدیِ امکان که باید از هم جدا کنی:</strong><br>• <strong>امکانِ عام:</strong> فقط «محال نبودن» (پس هم شامل ممکن است هم واجب!).<br>• <strong>امکانِ خاص (ماهوی · محور این مرحله):</strong> سلبِ هر دو ضرورتِ وجود و عدم برای ماهیت.<br>• <strong>امکانِ استعدادی:</strong> ظرفیتِ واقعی و تدریجیِ <em>ماده</em> (مثل استعدادِ دانه برای درخت شدن؛ کم و زیاد می‌شود و با رسیدن به فعلیت از بین می‌رود).<br>• <strong>امکانِ فقری (وجودی):</strong> فقر و وابستگیِ ذاتیِ خودِ <em>وجودِ معلول</em> به علتش (که در فصل ۷ به کار می‌آید).<br><em>(در کنار این‌ها، «اخص»، «استقبالی» و «وقوعی» هم سه کاربردِ فرعی‌ترند.)</em>'
+            }
+          ],
+          quiz: [
+            {
+              q: 'چرا تعریف‌هایی مثل «ممکن یعنی آنچه ممتنع نیست» تعریفِ حقیقی نیستند؟',
+              opts: [
+                'چون ضرورت و لاضرورت بدیهی‌اند و هر تعریف حقیقی برای آن‌ها به دُور می‌انجامد.',
+                'چون امکان اصلاً قابل تصور نیست.',
+                'چون فقط واجب‌الوجود تعریف حقیقی دارد.'
+              ],
+              ans: 0,
+              topic: 'بداهت مواد و دوری بودن تعریف'
+            },
+            {
+              q: 'تفاوتِ اصلیِ «امکانِ استعدادی» با «امکانِ خاص (ماهوی)» چیست؟',
+              opts: [
+                'امکان استعدادی همیشه با ماهیت می‌ماند و از بین نمی‌رود.',
+                'امکان استعدادی صفتی وجودی در ماده است که کم و زیاد می‌شود و پس از رسیدن به فعلیت از بین می‌رود.',
+                'امکان استعدادی همان امکانِ عام است.'
+              ],
+              ans: 1,
+              topic: 'تفاوت امکان استعدادی و خاص'
+            }
+          ],
+          chart: [
+            { title: 'انحصار ۳ ماده و بداهت', sub: 'واجب، ممتنع، ممکن · تعریف حقیقی آن‌ها دوری است' },
+            { title: '۳ حکمِ امکان', sub: 'موضوع = ماهیت (زوج ترکیبی) · لازم به حمل شایع · معقول ثانی فلسفی' },
+            { title: '۴ ضرورت و ۴ امکانِ کلیدی', sub: 'ازلی/ذاتی/وصفی/وقتی · عام/خاص/استعدادی/فقری' }
+          ],
+          scenes: [
+            {
+              kicker: 'فصل اول · نکات کلیدی',
+              title: 'سه حالتِ هر مفهوم در برابرِ وجود',
+              subLine: 'وجوب، امتناع و امکان · جایگاه امکان · اقسام ضرورت و امکان',
+              beats: [
+                {
+                  tag: 'نکته‌ی ۱ · تقسیم سه‌گانه و جایگاه امکان',
+                  lead: 'هر مفهومی یا واجب است، یا ممتنع، یا ممکن — و امکان، معقول ثانی فلسفیِ «ماهیت» است.',
+                  desc: 'این سه مفهوم بدیهی‌اند و تعریف حقیقی‌شان دوری است. فقط <strong>ماهیت</strong> در ذاتش خالی از وجود و عدم است، پس هر ممکنی <strong>زوج ترکیبی</strong> است و امکانش در خارج به وجودِ خودِ موضوع محقق است.',
+                  keyPill: 'واجب · ممتنع · ممکن | امکان = معقول ثانی فلسفی',
+                  schematic: 's4_ch1_triad'
+                },
+                {
+                  tag: 'نکته‌ی ۲ · ضرورت‌ها و امکان‌های مهم',
+                  lead: 'ضرورت ازلی مخصوص خداست، و محورِ این مرحله «امکان خاص» است.',
+                  desc: 'چهار ضرورت (<strong>ازلی، ذاتی، وصفی، وقتی</strong>) و چهار امکانِ مهم (<strong>عام، خاص، استعدادی، فقری</strong>) را با هم قاطی نکن؛ استعدادی در ماده است و با فعلیت تمام می‌شود، ولی خاص همیشه همراه ماهیت است.',
+                  keyPill: 'ازلی (بی‌قید) ≠ ذاتی (به شرط وجود)  |  خاص ≠ استعدادی ≠ فقری',
+                  schematic: 's4_ch1_maps'
+                }
+              ]
+            }
+          ]
+        },
+
+        /* ==================== CHAPTER 2 ==================== */
+        {
+          id: 2,
+          short: 'فصل ۲ · بالذات و بالغیر',
+          title: 'تقسیم مواد به بالذات، بالغیر و بالقیاس — و بطلان امکان بالغیر',
+          subLine: 'جدولِ ۳×۳ نسبت‌ها، دو برهانِ کوتاه بر محال بودن امکان بالغیر، و ضابطه‌ی علیت در مواد قیاسی',
+          blocks: [
+            {
+              heading: 'جدولِ سه‌درسه (همه هست به‌جز «امکان بالغیر»!)',
+              table: {
+                headers: ['نسبت', 'معنای ساده', 'وضعیتِ مواد سه‌گانه'],
+                rows: [
+                  ['<strong>۱. بالذات</strong>', 'خودِ ذات به‌تنهایی کافی است.', '<strong>وجوب</strong> (خدا) · <strong>امتناع</strong> (جمع نقیضین) · <strong>امکان</strong> (انسان).'],
+                  ['<strong>۲. بالغیر</strong>', 'یک علتِ بیرونی این حالت را می‌دهد.', '<strong>وجوب</strong> (ممکن با علت تامه) · <strong>امتناع</strong> (ممکن بی‌علت) · <strong>امکان بالغیر: محال!</strong>'],
+                  ['<strong>۳. بالقیاس</strong>', 'سنجیدنِ یک چیز در مقایسه با چیز دیگر.', 'بر پایه‌ی <strong>رابطه‌ی علّیت</strong>؛ هر سه (وجوب، امتناع و امکانِ قیاسی) معنا دارد.']
+                ]
+              }
+            },
+            {
+              heading: 'چرا «امکانِ بالغیر» محال است؟ (دو برهان برق‌آسا)',
+              list: [
+                '<strong>برهان ۱ (انقلاب یا خلف):</strong> آن چیز پیش از دخالتِ علت بیرونی یا واجب/ممتنع بالذات بوده (پس ممکن شدنش <strong>انقلاب</strong> و تغییر ذات است؛ محال!)، یا از اول ممکن بالذات بوده (پس کار علتِ بیرونی لغو یا تکراری است؛ <strong>خلف</strong>!).',
+                '<strong>برهان ۲ (ارتفاع نقیضین):</strong> علتِ بیرونی برای «ممکن کردن» باید هم <strong>وجودِ علت</strong> را بردارد و هم <strong>عدمِ علت</strong> را — یعنی هم‌زمان دو نقیض را با هم بردارد که محال است!'
+              ]
+            },
+            {
+              heading: 'دو نتیجه‌ی طلایی درباره‌ی «بالغیر» و «بالقیاس»',
+              list: [
+                '<strong>۱. هر «بالغیر» حتماً «ممکن بالذات» است:</strong> واجب بالذات و ممتنع بالذات هرگز از بیرون واجب یا ممتنع نمی‌شوند. پس هر واجب بالغیر و ممتنع بالغیر، در ذات خودش ممکن است.',
+                '<strong>۲. ضابطه‌ی موادِ قیاسی = رابطه‌ی علّیت است:</strong> برای همین بین هیچ دو <strong>موجودِ واقعی</strong> در عالم، «امکان قیاسی» نیست (چون یا علت و معلول هم‌اند یا هر دو معلولِ خدایند). امکان قیاسی فقط در <strong>مفروضات</strong> (مثل دو واجبِ فرضی که هیچ ملازمه‌ای ندارند، یا خدا نسبت به ممکنِ معدوم) رخ می‌دهد.'
+              ]
+            }
+          ],
+          quiz: [
+            {
+              q: 'در برهان دوم، چرا «امکان بالغیر» به ارتفاع نقیضین می‌انجامد؟',
+              opts: [
+                'چون علتِ امکان باید هم‌زمان هم وجودِ علت و هم عدمِ علت را بردارد.',
+                'چون واجب بالذات دارای ماهیت می‌شود.',
+                'چون بین دو موجودِ واقعی هیچ رابطه‌ای نیست.'
+              ],
+              ans: 0,
+              topic: 'برهان دوم بطلان امکان بالغیر'
+            },
+            {
+              q: 'کدام گزینه درباره‌ی «امکان بالقیاس إلی الغیر» درست است؟',
+              opts: [
+                'بین همه‌ی موجوداتِ مادی عالم برقرار است.',
+                'بین هیچ دو موجود واقعی وجود ندارد (چون همه به یک علت وصل‌اند) و فقط در مفروضات مثل دو واجبِ فرضی رخ می‌دهد.',
+                'مثل امکان بالغیر به کل محال است و هیچ مصداق فرضی هم ندارد.'
+              ],
+              ans: 1,
+              topic: 'ضابطه‌ی امکان قیاسی'
+            }
+          ],
+          chart: [
+            { title: 'جدول بالذات، بالغیر، بالقیاس', sub: '۸ حالت ممکن + خط قرمز روی «امکان بالغیر»' },
+            { title: '۲ برهان بطلان امکان بالغیر', sub: '۱. انقلاب و خلف · ۲. ارتفاع نقیضین' },
+            { title: '۲ نتیجه‌ی کلیدی فصل ۲', sub: 'هر بالغیر ممکن است · نبود امکان قیاسی بین دو موجود واقعی' }
+          ],
+          scenes: [
+            {
+              kicker: 'فصل دوم · نکات کلیدی',
+              title: 'بالذات، بالغیر و بالقیاس — و محال بودنِ امکان بالغیر',
+              subLine: '۸ خانه‌ی زنده، ۱ خانه‌ی محال، و ضابطه‌ی علیت',
+              beats: [
+                {
+                  tag: 'نکته‌ی ۱ · جدولِ سه‌درسه و خط قرمز',
+                  lead: 'هر سه ماده «بالذات» و «بالقیاس» دارند، اما «امکانِ بالغیر» محال است.',
+                  desc: 'اگر علتی از بیرون بخواهد چیزی را ممکن کند، یا ذاتش را زیرورو می‌کند (<strong>انقلاب</strong>) یا باید هم‌زمان وجودِ علت و عدمِ علت را بردارد (<strong>ارتفاع نقیضین</strong>). همچنین هر واجب یا ممتنع بالغیر، حتماً <strong>ممکن بالذات</strong> است.',
+                  keyPill: 'امکان بالغیر = انقلاب / ارتفاع نقیضین',
+                  schematic: 's4_ch2_matrix'
+                },
+                {
+                  tag: 'نکته‌ی ۲ · ضابطه‌ی موادِ قیاسی',
+                  lead: 'در جهانِ موجودات واقعی، هیچ دو چیزی نسبت به هم «ممکن بالقیاس» نیستند.',
+                  desc: 'ضابطه‌ی وجوب و امتناع قیاسی، <strong>رابطه‌ی علّیت</strong> است؛ و چون همه‌ی موجودات به یک مبدأ (واجب بالذات) وصل‌اند، امکان قیاسی فقط در <strong>مفروضات</strong> (مثل دو واجب بالذات فرضی) پیدا می‌شود.',
+                  keyPill: 'رابطه‌ی علیت ← نبود امکان قیاسی بین دو موجود واقعی',
+                  schematic: 's4_ch2_qiyas'
+                }
+              ]
+            }
+          ]
+        },
+
+        /* ==================== CHAPTER 3 ==================== */
+        {
+          id: 3,
+          short: 'فصل ۳ · بی‌ماهیتی واجب',
+          title: 'واجب‌الوجود بالذات، ماهیتی ورای وجودش ندارد',
+          subLine: 'چرا «ماهیتِ خدا عینِ هستیِ اوست»، کلیدِ حل شبهه‌ها چیست، و چرا ضرورتش ازلی است؟',
+          blocks: [
+            {
+              heading: 'ادعا و دو دلیلِ اصلی (عکس نقیض + برهان معلولیت)',
+              text: 'واجب‌الوجود بالذات هیچ قالب و مرز و ماهیتی جدای از هستیِ نامحدودش ندارد (<span class="ar-term">ماهیّته إنّیّته</span>).',
+              list: [
+                '<strong>دلیل فوری (عکس نقیضِ فصل ۱):</strong> هر چه ماهیت دارد ممکن است ← پس هر چه ممکن نیست (واجب بالذات)، <strong>ماهیت ندارد!</strong>',
+                '<strong>برهان اصلی (لزوم معلولیت):</strong> اگر واجب بالذات ماهیتی جدای از وجودش داشت، وجود برای آن ماهیت <em>عرضی</em> و نیازمندِ علت می‌شد: اگر علتش «دیگری» باشد ← واجب شد معلولِ غیر (محال!)؛ اگر علتش «خودِ ماهیتش» باشد ← علتِ یک وجودِ خارجی باید پیش از معلول در خارج موجود باشد ← پس <strong>تقدم شیء بر خودش</strong> یا <strong>تکرار وجود و تسلسل</strong> لازم می‌آید (محال!).'
+              ]
+            },
+            {
+              heading: 'کلیدِ حلِ شبهه‌ها: «تشکیک وجود» و «سلبِ سلب»',
+              text: 'ممکن است بپرسند: «اگر حقیقتِ خدا فقط وجود است، پس چرا همه‌ی موجوداتِ دیگر (که وجود دارند) واجب نیستند؟ و مگر بی‌ماهیتی یک صفتِ عدمی نیست که خدا را مرکّب کند؟»',
+              example: '<strong>پاسخ دوکلمه‌ایِ علامه:</strong><br>۱. <strong>تشکیک وجود:</strong> وجود هم‌تراز نیست؛ مراتب شدت و ضعف دارد (مثل نورِ شمع و خورشید). واجب‌الوجود <strong>بالاترین مرتبه‌ی وجود</strong> است که هیچ حدّ و کمبودی ندارد.<br>۲. <strong>سلبِ سلب (ایجاب محض):</strong> ماهیت یعنی <em>حدّ و محدودیت</em> (عدم). پس نداشتنِ ماهیت یعنی <strong>نفیِ محدودیت</strong>؛ که عینِ کمال است نه یک جزءِ عدمی!'
+            },
+            {
+              heading: 'نتیجه‌ی مهمِ فصل ۳: اختصاصِ «ضرورت ازلی» به خداوند',
+              text: 'چون واجب‌الوجود هیچ ماهیتی ندارد که شرطِ وجود بخواهد، جمله‌ی «واجب‌الوجود بالضروره موجود است» دارای <strong>ضرورتِ ازلی</strong> (بی‌هیچ قید و شرط) است؛ برخلاف ممکنات که حتی بدیهی‌ترین احکامشان (مثل «انسان بالضروره جاندار است») فقط <strong>ضرورتِ ذاتی</strong> یعنی مقید به شرطِ وجود دارند.'
+            }
+          ],
+          quiz: [
+            {
+              q: 'در برهانِ اصلیِ نفی ماهیت از واجب، اگر ماهیتِ خدا علتِ وجودِ خودش فرض شود چه محالی پیش می‌آید؟',
+              opts: [
+                'ماهیت باید پیش از وجود در خارج موجود باشد ← تقدم شیء بر خود، تکرار وجود یا تسلسل.',
+                'ماهیت تبدیل به امکانِ استعدادی می‌شود.',
+                'واجب‌الوجود دارای ضرورتِ وصفی می‌شود.'
+              ],
+              ans: 0,
+              topic: 'برهان معلولیت (فصل ۳)'
+            },
+            {
+              q: 'چرا «بی‌ماهیتیِ خدا» (تجرّد از ماهیت) موجبِ ترکیبِ ذات خدا از یک جزء عدمی نمی‌شود؟',
+              opts: [
+                'چون ماهیت خودش یک کمالِ وجودی است.',
+                'چون ماهیت یعنی حدّ و محدودیت (عدم)، پس نفیِ ماهیت «نفیِ حدّ و سلبِ سلب» است که به ایجاب و کمال محض برمی‌گردد.',
+                'چون خدا در حقیقت یک ماهیتِ جزئی دارد.'
+              ],
+              ans: 1,
+              topic: 'تشکیک و سلبِ سلب'
+            }
+          ],
+          chart: [
+            { title: 'دعوی و ۲ دلیلِ اصلی', sub: 'عکس نقیضِ فصل ۱ + برهان معلولیت (دور / تکرار / تسلسل)' },
+            { title: 'پاسخِ شبهه‌ها (تشکیک + سلبِ سلب)', sub: 'واجب = مرتبه‌ی اعلای بی‌حد · تجرد = نفیِ حد = کمال محض' },
+            { title: 'ضرورت ازلی (ویژه‌ی واجب)', sub: 'بی‌هیچ قید و شرط، برخلاف ضرورت ذاتیِ ممکنات' }
+          ],
+          scenes: [
+            {
+              kicker: 'فصل سوم · نکات کلیدی',
+              title: 'واجب‌الوجود ماهیت ندارد؛ هستی‌اش عینِ ذاتش است',
+              subLine: 'برهان معلولیت + تشکیک وجود + ضرورت ازلی',
+              beats: [
+                {
+                  tag: 'نکته‌ی ۱ · چرا واجب ماهیت ندارد؟',
+                  lead: 'اگر ماهیت داشت، وجودش عرضی و «معلول» می‌شد!',
+                  desc: 'علتش غیر باشد ← خلف؛ علتش خودش باشد ← ماهیت باید پیش از وجود موجود باشد ← <strong>تقدم بر نفس یا تسلسل!</strong> به زبان ساده‌تر از فصل ۱: هر ماهیتی ممکن است، پس واجبِ غیرممکن، ماهیت ندارد.',
+                  keyPill: 'ماهیّته إنّیّته (ماهیتش عینِ هستی اوست)',
+                  schematic: 's4_ch3_no_quiddity'
+                },
+                {
+                  tag: 'نکته‌ی ۲ · نردبان تشکیک و ضرورت ازلی',
+                  lead: 'واجب بالاترین مرتبه‌ی بی‌حدّ وجود است و فقط او «ضرورت ازلی» دارد.',
+                  desc: '«نداشتن ماهیت» جزءِ عدمی نیست؛ <strong>نفیِ محدودیت (سلبِ سلب)</strong> است. و چون ماهیت ندارد، وجودش بی‌هیچ قید و شرطی ضروری است (ضرورت ازلی ≠ ضرورت ذاتی).',
+                  keyPill: 'مرتبه‌ی اعلای تشکیک + ضرورت ازلی',
+                  schematic: 's4_ch3_tashkik'
+                }
+              ]
+            }
+          ]
+        },
+
+        /* ==================== CHAPTER 4 ==================== */
+        {
+          id: 4,
+          short: 'فصل ۴ · وجوب از همه جهات',
+          title: 'واجب‌الوجود بالذات، از همه‌ی جهات واجب است',
+          subLine: 'معنای دقیق (نکته‌ی ملاصدرا)، برهان بساطت، تفکیک مقام ذات و فعل، و ۵ اصلِ بزرگ الهیات',
+          blocks: [
+            {
+              heading: 'معنای دقیقِ قاعده و نکته‌ی مهمِ ملاصدرا',
+              text: 'در ذات خداوند <strong>هیچ روزنه‌ی امکانی وجود ندارد</strong>؛ یعنی هر کمالی که شدنی باشد، از ازل و بالضروره در ذات او هست.<br><strong>نکته‌ی ملاصدرا (مهم در امتحان):</strong> این قاعده را با «نداشتنِ حالت منتظره» یکی نگیر! نداشتنِ حالت منتظره (منتظرِ کمالِ جدید نبودن) فقط <em>فرعِ</em> این قاعده است و فرشتگانِ مجرد هم آن را دارند؛ ولی <strong>نداشتنِ هیچ جهتِ امکانی</strong> مخصوصِ خداوند است.'
+            },
+            {
+              heading: 'برهانِ اصلی (بساطت) و پاسخِ سریع به صفات فعلی',
+              list: [
+                '<strong>برهان بساطت:</strong> اگر خداوند نسبت به یک کمال (مثل علم) فقط «امکان» داشت و در ذاتش آن را نداشت، ذاتش می‌شد ترکیبی از «داشتنِ وجود» و «نداشتنِ آن کمال» (ترکیب از وجود و عدم) ← و هر مرکّبی نیازمند و ممکن است (خلاف وجوب!).',
+                '<strong>رفع شبهه‌ی صفات فعلی (خلق و رزق):</strong> «پس خلق کردنِ امروز و روزی دادنِ فردا که تازه رخ می‌دهد چطور؟» پاسخ: این‌ها از <strong>مقامِ فعل</strong> (جهانِ مخلوقاتِ حادث) انتزاع می‌شوند نه از <strong>مقامِ ذات</strong>؛ ذاتِ خدا همواره به‌طورِ ثابت و واجب سرچشمه‌ی فیض است (<span class="ar-term">اضافه‌ی اشراقی</span>).'
+              ]
+            },
+            {
+              heading: 'پنج اصلِ طلاییِ الهیات (نتایج فصل ۴)',
+              table: {
+                headers: ['اصلِ الهی', 'معنای خیلی ساده و شفاف'],
+                rows: [
+                  ['<strong>۱. صرافتِ وجود</strong>', 'وجودِ خالص و بی‌هیچ حد و عدم؛ پس همه‌ی کمالاتِ هستی را دارد.'],
+                  ['<strong>۲. وحدتِ حقّه (واحد لا بالعدد)</strong>', 'یکی بودنش عددی نیست که دومی بپذیرد؛ هر دومی برای وجودِ صِرف فرض کنی، دوباره به همان اولی برمی‌گردد!'],
+                  ['<strong>۳. بساطتِ محض</strong>', 'هیچ جزئی ندارد؛ نه خارجی و نه عقلی.'],
+                  ['<strong>۴. عینیتِ صفات با ذات</strong>', 'همه‌ی صفات ذاتی (علم، قدرت، حیات، وجوب) عینِ یکدیگر و عینِ ذاتِ اویند.'],
+                  ['<strong>۵. تأکّدِ وجود</strong>', 'وجوب یعنی نهایتِ قدرت در طردِ عدم؛ ولی ممکنات چون <em>رابط</em> هستند، فقط با تکیه به خدا عدم را طرد می‌کنند.']
+                ]
+              }
+            }
+          ],
+          quiz: [
+            {
+              q: 'طبق نکته‌ی ملاصدرا، تفاوت «نبود جهت امکانی» با «نبود حالت منتظره» چیست؟',
+              opts: [
+                'نبود جهت امکانی اصل و ویژه‌ی خداست؛ نبود حالت منتظره فرع آن است و در مجردات نوری (فرشتگان) هم هست.',
+                'این دو دقیقاً یک معنا دارند.',
+                'نبود حالت منتظره ویژه‌ی خداست ولی نبود جهت امکانی در فرشتگان هم هست.'
+              ],
+              ans: 0,
+              topic: 'تحریر مراد ملاصدرا'
+            },
+            {
+              q: 'معنای «واحد لا بالعدد» (وحدت حقه‌ی صرافت) برای خداوند چیست؟',
+              opts: [
+                'یعنی خدا یک واحد عددی است که اتفاقاً دومی ندارد.',
+                'یعنی هر دومی که برای وجود صِرف فرض کنی، کمالی بیرون از آن ندارد و دوباره به همان اولی برمی‌گردد.',
+                'یعنی خدا هیچ صفتی ندارد.'
+              ],
+              ans: 1,
+              topic: '۵ اصل الهیات (وحدت حقه)'
+            }
+          ],
+          chart: [
+            { title: 'معنا و نکته‌ی ملاصدرا', sub: 'نبود جهت امکانی (ویژه خدا) ≠ نبود حالت منتظره (مشترک با مجردات)' },
+            { title: 'برهان بساطت + صفات فعلی', sub: 'ترکیب وجود و عدم ← امکان · خلق و رزق در مقام فعل است نه ذات' },
+            { title: '۵ اصلِ طلاییِ الهیات', sub: 'صرافت · وحدت حقه · بساطت · عینیت صفات · تأکد وجود' }
+          ],
+          scenes: [
+            {
+              kicker: 'فصل چهارم · نکات کلیدی',
+              title: 'واجب‌الوجود از همه‌ی جهات واجب است',
+              subLine: 'برهان بساطت + تفکیک مقام ذات و فعل + ۵ ستون الهیات',
+              beats: [
+                {
+                  tag: 'نکته‌ی ۱ · برهان بساطت و مقامِ فعل',
+                  lead: 'یک کمالِ غایب در ذات = ترکیب از وجود و عدم ← نیاز و امکان!',
+                  desc: 'پس در ذاتِ خدا هیچ جهتِ امکانی نیست (و نبود حالت منتظره فقط فرعِ آن است). صفاتِ فعلی مثل خلق و رزق هم از <strong>مقام فعل</strong> گرفته می‌شوند نه از ذاتِ ثابتِ خداوند.',
+                  keyPill: 'نبود جهت امکانی (ذات) | حدوث در مقام فعل',
+                  schematic: 's4_ch4_all_sides'
+                },
+                {
+                  tag: 'نکته‌ی ۲ · پنج ستونِ الهیات از یک هسته',
+                  lead: 'صرافت ← وحدت حقّه ← بساطت ← عینیت صفات ← تأکّد وجود.',
+                  desc: 'وجودِ خالص و بی‌حد (<strong>صرافت</strong>) دومی نمی‌پذیرد (<strong>واحد لا بالعدد</strong>)، هیچ جزء عقلی و خارجی ندارد (<strong>بساطت</strong>)، همه‌ی صفاتش عین ذاتش است (<strong>عینیت</strong>) و با نهایت شدت عدم را طرد می‌کند.',
+                  keyPill: '۵ نتیجه‌ی طلاییِ فصل چهارم',
+                  schematic: 's4_ch4_five_pillars'
+                }
+              ]
+            }
+          ]
+        },
+
+        /* ==================== CHAPTER 5 ==================== */
+        {
+          id: 5,
+          short: 'فصل ۵ · ما لم یجب لم یوجد',
+          title: 'قاعده‌ی «تا واجب نشود موجود نمی‌شود» و ابطال اولویت',
+          subLine: 'چرا اولویت کافی نیست، چرا این قاعده اختیار خدا را سلب نمی‌کند، و احاطه‌ی موجود به دو وجوب',
+          blocks: [
+            {
+              heading: 'قاعده‌ی اصلی: الشیء ما لم یجب لم یوجد (و پاسخِ شبهه‌ی جبر)',
+              text: 'ماهیتِ ممکن مثل ترازویی کاملاً مساوی بین وجود و عدم است. برای اینکه موجود شود، علت باید کفه را تا مرز <strong>وجوب (۱۰۰٪)</strong> سنگین کند؛ وگرنه سؤالِ «چرا شد؟» هرگز بسته نمی‌شود. در طرف عدم هم همین‌طور: <strong>تا ممتنع نشود، معدوم نمی‌ماند.</strong>',
+              example: '<strong>آیا این قاعده اختیار خدا را می‌گیرد؟ (شبهه‌ی متکلمان):</strong> نه! این وجوب، صفتِ <em>معلول</em> (وجوب بالغیر) است که <strong>بعد از اراده‌ی علت</strong> از وجودِ معلول انتزاع می‌شود؛ پس هرگز نمی‌تواند برگردد و علتِ مقدمِ خود را مجبور کند!'
+            },
+            {
+              heading: 'ابطالِ نظریه‌ی «اولویت» با دو دلیلِ قاطع',
+              text: 'بعضی متکلمان گفتند برای آمدنِ ممکن، همین که یک طرف <em>اُولیٰ و سزاوارتر</em> (مثلاً ۷۰٪) شود بس است و لازم نیست به وجوب برسد. این حرف به دو دلیل از ریشه باطل است:',
+              list: [
+                '<strong>۱. سؤال بسته نمی‌شود:</strong> تا وقتی حتی ۱٪ احتمالِ طرفِ مقابل باز باشد، باز عقل می‌پرسد «پس چرا این یکی شد؟» — حتی با بی‌نهایت اولویت هم درِ احتمال بسته نمی‌شود تا به <strong>وجوب</strong> برسد.',
+                '<strong>۲. اصلِ علیت نابود می‌شود:</strong> اگر با حضورِ علتِ تامّه هنوز طرفِ کم‌ارزش‌تر (مرجوح) ممکن باشد، پس می‌تواند <strong>بدون هیچ علتی</strong> رخ دهد! (نقض بدیهی علیت).'
+              ]
+            },
+            {
+              heading: 'نکته‌ی طلاییِ پایانی: محاصره در «دو وجوب» (ضرورت بشرط المحمول)',
+              text: 'هر ماهیتِ موجودی بین <strong>دو وجوبِ بالغیر</strong> قرار گرفته:<br>۱. <strong>وجوبِ سابق</strong> (از سوی علت تامه، پیش از وجود).<br>۲. <strong>وجوبِ لاحق (<span class="ar-term">ضرورت بشرط المحمول</span>)</strong>: وقتی چیزی الان موجود است، تا وقتی موجود است نمی‌تواند هم‌زمان معدوم باشد (وگرنه اجتماع نقیضین می‌شود).<br>برای معدوم هم دقیقاً برعکس: <strong>امتناعِ سابق + امتناعِ لاحق</strong>.'
+            }
+          ],
+          quiz: [
+            {
+              q: 'چرا وجوبِ معلول (ما لم یجب لم یوجد) موجبِ مجبور شدنِ خداوند در خلقت نمی‌شود؟',
+              opts: [
+                'چون وجوب بالغیر صفتِ معلول و متأخر از اراده‌ی علت است و نمی‌تواند بر علتِ خود اثر بگذارد.',
+                'چون افعال خداوند با «اولویت» ایجاد می‌شوند نه با وجوب.',
+                'چون قاعده‌ی وجوب فقط برای طبیعت است.'
+              ],
+              ans: 0,
+              topic: 'پاسخ شبهه‌ی جبر'
+            },
+            {
+              q: '«احاطه‌ی ماهیتِ موجود به دو وجوب» به کدام دو وجوب اشاره دارد؟',
+              opts: [
+                'وجوبِ بالذات + وجوبِ بالغیر',
+                'وجوبِ سابق (از ناحیه‌ی علت تامه) + وجوبِ لاحق (ضرورت بشرط المحمول)',
+                'وجوبِ ازلی + وجوبِ وصفی'
+              ],
+              ans: 1,
+              topic: 'ضرورت بشرط المحمول'
+            }
+          ],
+          chart: [
+            { title: 'الشیء ما لم یجب لم یوجد', sub: 'خروج از تساوی فقط با وجوب · رد شبهه‌ی جبر (تأخر وجوب معلول)' },
+            { title: '۲ دلیل ابطال اولویت', sub: '۱. بسته نشدن سؤال · ۲. جواز وقوع مرجوح بی‌علت (نابودی علیت)' },
+            { title: 'محاصره در دو وجوب / دو امتناع', sub: 'وجوب سابق (از علت) + وجوب لاحق (بشرط المحمول)' }
+          ],
+          scenes: [
+            {
+              kicker: 'فصل پنجم · نکات کلیدی',
+              title: 'تا واجب نشود موجود نمی‌شود — و سقوط اولویت',
+              subLine: 'ترازوی ماهیت، رد اولویت، و محاصره در دو وجوب',
+              beats: [
+                {
+                  tag: 'نکته‌ی ۱ · ترازوی ماهیت و ابطال اولویت',
+                  lead: 'اولویت کفه را قفل نمی‌کند؛ فقط «وجوب از علت» سؤال را می‌بندد.',
+                  desc: 'با اولویت هم سؤال باز می‌ماند و هم ممکن است طرفِ بی‌علت رخ دهد (نابودی علیت). و این وجوب چون <strong>متأخر و مالِ معلول</strong> است، هیچ منافاتی با اختیارِ فاعل ندارد.',
+                  keyPill: 'الشیء ما لم یجب لم یوجد · اولویت باطل است',
+                  schematic: 's4_ch5_balance'
+                },
+                {
+                  tag: 'نکته‌ی ۲ · محاصره در دو وجوب',
+                  lead: 'هر موجودی بین «وجوبِ سابق» و «ضرورت بشرط المحمول» قرار دارد.',
+                  desc: 'پیش از وجود، وجوبِ علت تامه آن را می‌آورد؛ و پس از وجود، تا وقتی هست نمی‌تواند نباشد (اجتماع نقیضین محال است). برای معدوم هم دو امتناع (سابق و لاحق) هست.',
+                  keyPill: 'وجوب سابق ← [وجودِ ممکن] ← وجوب لاحق (هر دو بالغیر)',
+                  schematic: 's4_ch5_sandwich'
+                }
+              ]
+            }
+          ]
+        },
+
+        /* ==================== CHAPTER 6 ==================== */
+        {
+          id: 6,
+          short: 'فصل ۶ · امکان نه حدوث',
+          title: 'علت نیاز ممکن به علت: «امکان» است نه «حدوث»',
+          subLine: 'نزاع حکما و متکلمان، دو برهانِ قاطع (غنا و زنجیره‌ی مراتب)، نقض به خودِ زمان، و معنای عدمِ علت',
+          blocks: [
+            {
+              heading: 'نزاعِ اصلی و دو برهانِ کوبنده (امکان حق است، حدوث باطل)',
+              text: 'نیاز ممکن به علت بدیهی است؛ اما ملاکِ این نیاز چیست؟ <strong>حکما می‌گویند: امکان (حق)</strong>؛ گروهی از <strong>متکلمان می‌گویند: حدوث یعنی تازه‌پیدا شدن (باطل)</strong>. دو برهان حرفِ متکلمان را تمام می‌کند:',
+              list: [
+                '<strong>برهان ۱ (دلیل غنا):</strong> ماهیت در حال وجود «ضروری‌الوجود» و در حال عدم «ضروری‌العدم» (بشرط المحمول) است؛ و ضرورت علامتِ <strong>بی‌نیازی</strong> است! حالا «حدوث» یعنی پشتِ سر هم آمدنِ همین دو ضرورت — دو بی‌نیازی که نیاز نمی‌سازند! فقط <strong>امکانِ ماهیت</strong> بی‌نیازی را برمی‌دارد و نیاز می‌آورد.',
+                '<strong>برهان ۲ (زنجیره‌ی مراتب — تیزترین برهان):</strong> ترتیبِ عقلیِ پیدایش این است:<br><strong>۱. امکان ← ۲. نیاز ← ۳. ایجاب علت ← ۴. وجوب معلول ← ۵. ایجاد ← ۶. وجود ← ۷. حدوث</strong>.<br>چون حدوث صفتِ «وجودِ مسبوق به عدم» است، ۵ پله <em>عقب‌تر</em> از «نیاز» می‌آید! پس به هیچ وجه (نه علت، نه جزءِ علت، نه شرط) نمی‌تواند عاملِ نیاز باشد، وگرنه باید از خودش جلوتر بیفتد!'
+              ]
+            },
+            {
+              heading: 'نقضِ قاطع به «خودِ زمان» + نکته‌ی «عدمِ علت»',
+              list: [
+                '<strong>نقض به خودِ زمان:</strong> اگر نیاز فقط مالِ چیزهایی بود که در یک زمانِ قبلی نبودند و بعد پیدا شدند (حدوث زمانی)، پس <strong>خودِ زمان</strong> چطور؟ پیش از زمان که «زمانِ قبلی» نبوده تا زمان در آن معدوم بوده باشد! پس زمان «قدیمِ زمانی» ولی مخلوق و نیازمندِ خداست (و وهمی دانستنِ زمان یا نسبت دادنش به ذاتِ خدا هم مبنای خودشان را خراب می‌کند).',
+                '<strong>معنای واقعیِ «عدمِ علت، علتِ عدمِ معلول است»:</strong> عدم که «هیچ» است و نیرویی ندارد! این جمله فقط بیانِ همان قانونِ وجودی است: <strong>«وجودِ ممکن متوقف بر علتش است؛ پس علت نباشد، معلول هم موجود نمی‌شود.»</strong>'
+              ]
+            }
+          ],
+          quiz: [
+            {
+              q: 'در برهانِ زنجیره‌ی مراتب (فصل ۶)، چرا «حدوث» نمی‌تواند علت یا حتی شرطِ نیاز به علت باشد؟',
+              opts: [
+                'چون حدوث صفتِ وجود است و چندین مرتبه پس از نیاز به علت می‌آید؛ پس علت بودن آن مستلزم تقدم شیء بر خودش است.',
+                'چون حدوث اصلاً در جهان مادی رخ نمی‌دهد.',
+                'چون ضرورتِ ازلی فقط در ممکنات وجود دارد.'
+              ],
+              ans: 0,
+              topic: 'برهان زنجیره‌ی مراتب'
+            },
+            {
+              q: 'منظور واقعی از اینکه می‌گوییم «علتِ عدمِ معلول، عدمِ علتِ اوست» چیست؟',
+              opts: [
+                'عدمِ علت نیرویی صادر می‌کند و معلول را از بین می‌برد.',
+                'فقط بیان این حقیقت وجودی است که وجود ممکن متوقف بر علتش است (علت نباشد، معلول هم نمی‌آید).',
+                'معلول در حالت عدم نیازی به علت ندارد ولی در وجود دارد.'
+              ],
+              ans: 1,
+              topic: 'حقیقت علیت عدم برای عدم'
+            }
+          ],
+          chart: [
+            { title: 'نزاع حکما و متکلمان', sub: 'ملاک نیاز به علت: امکان (حق) در برابر حدوث (باطل)' },
+            { title: '۲ برهان: غنا + زنجیره مراتب', sub: 'حدوث = ترتب دو ضرورت · حدوث ۵ مرتبه عقب‌تر از نیاز است' },
+            { title: 'نقضِ زمان + تنبیه عدمِ علت', sub: 'زمان مسبوق به عدم زمانی نیست · عدمِ علت = توقف وجود بر علت' }
+          ],
+          scenes: [
+            {
+              kicker: 'فصل ششم · نکات کلیدی',
+              title: 'ملاکِ نیاز به علت: «امکان» است نه «حدوث»',
+              subLine: 'زنجیره‌ی ۷ پله‌ای مراتب و نقض با خودِ زمان',
+              beats: [
+                {
+                  tag: 'نکته‌ی ۱ · حدوث آخرِ صف ایستاده!',
+                  lead: 'صفِ پیدایش: امکان ← نیاز ← ایجاب ← وجوب ← ایجاد ← وجود ← حدوث.',
+                  desc: 'حدوث چندین پله <strong>پس از نیاز</strong> می‌آید و تازه ترکیبی از دو ضرورتِ (بی‌نیازکننده) است؛ پس محال است علت یا شرطِ نیاز باشد. تنها ملاک، <strong>امکانِ ماهیت</strong> است.',
+                  keyPill: 'علت نیاز به علت = امکان (پله‌ی ۱)',
+                  schematic: 's4_ch6_ranks'
+                },
+                {
+                  tag: 'نکته‌ی ۲ · نقض با «خودِ زمان»',
+                  lead: 'پیش از زمان، «زمانِ قبلی» نبوده — با این حال زمان ممکن و نیازمندِ خداست!',
+                  desc: 'اگر نیاز مشروط به حدوثِ زمانی بود، خودِ زمان بی‌نیاز از علت می‌شد. پس <strong>قدیمِ زمانی</strong> هم تا وقتی ماهیتش ممکن است، به علت نیاز دارد.',
+                  keyPill: 'زمان قدیمِ زمانی ولی ممکن و نیازمند است',
+                  schematic: 's4_ch6_time'
+                }
+              ]
+            }
+          ]
+        },
+
+        /* ==================== CHAPTER 7 ==================== */
+        {
+          id: 7,
+          short: 'فصل ۷ · نیاز در بقا',
+          title: 'ممکن هم در «پیدایش» و هم در «بقا» نیازمند علت است',
+          subLine: 'چرا جهان مثل دیوارِ بنّا نیست بلکه مثل نورِ چراغ است — مقایسه‌ی دو برهان ماهوی و فقری',
+          blocks: [
+            {
+              heading: 'مثالِ کلیدی: چراغ و نور (درست) ≠ بنّا و دیوار (غلط!)',
+              text: 'کسی که ملاک نیاز را «حدوث» بداند، خیال می‌کند جهان فقط در لحظه‌ی اول به خدا نیاز دارد و بعد مثل <strong>دیواری که بنّا می‌سازد و می‌رود</strong>، خودش باقی می‌ماند! اما بنّا علتِ هستیِ آجر نیست (فقط آجرها را می‌چیند). علتِ هستی‌بخش مثل <strong>چراغ در برابرِ روشناییِ اتاق</strong> است: لحظه‌ای که چراغ خاموش شود، روشنایی همان آن ناپدید می‌شود.'
+            },
+            {
+              heading: 'مقایسه‌ی دو برهانِ فصل ۷ (نکته‌ی طلایی امتحان)',
+              table: {
+                headers: ['ویژگی', 'برهان ۱ (راهِ امکان ماهوی)', 'برهان ۲ (راهِ امکان فقری / وجودی)'],
+                rows: [
+                  ['<strong>تکیه‌گاه</strong>', 'امکانِ ماهوی (تساوی ماهیت به وجود و عدم).', 'اصالت وجود و <strong>امکان فقری</strong> (رابط بودن وجود معلول).'],
+                  ['<strong>استدلالِ کوتاه</strong>', 'علتِ نیاز، امکانِ ماهیت است؛ ماهیت در بقا هم سرِ جایش است ← پس امکان و نیازش هم در بقا باقی است.', 'تمامِ هستیِ معلول عینِ پیوند و آویختگی به علت است و هرگز مستقل نمی‌شود ← جدایی از علت = نیستیِ آنی.']
+                ]
+              }
+            }
+          ],
+          quiz: [
+            {
+              q: 'فرقِ دقیقِ برهان اول و برهان دوم در فصل ۷ چیست؟',
+              opts: [
+                'برهان اول از راهِ «امکانِ ماهوی» (محفوظ بودن ماهیت در بقا) و برهان دوم از راهِ «امکانِ وجودی / فقری» (رابط بودن وجود معلول) است.',
+                'برهان اول برای واجب و برهان دوم برای ممتنع است.',
+                'برهان اول نیاز در حدوث را ثابت می‌کند و برهان دوم فقط نیاز در بقا را.'
+              ],
+              ans: 0,
+              topic: 'فرق دو برهان فصل ۷'
+            },
+            {
+              q: 'چرا مثالِ «بنّا و دیوار» برای رابطه‌ی علتِ هستی‌بخش با ممکن درست نیست؟',
+              opts: [
+                'چون دیوار ماهیت ندارد.',
+                'چون بنّا علتِ هستیِ آجرها نیست (فقط چیدمان داده)، اما علتِ هستی‌بخش مثل چراغ برای نور، لحظه‌به‌لحظه در بقا هم لازم است.',
+                'چون دیوار در حالت بقا به واجب بالذات تبدیل می‌شود.'
+              ],
+              ans: 1,
+              topic: 'مثال چراغ و دیوار در بقا'
+            }
+          ],
+          chart: [
+            { title: 'برهان ۱: امکان ماهوی', sub: 'ماهیت در بقا محفوظ است ← پس امکان و نیازش باقی می‌ماند' },
+            { title: 'برهان ۲: امکان فقری (صدرایی)', sub: 'وجود معلول عین ربط به علت است ← جدایی = نیستی آنی' },
+            { title: 'مثالِ چراغ و روشنایی', sub: 'نیازِ لحظه‌به‌لحظه در حدوث و بقا (برخلاف بنّا و دیوار)' }
+          ],
+          scenes: [
+            {
+              kicker: 'فصل هفتم · پایانِ محدوده‌ی درس',
+              title: 'نیازِ ممکن در بقا، دقیقاً مثلِ لحظه‌ی پیدایش',
+              subLine: 'دو مسیر استدلال (ماهوی و فقری) + مثالِ چراغ و دیوار',
+              beats: [
+                {
+                  tag: 'نکته‌ی ۱ · دو برهان برای یک حقیقت',
+                  lead: 'هم از راهِ «امکان ماهوی» و هم «امکان فقری»، ممکن در بقا بی‌نیاز نمی‌شود.',
+                  desc: '<strong>برهان ۱:</strong> ماهیت در بقا محفوظ است، پس امکان و نیازش هم محفوظ است. <strong>برهان ۲ (عمیق‌تر):</strong> وجودِ معلول اصلاً عینِ ربط و فقر به علت است و هرگز از این وابستگی بیرون نمی‌آید.',
+                  keyPill: 'برهان ۱: امکان ماهوی  |  برهان ۲: امکان فقری (رابطی)',
+                  schematic: 's4_ch7_two_proofs'
+                },
+                {
+                  tag: 'نکته‌ی ۲ · نورِ چراغ در برابرِ دیوارِ بنّا',
+                  lead: 'معلول مثل روشناییِ اتاق است که لحظه‌به‌لحظه به چراغ بسته است.',
+                  desc: 'بنّا فقط آجر را می‌چیند، برای همین بعد از رفتنش دیوار می‌ماند؛ اما علتِ هستی‌بخش اگر یک لحظه فیضش را قطع کند، معلول در همان آن محو می‌شود.',
+                  keyPill: 'نیاز در بقا = عینِ نیاز در حدوث',
+                  schematic: 's4_ch7_lamp_vs_wall'
+                }
+              ]
+            }
+          ]
+        }
+      ];
+
+      // ==================== THEME & TOP ACTIONS ====================
+      const themeBtn = document.getElementById('themeBtn');
+      const themeIcon = document.getElementById('themeIcon');
+      const printBtn = document.getElementById('printBtn');
+
+      function applyTheme(theme, skipDiagram) {
+        document.documentElement.setAttribute('data-theme', theme);
+        setStore('theme', theme);
+        if (theme === 'light') {
+          themeIcon.innerHTML = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+        } else {
+          themeIcon.innerHTML = '<circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>';
+        }
+        if (!skipDiagram) renderDiagram();
+      }
+      themeBtn.addEventListener('click', () => {
+        const cur = document.documentElement.getAttribute('data-theme');
+        applyTheme(cur === 'dark' ? 'light' : 'dark');
+      });
+      printBtn.addEventListener('click', () => {
+        showToast('پنجره‌ی چاپ و ذخیره PDF باز می‌شود...');
+        setTimeout(() => window.print(), 180);
+      });
+
+      // ==================== 3-WAY LIQUID GLASS VIEW SWITCH ====================
+      const modeSwitch = document.getElementById('modeSwitch');
+      const tabContent = document.getElementById('tabContent');
+      const tabChart = document.getElementById('tabChart');
+      const tabPresent = document.getElementById('tabPresent');
+      const viewContent = document.getElementById('viewContent');
+      const viewChart = document.getElementById('viewChart');
+      const viewPresent = document.getElementById('viewPresent');
+
+      const chapterStrip = document.getElementById('chapterStrip');
+      const chapterStage = document.getElementById('chapterStage');
+      const prevChBtn = document.getElementById('prevChBtn');
+      const nextChBtn = document.getElementById('nextChBtn');
+
+      let activeView = getStore('view', 'content');
+      if (!['content', 'chart', 'present'].includes(activeView)) activeView = 'content';
+      let activeChId = Number(getStore('ch', 1)) || 1;
+      if (activeChId < 1 || activeChId > chapters.length) activeChId = 1;
+
+      const masteredSet = new Set(JSON.parse(getStore('mastered', '[]')));
+      const selectedAnswers = {};
+
+      let knChId = activeChId;
+      let knSceneIdx = 0;
+      let knStep = 0;
+
+      function applyView(v) {
+        activeView = v;
+        setStore('view', v);
+        modeSwitch.setAttribute('data-active', v);
+        [tabContent, tabChart, tabPresent].forEach((b) => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
+        const btnMap = { content: tabContent, chart: tabChart, present: tabPresent };
+        btnMap[v].classList.add('active');
+        btnMap[v].setAttribute('aria-selected', 'true');
+
+        viewContent.classList.toggle('active', v === 'content');
+        viewChart.classList.toggle('active', v === 'chart');
+        viewPresent.classList.toggle('active', v === 'present');
+
+        if (v === 'present') {
+          renderKeynote(true);
+          setTimeout(refreshOpticalGlass, 60);
+        } else if (v === 'chart') {
+          renderDiagram();
+        }
+      }
+
+      tabContent.addEventListener('click', () => applyView('content'));
+      tabChart.addEventListener('click', () => applyView('chart'));
+      tabPresent.addEventListener('click', () => applyView('present'));
+
+      // ==================== TAB 1: CONTENT ====================
+      function renderChapterStrip() {
+        chapterStrip.innerHTML = chapters.map((c) => `
+          <button type="button" class="ch-pill ${c.id === activeChId ? 'active' : ''} ${masteredSet.has(c.id) ? 'mastered' : ''}" data-ch="${c.id}">
+            <span class="done-dot"></span><span>${c.short}</span>
+          </button>
+        `).join('');
+        chapterStrip.querySelectorAll('.ch-pill').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeChId = Number(btn.getAttribute('data-ch'));
+            setStore('ch', activeChId);
+            renderChapterStrip();
+            renderActiveChapter();
+          });
+        });
+      }
+
+      function renderTable(tbl) {
+        if (!tbl) return '';
+        return `
+          <div class="info-table-wrap">
+            <table class="info-table">
+              <thead><tr>${tbl.headers.map((h) => `<th>${h}</th>`).join('')}</tr></thead>
+              <tbody>
+                ${tbl.rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+      }
+
+      function renderActiveChapter() {
+        const ch = chapters.find((c) => c.id === activeChId) || chapters[0];
+        if (!selectedAnswers[ch.id]) selectedAnswers[ch.id] = {};
+
+        const blocksHtml = ch.blocks.map((b, idx) => `
+          <section class="content-block">
+            <div class="block-head"><span class="block-badge">${fa(idx + 1)}</span><h3>${b.heading}</h3></div>
+            ${b.text ? `<p class="block-text">${b.text}</p>` : ''}
+            ${b.list ? `<ul class="block-list">${b.list.map((li) => `<li>${li}</li>`).join('')}</ul>` : ''}
+            ${b.table ? renderTable(b.table) : ''}
+            ${b.example ? `<div class="example-callout">${b.example}</div>` : ''}
+          </section>
+        `).join('');
+
+        const quizHtml = ch.quiz.map((q, qi) => `
+          <div class="q-item" data-qi="${qi}">
+            <div class="q-text">${fa(qi + 1)}. ${q.q}</div>
+            <div class="q-opts">
+              ${q.opts.map((opt, oi) => `<button type="button" class="q-opt ${selectedAnswers[ch.id][qi] === oi ? 'selected' : ''}" data-qi="${qi}" data-oi="${oi}">${opt}</button>`).join('')}
+            </div>
+          </div>
+        `).join('');
+
+        chapterStage.innerHTML = `
+          <div class="ch-header">
+            <div>
+              <div class="ch-num-tag">مرحله چهارم · فصل ${fa(ch.id)} از ۷</div>
+              <h2 class="ch-title">${ch.title}</h2>
+              <div class="ch-lead-sub">${ch.subLine}</div>
+            </div>
+            <button type="button" class="launch-present-btn" id="launchPresentFromCh">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+              <span>پخش نمایش این فصل</span>
+            </button>
+          </div>
+          ${blocksHtml}
+          <div class="quiz-box">
+            <div class="quiz-top"><h4>سنجش کوتاه فصل ${fa(ch.id)}</h4><span class="quiz-count">${fa(ch.quiz.length)} پرسش امتحانی</span></div>
+            ${quizHtml}
+            <div class="quiz-actions">
+              <button type="button" class="btn-primary" id="gradeQuizBtn">بررسی پاسخ‌ها</button>
+              <button type="button" class="btn-ghost" id="resetQuizBtn">پاک کردن</button>
+            </div>
+            <div class="quiz-result" id="quizResult"></div>
+          </div>
+        `;
+
+        document.getElementById('launchPresentFromCh').addEventListener('click', () => {
+          knChId = ch.id; knSceneIdx = 0; knStep = 0; applyView('present');
+        });
+
+        chapterStage.querySelectorAll('.q-opt').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const qi = Number(btn.getAttribute('data-qi'));
+            const oi = Number(btn.getAttribute('data-oi'));
+            selectedAnswers[ch.id][qi] = oi;
+            btn.parentElement.querySelectorAll('.q-opt').forEach((o) => o.classList.remove('selected', 'correct', 'wrong'));
+            btn.classList.add('selected');
+          });
+        });
+
+        document.getElementById('gradeQuizBtn').addEventListener('click', () => {
+          let correct = 0;
+          const missed = [];
+          ch.quiz.forEach((q, qi) => {
+            const chosen = selectedAnswers[ch.id][qi];
+            const itemEl = chapterStage.querySelector(`.q-item[data-qi="${qi}"]`);
+            itemEl.querySelectorAll('.q-opt').forEach((o, oi) => {
+              o.classList.remove('correct', 'wrong');
+              if (oi === q.ans) o.classList.add('correct');
+              else if (oi === chosen) o.classList.add('wrong');
+            });
+            if (chosen === q.ans) correct++;
+            else missed.push(q.topic);
+          });
+          const resEl = document.getElementById('quizResult');
+          resEl.classList.add('show');
+          if (correct === ch.quiz.length) {
+            masteredSet.add(ch.id);
+            setStore('mastered', JSON.stringify(Array.from(masteredSet)));
+            renderChapterStrip();
+            resEl.className = 'quiz-result show pass';
+            resEl.innerHTML = `<strong>عالی! ${fa(correct)} از ${fa(ch.quiz.length)} درست.</strong> این فصل کاملاً جا افتاده.`;
+          } else {
+            resEl.className = 'quiz-result show warn';
+            resEl.innerHTML = `<strong>امتیاز: ${fa(correct)} از ${fa(ch.quiz.length)}.</strong> این قسمت‌ها را یک بار دیگر ببین: <strong>${missed.join(' · ')}</strong>.`;
+          }
+        });
+
+        document.getElementById('resetQuizBtn').addEventListener('click', () => {
+          selectedAnswers[ch.id] = {};
+          renderActiveChapter();
+        });
+
+        prevChBtn.disabled = ch.id === 1;
+        nextChBtn.disabled = ch.id === chapters.length;
+        prevChBtn.style.opacity = ch.id === 1 ? '0.4' : '1';
+        nextChBtn.style.opacity = ch.id === chapters.length ? '0.4' : '1';
+      }
+
+      prevChBtn.addEventListener('click', () => {
+        if (activeChId > 1) { activeChId--; setStore('ch', activeChId); renderChapterStrip(); renderActiveChapter(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+      });
+      nextChBtn.addEventListener('click', () => {
+        if (activeChId < chapters.length) { activeChId++; setStore('ch', activeChId); renderChapterStrip(); renderActiveChapter(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+      });
+
+      // ==================== TAB 2: HARMONIOUS ROYAL AMETHYST RTL TREE DIAGRAM ====================
+      const diagramFilters = document.getElementById('diagramFilters');
+      const diagramViewport = document.getElementById('diagramViewport');
+      const diagramCanvas = document.getElementById('diagramCanvas');
+      const stageDiagramSvg = document.getElementById('stageDiagramSvg');
+      const zoomOutBtn = document.getElementById('zoomOutBtn');
+      const zoomResetBtn = document.getElementById('zoomResetBtn');
+      const zoomInBtn = document.getElementById('zoomInBtn');
+      const inspTitle = document.getElementById('inspTitle');
+      const inspSub = document.getElementById('inspSub');
+      const inspJumpBtn = document.getElementById('inspJumpBtn');
+      const inspPresentBtn = document.getElementById('inspPresentBtn');
+
+      let diagramFocus = 0;
+      let diagramZoom = window.innerWidth <= 560 ? 0.72 : 0.95;
+      let inspChId = 1;
+
+      function applyDiagramZoom() {
+        diagramCanvas.style.transform = `scale(${diagramZoom})`;
+        zoomResetBtn.textContent = fa(Math.round(diagramZoom * 100)) + '٪';
+      }
+      applyDiagramZoom();
+
+      zoomInBtn.addEventListener('click', () => { diagramZoom = Math.min(1.5, Number((diagramZoom + 0.15).toFixed(2))); applyDiagramZoom(); });
+      zoomOutBtn.addEventListener('click', () => { diagramZoom = Math.max(0.5, Number((diagramZoom - 0.15).toFixed(2))); applyDiagramZoom(); });
+      zoomResetBtn.addEventListener('click', () => { diagramZoom = window.innerWidth <= 560 ? 0.72 : 0.95; applyDiagramZoom(); });
+
+      (function enablePan() {
+        let down = false, sx = 0, sy = 0, sl = 0, st = 0;
+        diagramViewport.addEventListener('pointerdown', (e) => {
+          if (e.button !== 0 || e.pointerType === 'touch') return;
+          down = true; sx = e.clientX; sy = e.clientY; sl = diagramViewport.scrollLeft; st = diagramViewport.scrollTop;
+          diagramViewport.classList.add('is-panning');
+        });
+        window.addEventListener('pointermove', (e) => {
+          if (!down) return;
+          const dx = e.clientX - sx, dy = e.clientY - sy;
+          if (Math.abs(dx) > 2 || Math.abs(dy) > 2) {
+            diagramViewport.scrollLeft = sl - dx;
+            diagramViewport.scrollTop = st - dy;
+          }
+        }, { passive: true });
+        function stop() { if (!down) return; down = false; diagramViewport.classList.remove('is-panning'); }
+        window.addEventListener('pointerup', stop);
+        window.addEventListener('pointercancel', stop);
+        window.addEventListener('blur', stop);
+      })();
+
+      function renderDiagramFilters() {
+        const items = [{ id: 0, label: 'همه‌ی مرحله ۴ (۱ تا ۷)' }, ...chapters.map((c) => ({ id: c.id, label: `فصل ${fa(c.id)}` }))];
+        diagramFilters.innerHTML = items.map((it) => `
+          <button type="button" class="filter-pill ${diagramFocus === it.id ? 'active' : ''}" data-f="${it.id}">${it.label}</button>
+        `).join('');
+        diagramFilters.querySelectorAll('.filter-pill').forEach((b) => {
+          b.addEventListener('click', () => {
+            diagramFocus = Number(b.getAttribute('data-f'));
+            renderDiagramFilters();
+            renderDiagram();
+          });
+        });
+      }
+
+      function renderDiagram() {
+        const visibleChs = diagramFocus === 0 ? chapters : chapters.filter((c) => c.id === diagramFocus);
+        const totalLeaves = visibleChs.reduce((acc, c) => acc + c.chart.length, 0);
+        const leafH = 60, leafGap = 14, chGap = 24;
+        const svgW = 1040;
+        const svgH = Math.max(360, totalLeaves * (leafH + leafGap) + (visibleChs.length - 1) * chGap + 56);
+
+        stageDiagramSvg.setAttribute('viewBox', `0 0 ${svgW} ${svgH}`);
+        stageDiagramSvg.setAttribute('width', String(svgW));
+        stageDiagramSvg.setAttribute('height', String(svgH));
+
+        const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+        const lineCol = isLight ? 'rgba(108, 63, 209, 0.34)' : 'rgba(178, 141, 255, 0.34)';
+        const nodeBg = isLight ? '#ffffff' : '#110c1e';
+        const textCol = isLight ? '#1a122b' : '#f6f3fc';
+        const subCol = isLight ? '#5f5278' : 'rgba(216, 206, 240, 0.68)';
+        const chColors = isLight
+          ? ['#6c3fd1', '#7d3cc2', '#5b42c4', '#8644ba', '#6538bf', '#7546cc', '#5736ad']
+          : ['#b28dff', '#d8a8ff', '#a294ff', '#c994f7', '#b89eff', '#cda8ff', '#9c86f5'];
+
+        const rootX = 830, rootW = 185, rootH = 74, rootY = (svgH - rootH) / 2;
+        const chX = 534, chW = 228, chH = 56;
+        const lx = 24, lw = 440;
+
+        let out = '';
+        let cursorY = 28;
+
+        visibleChs.forEach((ch) => {
+          const accent = chColors[(ch.id - 1) % chColors.length];
+          const groupStartY = cursorY;
+          const groupHeight = ch.chart.length * leafH + (ch.chart.length - 1) * leafGap;
+          const chY = groupStartY + (groupHeight - chH) / 2;
+
+          const rStartX = rootX, rStartY = rootY + rootH / 2;
+          const cEndX = chX + chW, cEndY = chY + chH / 2;
+          out += `<path d="M ${rStartX} ${rStartY} C ${rStartX - 38} ${rStartY}, ${cEndX + 38} ${cEndY}, ${cEndX} ${cEndY}" fill="none" stroke="${lineCol}" stroke-width="2" />`;
+
+          ch.chart.forEach((leaf, li) => {
+            const ly = groupStartY + li * (leafH + leafGap);
+            const cStartX = chX, cStartY = chY + chH / 2;
+            const lEndX = lx + lw, lEndY = ly + leafH / 2;
+            out += `<path d="M ${cStartX} ${cStartY} C ${cStartX - 34} ${cStartY}, ${lEndX + 34} ${lEndY}, ${lEndX} ${lEndY}" fill="none" stroke="${accent}" stroke-opacity="0.46" stroke-width="1.8" />`;
+
+            const cx = lx + lw / 2;
+            out += `
+              <g class="svg-node" data-ch="${ch.id}" data-title="${leaf.title.replace(/"/g, '&quot;')}" data-sub="${leaf.sub.replace(/"/g, '&quot;')}" style="cursor:pointer">
+                <rect x="${lx}" y="${ly}" width="${lw}" height="${leafH}" rx="18" fill="${nodeBg}" stroke="${accent}" stroke-opacity="0.46" stroke-width="1.3" />
+                <text x="${cx}" y="${ly + 25}" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="${textCol}" font-family="Vazirmatn, sans-serif" font-size="13" font-weight="700">${leaf.title}</text>
+                <text x="${cx}" y="${ly + 45}" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="${subCol}" font-family="Vazirmatn, sans-serif" font-size="11">${leaf.sub}</text>
+              </g>
+            `;
+          });
+
+          out += `
+            <g class="svg-node" data-ch="${ch.id}" data-title="${ch.title.replace(/"/g, '&quot;')}" data-sub="${ch.subLine.replace(/"/g, '&quot;')}" style="cursor:pointer">
+              <rect x="${chX}" y="${chY}" width="${chW}" height="${chH}" rx="22" fill="${nodeBg}" stroke="${accent}" stroke-width="2" />
+              <text x="${chX + chW / 2}" y="${chY + 33}" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="${textCol}" font-family="Vazirmatn, sans-serif" font-size="13.2" font-weight="800">${ch.short}</text>
+            </g>
+          `;
+
+          cursorY += groupHeight + chGap + leafGap;
+        });
+
+        out += `
+          <g class="svg-node" data-ch="1" data-title="مرحله چهارم: موادّ قضایا (فصول ۱ تا ۷)" data-sub="شامل ۷ فصل: مواد سه‌گانه · بالذات و بالغیر · بی‌ماهیتی واجب · وجوب از همه جهات · ما لم یجب · امکان نه حدوث · نیاز در بقا" style="cursor:pointer">
+            <rect x="${rootX}" y="${rootY}" width="${rootW}" height="${rootH}" rx="26" fill="${nodeBg}" stroke="${chColors[0]}" stroke-width="2.2" />
+            <text x="${rootX + rootW / 2}" y="${rootY + 32}" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="${textCol}" font-family="Vazirmatn, sans-serif" font-size="15" font-weight="800">مرحله چهارم</text>
+            <text x="${rootX + rootW / 2}" y="${rootY + 53}" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="${subCol}" font-family="Vazirmatn, sans-serif" font-size="11.5">موادّ قضایا (۱ تا ۷)</text>
+          </g>
+        `;
+
+        stageDiagramSvg.innerHTML = out;
+        stageDiagramSvg.querySelectorAll('.svg-node').forEach((g) => {
+          g.addEventListener('click', () => {
+            stageDiagramSvg.querySelectorAll('.svg-node.is-selected').forEach((el) => el.classList.remove('is-selected'));
+            g.classList.add('is-selected');
+            inspChId = Number(g.getAttribute('data-ch')) || 1;
+            inspTitle.textContent = g.getAttribute('data-title');
+            inspSub.textContent = g.getAttribute('data-sub');
+          });
+        });
+
+        diagramViewport.scrollLeft = Math.max(0, diagramViewport.scrollWidth - diagramViewport.clientWidth);
+      }
+
+      inspJumpBtn.addEventListener('click', () => {
+        activeChId = inspChId; setStore('ch', activeChId); renderChapterStrip(); renderActiveChapter(); applyView('content');
+      });
+      inspPresentBtn.addEventListener('click', () => {
+        knChId = inspChId; knSceneIdx = 0; knStep = 0; applyView('present');
+      });
+
+      // ==================== TAB 3: LIVING MONOCHROME APPLE KEYNOTE ENGINE ====================
+      const keynoteWrap = document.getElementById('keynoteWrap');
+      const knStudioLight = document.getElementById('knStudioLight');
+      const knChPills = document.getElementById('knChPills');
+      const knFullscreenBtn = document.getElementById('knFullscreenBtn');
+      const knProgressBar = document.getElementById('knProgressBar');
+      const knStage = document.getElementById('knStage');
+      const knHeroAnchor = document.getElementById('knHeroAnchor');
+      const knHeroBlock = document.getElementById('knHeroBlock');
+      const knKicker = document.getElementById('knKicker');
+      const knTitle = document.getElementById('knTitle');
+      const knSubLine = document.getElementById('knSubLine');
+      const knCenterArena = document.getElementById('knCenterArena');
+      const knCopyStage = document.getElementById('knCopyStage');
+      const knMotionSlot = document.getElementById('knMotionSlot');
+      const knDots = document.getElementById('knDots');
+      const knMetaText = document.getElementById('knMetaText');
+      const knPrevBtn = document.getElementById('knPrevBtn');
+      const knNextBtn = document.getElementById('knNextBtn');
+
+      // 18 Precision Monochrome Vector Motion Graphics (viewBox 600x200 — 100% matched to beats!)
+      function buildLivingMotion(id) {
+        const W = '#ffffff';
+        const S = 'rgba(214, 224, 236, 0.78)';
+        const M = 'rgba(182, 194, 210, 0.56)';
+        const D = 'rgba(255, 255, 255, 0.24)';
+        const F = 'rgba(255, 255, 255, 0.055)';
+        const BG = '#05070b';
+
+        switch (id) {
+          /* CH 1 · BEAT 1: Rational Triad Decision Tree */
+          case 's4_ch1_triad':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <g class="m-pop" style="--d:0.06s">
+                <rect x="210" y="10" width="180" height="42" rx="21" fill="rgba(255,255,255,0.10)" stroke="${W}" stroke-width="1.6"/>
+                <text x="300" y="36" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="900">مفهوم در برابر وجود</text>
+              </g>
+              <path class="m-draw" style="--d:0.20s" d="M 300 52 L 486 116 M 300 52 L 300 116 M 300 52 L 114 116" stroke="${D}" stroke-width="1.6"/>
+              <path class="m-flow" d="M 300 52 L 486 116 M 300 52 L 300 116 M 300 52 L 114 116" stroke="${W}" stroke-width="2"/>
+              <g class="m-slide-r" style="--d:0.30s">
+                <rect x="414" y="116" width="144" height="68" rx="22" fill="rgba(255,255,255,0.12)" stroke="${W}" stroke-width="1.8"/>
+                <text x="486" y="146" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="15" font-weight="900">واجب</text>
+                <text x="486" y="168" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">وجود ضروری است</text>
+              </g>
+              <g class="m-rise" style="--d:0.40s">
+                <rect x="228" y="116" width="144" height="68" rx="22" fill="${F}" stroke="${W}" stroke-opacity="0.72" stroke-width="1.5"/>
+                <text x="300" y="146" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="15" font-weight="900">ممکن</text>
+                <text x="300" y="168" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">نه وجود و نه عدم</text>
+              </g>
+              <g class="m-slide-l" style="--d:0.50s">
+                <rect x="42" y="116" width="144" height="68" rx="22" fill="${F}" stroke="${D}" stroke-dasharray="5 5" stroke-width="1.5"/>
+                <text x="114" y="146" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="15" font-weight="900">ممتنع</text>
+                <text x="114" y="168" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="12">عدم ضروری است</text>
+              </g>
+            </svg>`;
+
+          /* CH 1 · BEAT 2: Quiddity as Subject of Possibility + Philosophical Secondary Intelligible */
+          case 's4_ch1_quiddity':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <g class="m-slide-r" style="--d:0.06s">
+                <rect x="360" y="22" width="214" height="156" rx="26" fill="${F}" stroke="${W}" stroke-width="1.6"/>
+                <text x="467" y="50" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="900">ظرفِ خارج (زوج ترکیبی)</text>
+                <rect x="386" y="72" width="162" height="44" rx="18" fill="rgba(255,255,255,0.11)" stroke="${W}" stroke-width="1.4"/>
+                <text x="467" y="99" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">ماهیت + وجودِ ممکن</text>
+                <text x="467" y="144" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">اتصاف در خارج به وجودِ موضوع</text>
+                <text x="467" y="164" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="11">(بدون وجود مستقل و جدا)</text>
+              </g>
+              <path class="m-draw" style="--d:0.26s" d="M 360 100 L 240 100" stroke="${D}" stroke-width="1.4"/>
+              <path class="m-flow" d="M 360 100 L 240 100" stroke="${W}" stroke-width="2.2"/>
+              <g class="m-pop" style="--d:0.42s">
+                <rect x="254" y="80" width="92" height="40" rx="20" fill="${BG}" stroke="${W}" stroke-opacity="0.72"/>
+                <text x="300" y="105" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12" font-weight="800">انتزاع</text>
+              </g>
+              <g class="m-slide-l" style="--d:0.16s">
+                <rect x="26" y="22" width="214" height="156" rx="26" fill="${F}" stroke="${W}" stroke-opacity="0.52" stroke-dasharray="6 5" stroke-width="1.5"/>
+                <text x="133" y="50" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="900">ظرفِ ذهن (عروض)</text>
+                <circle cx="133" cy="100" r="32" fill="none" stroke="${W}" stroke-opacity="0.28" class="m-ripple"/>
+                <rect x="52" y="78" width="162" height="44" rx="22" fill="${BG}" stroke="${W}" stroke-width="1.5"/>
+                <text x="133" y="105" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">امکان (معقول ثانی)</text>
+                <text x="133" y="152" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">لازمِ ماهیت با حمل شایع</text>
+              </g>
+            </svg>`;
+
+          /* CH 1 · BEAT 3: 4 Necessities + Spectrum of Possibilities */
+          case 's4_ch1_maps':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <text x="300" y="26" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">پله‌های چهارگانه‌ی ضرورت (از بی‌قید تا مقید)</text>
+              <g class="m-pop" style="--d:0.08s">
+                <rect x="444" y="40" width="128" height="48" rx="18" fill="rgba(255,255,255,0.14)" stroke="${W}" stroke-width="1.8"/>
+                <text x="508" y="62" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="900">ازلی</text>
+                <text x="508" y="80" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="10.8">بی‌قید (ویژه خدا)</text>
+              </g>
+              <g class="m-pop" style="--d:0.18s">
+                <rect x="304" y="40" width="128" height="48" rx="18" fill="${F}" stroke="${W}" stroke-opacity="0.72" stroke-width="1.4"/>
+                <text x="368" y="62" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">ذاتی</text>
+                <text x="368" y="80" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="10.8">به شرطِ وجود</text>
+              </g>
+              <g class="m-pop" style="--d:0.28s">
+                <rect x="164" y="40" width="128" height="48" rx="18" fill="${F}" stroke="${D}" stroke-width="1.4"/>
+                <text x="228" y="62" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">وصفی</text>
+                <text x="228" y="80" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="10.8">تا وقتی وصف هست</text>
+              </g>
+              <g class="m-pop" style="--d:0.38s">
+                <rect x="24" y="40" width="128" height="48" rx="18" fill="${F}" stroke="${D}" stroke-dasharray="4 4" stroke-width="1.3"/>
+                <text x="88" y="62" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13.5" font-weight="800">وقتی</text>
+                <text x="88" y="80" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="10.8">در زمان معین</text>
+              </g>
+
+              <line class="m-draw" style="--d:0.46s" x1="36" y1="108" x2="564" y2="108" stroke="${D}" stroke-width="1.2"/>
+              <text x="300" y="130" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13" font-weight="800">سه معنای کلیدی امکان در این مرحله</text>
+              <g class="m-rise" style="--d:0.54s">
+                <rect x="404" y="142" width="168" height="44" rx="18" fill="rgba(255,255,255,0.11)" stroke="${W}" stroke-width="1.6"/>
+                <text x="488" y="169" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="800">خاص (ماهوی · اصلی)</text>
+                <rect x="216" y="142" width="168" height="44" rx="18" fill="${F}" stroke="${W}" stroke-opacity="0.56"/>
+                <text x="300" y="169" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="700">استعدادی (در ماده)</text>
+                <rect x="28" y="142" width="168" height="44" rx="18" fill="${F}" stroke="${W}" stroke-opacity="0.56"/>
+                <text x="112" y="169" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="700">فقری (وابستگی وجود)</text>
+              </g>
+            </svg>`;
+
+          /* CH 2 · BEAT 1: 3x3 Matrix with X lock on Imkan bi-l-Ghayr */
+          case 's4_ch2_matrix':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <text x="458" y="28" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13" font-weight="800">بالذات</text>
+              <text x="300" y="28" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13" font-weight="800">بالغیر</text>
+              <text x="142" y="28" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13" font-weight="800">بالقیاس</text>
+
+              <!-- Row 1: Wujub -->
+              <g class="m-pop" style="--d:0.08s">
+                <rect x="392" y="40" width="132" height="40" rx="14" fill="${F}" stroke="${W}" stroke-opacity="0.8"/>
+                <text x="458" y="65" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="700">وجوب بالذات</text>
+                <rect x="234" y="40" width="132" height="40" rx="14" fill="${F}" stroke="${W}" stroke-opacity="0.8"/>
+                <text x="300" y="65" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="700">وجوب بالغیر</text>
+                <rect x="76" y="40" width="132" height="40" rx="14" fill="${F}" stroke="${W}" stroke-opacity="0.8"/>
+                <text x="142" y="65" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="700">وجوب بالقیاس</text>
+              </g>
+
+              <!-- Row 2: Imtina -->
+              <g class="m-pop" style="--d:0.20s">
+                <rect x="392" y="92" width="132" height="40" rx="14" fill="${F}" stroke="${W}" stroke-opacity="0.64"/>
+                <text x="458" y="117" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5" font-weight="700">امتناع بالذات</text>
+                <rect x="234" y="92" width="132" height="40" rx="14" fill="${F}" stroke="${W}" stroke-opacity="0.64"/>
+                <text x="300" y="117" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5" font-weight="700">امتناع بالغیر</text>
+                <rect x="76" y="92" width="132" height="40" rx="14" fill="${F}" stroke="${W}" stroke-opacity="0.64"/>
+                <text x="142" y="117" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5" font-weight="700">امتناع بالقیاس</text>
+              </g>
+
+              <!-- Row 3: Imkan (center cell crossed out!) -->
+              <g class="m-pop" style="--d:0.34s">
+                <rect x="392" y="144" width="132" height="42" rx="14" fill="${F}" stroke="${W}" stroke-opacity="0.8"/>
+                <text x="458" y="170" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="700">امکان بالذات</text>
+
+                <g class="m-shatter">
+                  <rect x="234" y="144" width="132" height="42" rx="14" fill="${BG}" stroke="${W}" stroke-dasharray="4 4" stroke-width="1.8"/>
+                  <line x1="244" y1="152" x2="356" y2="178" stroke="${W}" stroke-opacity="0.45" stroke-width="1.6"/>
+                  <line x1="356" y1="152" x2="244" y2="178" stroke="${W}" stroke-opacity="0.45" stroke-width="1.6"/>
+                  <text x="300" y="170" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="900">امکان بالغیر (محال!)</text>
+                </g>
+
+                <rect x="76" y="144" width="132" height="42" rx="14" fill="${F}" stroke="${W}" stroke-opacity="0.8"/>
+                <text x="142" y="170" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="700">امکان بالقیاس</text>
+              </g>
+            </svg>`;
+
+          /* CH 2 · BEAT 2: Proof 2 — Lifting both contradictories */
+          case 's4_ch2_no_imkan_ghayr':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <g class="m-pop" style="--d:0.06s">
+                <rect x="190" y="14" width="220" height="44" rx="22" fill="rgba(255,255,255,0.11)" stroke="${W}" stroke-width="1.6"/>
+                <text x="300" y="41" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="900">علتِ فرضی برای «امکان»</text>
+              </g>
+              <path class="m-draw" style="--d:0.20s" d="M 300 58 L 448 96 M 300 58 L 152 96" stroke="${W}" stroke-opacity="0.65" stroke-width="1.8"/>
+              <g class="m-slide-r" style="--d:0.28s">
+                <rect x="348" y="96" width="200" height="46" rx="18" fill="${F}" stroke="${W}" stroke-opacity="0.8"/>
+                <text x="448" y="124" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="800">حذفِ «وجودِ علت» (الف)</text>
+              </g>
+              <g class="m-slide-l" style="--d:0.36s">
+                <rect x="52" y="96" width="200" height="46" rx="18" fill="${F}" stroke="${W}" stroke-opacity="0.8"/>
+                <text x="152" y="124" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="800">حذفِ «عدمِ علت» (نقیضِ الف)</text>
+              </g>
+              <g class="m-shatter">
+                <rect x="156" y="154" width="288" height="36" rx="18" fill="${BG}" stroke="${W}" stroke-width="1.8"/>
+                <text x="300" y="177" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="900">حذفِ هم‌زمانِ هر دو = ارتفاعِ نقیضین (محال!)</text>
+              </g>
+            </svg>`;
+
+          /* CH 2 · BEAT 3: Relational Modes — All real existents trace to One Origin */
+          case 's4_ch2_qiyas':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- Real World Tree (Right) -->
+              <g class="m-slide-r" style="--d:0.06s">
+                <rect x="310" y="14" width="264" height="172" rx="26" fill="${F}" stroke="${W}" stroke-opacity="0.82" stroke-width="1.5"/>
+                <text x="442" y="40" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">جهانِ موجودات واقعی</text>
+                <circle cx="442" cy="76" r="22" fill="rgba(255,255,255,0.14)" stroke="${W}" stroke-width="1.7"/>
+                <text x="442" y="81" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12" font-weight="900">واجب</text>
+                <path class="m-flow" d="M 442 98 L 502 140 M 442 98 L 382 140" stroke="${W}" stroke-width="1.8"/>
+                <circle cx="502" cy="148" r="18" fill="${BG}" stroke="${S}"/>
+                <text x="502" y="153" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11">ممکن ۱</text>
+                <circle cx="382" cy="148" r="18" fill="${BG}" stroke="${S}"/>
+                <text x="382" y="153" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11">ممکن ۲</text>
+                <text x="442" y="179" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="11">همه به یک مبدأ وصل‌اند ← امکان قیاسی نیست</text>
+              </g>
+              <!-- Hypothetical Two Necessaries (Left) -->
+              <g class="m-slide-l" style="--d:0.18s">
+                <rect x="26" y="14" width="256" height="172" rx="26" fill="${F}" stroke="${D}" stroke-dasharray="5 5" stroke-width="1.4"/>
+                <text x="154" y="40" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13.5" font-weight="800">مفروضات (امکان قیاسی هست)</text>
+                <circle cx="212" cy="102" r="28" fill="${BG}" stroke="${W}" stroke-width="1.5"/>
+                <text x="212" y="107" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12" font-weight="800">واجب ۱</text>
+                <line x1="176" y1="102" x2="132" y2="102" stroke="${D}" stroke-dasharray="2 5" stroke-width="1.4"/>
+                <circle cx="96" cy="102" r="28" fill="${BG}" stroke="${D}" stroke-dasharray="4 4" stroke-width="1.5"/>
+                <text x="96" y="107" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12" font-weight="800">واجب ۲</text>
+                <text x="154" y="160" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="11.5">هیچ رابطه‌ی علیتی ندارند ← بدون ملازمه</text>
+              </g>
+            </svg>`;
+
+          /* CH 3 · BEAT 1: Proof 1 — Quiddity Causing Existence leads to Circularity/Regress */
+          case 's4_ch3_no_quiddity':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <g class="m-slide-r" style="--d:0.06s">
+                <rect x="424" y="54" width="148" height="62" rx="20" fill="${F}" stroke="${W}" stroke-width="1.6"/>
+                <text x="498" y="81" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="900">فرض: ماهیتِ خدا</text>
+                <text x="498" y="102" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">علتِ وجودش باشد</text>
+              </g>
+              <path class="m-flow" d="M 424 85 L 342 85" stroke="${W}" stroke-width="2.2"/>
+              <g class="m-pop" style="--d:0.24s">
+                <rect x="206" y="54" width="136" height="62" rx="20" fill="rgba(255,255,255,0.10)" stroke="${W}" stroke-width="1.6"/>
+                <text x="274" y="81" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="800">پس پیش از وجود،</text>
+                <text x="274" y="102" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="800">باید موجود باشد!</text>
+              </g>
+              <path class="m-draw" style="--d:0.38s" d="M 206 72 L 156 44 M 206 98 L 156 126" stroke="${W}" stroke-opacity="0.6" stroke-width="1.6"/>
+              <g class="m-slide-l" style="--d:0.46s">
+                <rect x="22" y="20" width="134" height="46" rx="16" fill="${BG}" stroke="${W}" stroke-dasharray="4 4"/>
+                <text x="89" y="48" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12" font-weight="800">تقدم بر خود (محال)</text>
+                <rect x="22" y="102" width="134" height="46" rx="16" fill="${BG}" stroke="${W}" stroke-dasharray="4 4"/>
+                <text x="89" y="130" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12" font-weight="800">تکرار و تسلسل (محال)</text>
+              </g>
+              <g class="m-rise" style="--d:0.60s">
+                <rect x="130" y="160" width="340" height="32" rx="16" fill="rgba(255,255,255,0.12)" stroke="${W}" stroke-width="1.4"/>
+                <text x="300" y="181" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="900">نتیجه: واجب‌الوجود هیچ ماهیتی ورای وجودش ندارد</text>
+              </g>
+            </svg>`;
+
+          /* CH 3 · BEAT 2: Gradation Ladder (Tashkik) resolving Fakhr Razi */
+          case 's4_ch3_tashkik':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- Expanding concentric intensity arcs from bottom-left up to top-right summit -->
+              <g class="m-rise" style="--d:0.08s">
+                <rect x="34" y="134" width="128" height="46" rx="16" fill="${F}" stroke="${D}"/>
+                <text x="98" y="162" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="12.5" font-weight="700">مراتب ضعیف (با حدّ)</text>
+              </g>
+              <g class="m-rise" style="--d:0.20s">
+                <rect x="190" y="96" width="142" height="48" rx="18" fill="${F}" stroke="${W}" stroke-opacity="0.52"/>
+                <text x="261" y="125" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5" font-weight="700">مراتب قوی‌تر (با حدّ)</text>
+              </g>
+              <path class="m-flow" d="M 162 150 L 190 124 M 332 114 L 368 82" stroke="${W}" stroke-width="2"/>
+              <circle cx="468" cy="64" r="56" fill="none" stroke="${W}" stroke-opacity="0.24" class="m-ripple"/>
+              <g class="m-pop" style="--d:0.34s">
+                <rect x="366" y="24" width="204" height="80" rx="28" fill="rgba(255,255,255,0.14)" stroke="${W}" stroke-width="2"/>
+                <text x="468" y="56" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="15" font-weight="900">مرتبه‌ی اعلای وجود</text>
+                <text x="468" y="82" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">بی‌حدّ و بی‌ماهیت (نفیِ حدّ = کمال)</text>
+              </g>
+              <text class="m-pop" style="--d:0.54s" x="300" y="192" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">تشکیک وجود + سلبِ سلب ← پاسخِ همه‌ی شبهه‌های بی‌ماهیتی</text>
+            </svg>`;
+
+          /* CH 3 · BEAT 3: Eternal Necessity vs Essential & Descriptive */
+          case 's4_ch3_azali':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <g class="m-slide-r" style="--d:0.08s">
+                <rect x="404" y="24" width="170" height="150" rx="26" fill="rgba(255,255,255,0.12)" stroke="${W}" stroke-width="1.9"/>
+                <text x="489" y="56" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="15" font-weight="900">ضرورت ازلی</text>
+                <circle cx="489" cy="100" r="24" fill="none" stroke="${W}" stroke-width="1.6" class="m-pulse"/>
+                <text x="489" y="105" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="11.5" font-weight="800">بی‌قید</text>
+                <text x="489" y="152" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">ویژه‌ی ذات واجب</text>
+              </g>
+              <g class="m-rise" style="--d:0.22s">
+                <rect x="215" y="24" width="170" height="150" rx="26" fill="${F}" stroke="${W}" stroke-opacity="0.58" stroke-width="1.4"/>
+                <text x="300" y="56" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14.5" font-weight="800">ضرورت ذاتی</text>
+                <rect x="242" y="82" width="116" height="36" rx="18" fill="${BG}" stroke="${W}" stroke-opacity="0.65"/>
+                <text x="300" y="105" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">به شرطِ وجود</text>
+                <text x="300" y="152" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="12">مثل: انسان جاندار است</text>
+              </g>
+              <g class="m-slide-l" style="--d:0.36s">
+                <rect x="26" y="24" width="170" height="150" rx="26" fill="${F}" stroke="${D}" stroke-dasharray="5 5" stroke-width="1.4"/>
+                <text x="111" y="56" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="14.5" font-weight="800">ضرورت وصفی</text>
+                <rect x="50" y="82" width="122" height="36" rx="18" fill="${BG}" stroke="${D}"/>
+                <text x="111" y="105" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="11.5">به شرطِ وصف</text>
+                <text x="111" y="152" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="12">نویسنده در حال نوشتن</text>
+              </g>
+            </svg>`;
+
+          /* CH 4 · BEAT 1: All-sided Necessity — A single gap breaks simplicity */
+          case 's4_ch4_all_sides':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- Pure intact sphere (Right) -->
+              <g class="m-slide-r" style="--d:0.06s">
+                <circle cx="468" cy="96" r="64" fill="rgba(255,255,255,0.10)" stroke="${W}" stroke-width="2"/>
+                <circle cx="468" cy="96" r="46" fill="none" stroke="${W}" stroke-opacity="0.34" class="m-orbit"/>
+                <text x="468" y="92" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14.5" font-weight="900">واجبِ تامّ</text>
+                <text x="468" y="114" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">بی‌هیچ حفره‌ی امکانی</text>
+              </g>
+              <!-- Arrow vs broken sphere (Left) -->
+              <text class="m-pop" style="--d:0.26s" x="316" y="102" text-anchor="middle" fill="${W}" font-family="Vazirmatn" font-size="22" font-weight="900">≠</text>
+              <g class="m-slide-l" style="--d:0.18s">
+                <rect x="28" y="26" width="240" height="148" rx="26" fill="${F}" stroke="${D}" stroke-dasharray="5 5" stroke-width="1.5"/>
+                <text x="148" y="54" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">فرضِ یک کمالِ غایب (جهت امکانی)</text>
+                <rect x="156" y="72" width="96" height="36" rx="14" fill="rgba(255,255,255,0.10)" stroke="${W}"/>
+                <text x="204" y="95" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12">وجدان</text>
+                <rect x="44" y="72" width="96" height="36" rx="14" fill="${BG}" stroke="${D}" stroke-dasharray="4 4"/>
+                <text x="92" y="95" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="12">فقدان (عدم)</text>
+                <text x="148" y="136" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12" font-weight="700">ترکیب ← نیاز ← امکان (خُلف!)</text>
+                <text x="148" y="158" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="11">ملاصدرا: این اصل است؛ نبود حالت منتظره فرعش</text>
+              </g>
+            </svg>`;
+
+          /* CH 4 · BEAT 2: Essence Level vs Action Level (Illuminative Relation) */
+          case 's4_ch4_action':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <g class="m-slide-r" style="--d:0.06s">
+                <rect x="376" y="34" width="196" height="132" rx="28" fill="rgba(255,255,255,0.12)" stroke="${W}" stroke-width="1.9"/>
+                <text x="474" y="74" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="15" font-weight="900">مقامِ ذات (ثابت)</text>
+                <text x="474" y="102" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5">سرچشمه‌ی واجبِ فیض</text>
+                <text x="474" y="128" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="11.5">بی‌تغییر و بی‌حدوث</text>
+              </g>
+              <path class="m-draw" style="--d:0.24s" d="M 376 100 L 236 100" stroke="${D}" stroke-width="1.5"/>
+              <path class="m-flow" d="M 376 100 L 236 100" stroke="${W}" stroke-width="2.4"/>
+              <g class="m-pop" style="--d:0.38s">
+                <rect x="248" y="78" width="116" height="44" rx="22" fill="${BG}" stroke="${W}" stroke-opacity="0.78"/>
+                <text x="306" y="105" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12" font-weight="800">اضافه‌ی اشراقی</text>
+              </g>
+              <g class="m-slide-l" style="--d:0.18s">
+                <rect x="28" y="34" width="208" height="132" rx="28" fill="${F}" stroke="${W}" stroke-opacity="0.55" stroke-dasharray="6 5" stroke-width="1.5"/>
+                <text x="132" y="70" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14.5" font-weight="800">مقامِ فعل (مخلوقات)</text>
+                <rect x="52" y="88" width="160" height="32" rx="16" fill="${BG}" stroke="${D}"/>
+                <text x="132" y="109" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">خلق · رزق · احیاء · اماته</text>
+                <text x="132" y="146" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="11.5">حدوث در این ظرف است نه در ذات</text>
+              </g>
+            </svg>`;
+
+          /* CH 4 · BEAT 3: Five Pillars radiating from Pure Existence */
+          case 's4_ch4_five_pillars':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <circle cx="300" cy="46" r="34" fill="none" stroke="${W}" stroke-opacity="0.22" class="m-ripple"/>
+              <g class="m-pop" style="--d:0.06s">
+                <rect x="210" y="14" width="180" height="52" rx="26" fill="rgba(255,255,255,0.14)" stroke="${W}" stroke-width="1.8"/>
+                <text x="300" y="46" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="15" font-weight="900">۱. صرافتِ وجود</text>
+              </g>
+              <path class="m-draw" style="--d:0.20s" d="M 300 66 L 516 116 M 300 66 L 372 116 M 300 66 L 228 116 M 300 66 L 84 116" stroke="${W}" stroke-opacity="0.5" stroke-width="1.5"/>
+              <g class="m-rise" style="--d:0.28s">
+                <rect x="454" y="116" width="124" height="68" rx="20" fill="${F}" stroke="${W}" stroke-opacity="0.78"/>
+                <text x="516" y="145" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="800">۲. وحدت حقّه</text>
+                <text x="516" y="167" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11">واحد لا بالعدد</text>
+              </g>
+              <g class="m-rise" style="--d:0.36s">
+                <rect x="310" y="116" width="124" height="68" rx="20" fill="${F}" stroke="${W}" stroke-opacity="0.78"/>
+                <text x="372" y="145" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="800">۳. بساطت محض</text>
+                <text x="372" y="167" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11">بی‌جزء عقلی و خارجی</text>
+              </g>
+              <g class="m-rise" style="--d:0.44s">
+                <rect x="166" y="116" width="124" height="68" rx="20" fill="${F}" stroke="${W}" stroke-opacity="0.78"/>
+                <text x="228" y="145" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="800">۴. عینیت صفات</text>
+                <text x="228" y="167" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11">صفات = عین ذات</text>
+              </g>
+              <g class="m-rise" style="--d:0.52s">
+                <rect x="22" y="116" width="124" height="68" rx="20" fill="${F}" stroke="${W}" stroke-opacity="0.78"/>
+                <text x="84" y="145" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="800">۵. تأکّد وجود</text>
+                <text x="84" y="167" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11">طرد مطلق عدم</text>
+              </g>
+            </svg>`;
+
+          /* CH 5 · BEAT 1: Tilting Balance Scale of Quiddity (Priority vs Necessity) */
+          case 's4_ch5_balance':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- Fulcrum -->
+              <polygon points="300,118 282,158 318,158" fill="${F}" stroke="${W}" stroke-width="1.6"/>
+              <line x1="252" y1="158" x2="348" y2="158" stroke="${W}" stroke-width="2"/>
+              <text x="300" y="182" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5" font-weight="700">ماهیت (نقطه‌ی تساوی) · فقط با «وجوبِ علت» قفل می‌شود</text>
+
+              <!-- Tilting beam -->
+              <g class="m-tilt">
+                <line x1="126" y1="104" x2="474" y2="104" stroke="${W}" stroke-width="2.4" stroke-linecap="round"/>
+                <circle cx="300" cy="104" r="7" fill="${W}"/>
+                <!-- Right Pan: Existence + Necessity Weight -->
+                <rect x="396" y="42" width="136" height="50" rx="18" fill="rgba(255,255,255,0.14)" stroke="${W}" stroke-width="1.8"/>
+                <text x="464" y="64" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="900">وجوبِ علت (۱۰۰٪)</text>
+                <text x="464" y="83" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11">← وجود قطعی شد</text>
+                <!-- Left Pan: Mere Priority (Fails) -->
+                <rect x="68" y="42" width="136" height="50" rx="18" fill="${F}" stroke="${D}" stroke-dasharray="5 5" stroke-width="1.4"/>
+                <text x="136" y="64" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13" font-weight="800">اولویت (۷۰٪؟)</text>
+                <text x="136" y="83" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="11">احتمال عدم هنوز باز است!</text>
+              </g>
+            </svg>`;
+
+          /* CH 5 · BEAT 2: Existent Sandwiched by Two Necessities */
+          case 's4_ch5_sandwich':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- Row 1: Existent flanked by Two Necessities -->
+              <g class="m-slide-r" style="--d:0.08s">
+                <rect x="412" y="24" width="160" height="64" rx="20" fill="${F}" stroke="${W}" stroke-width="1.5"/>
+                <text x="492" y="51" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">وجوبِ سابق</text>
+                <text x="492" y="73" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">از سوی علت تامه</text>
+              </g>
+              <path class="m-flow" d="M 412 56 L 372 56 M 228 56 L 188 56" stroke="${W}" stroke-width="2"/>
+              <g class="m-pop" style="--d:0.22s">
+                <rect x="228" y="24" width="144" height="64" rx="22" fill="rgba(255,255,255,0.14)" stroke="${W}" stroke-width="1.9"/>
+                <text x="300" y="51" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14.5" font-weight="900">ماهیتِ موجود</text>
+                <text x="300" y="73" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">در میانِ دو وجوب</text>
+              </g>
+              <g class="m-slide-l" style="--d:0.34s">
+                <rect x="28" y="24" width="160" height="64" rx="20" fill="${F}" stroke="${W}" stroke-width="1.5"/>
+                <text x="108" y="51" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">وجوبِ لاحق</text>
+                <text x="108" y="73" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">بشرط المحمول (بالغیر)</text>
+              </g>
+
+              <!-- Row 2: Non-existent flanked by Two Impossibilities -->
+              <g class="m-rise" style="--d:0.48s">
+                <rect x="412" y="114" width="160" height="58" rx="20" fill="${F}" stroke="${D}" stroke-dasharray="5 5"/>
+                <text x="492" y="148" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13" font-weight="700">امتناعِ سابق (نبود علت)</text>
+                <rect x="228" y="114" width="144" height="58" rx="22" fill="${BG}" stroke="${D}"/>
+                <text x="300" y="148" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13.5" font-weight="800">ماهیتِ معدوم</text>
+                <rect x="28" y="114" width="160" height="58" rx="20" fill="${F}" stroke="${D}" stroke-dasharray="5 5"/>
+                <text x="108" y="148" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13" font-weight="700">امتناعِ لاحق (بشرط محمول)</text>
+              </g>
+            </svg>`;
+
+          /* CH 6 · BEAT 1: 7-Step Chain of Ranks showing Origination is 6 steps late */
+          case 's4_ch6_ranks':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <text x="300" y="24" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13" font-weight="800">صفِ عقلیِ مراتب (از راست به چپ)</text>
+              <!-- Top Track: 1 -> 2 -> 3 -> 4 -->
+              <path class="m-flow" d="M 540 66 L 60 66" stroke="${W}" stroke-width="1.8"/>
+              <g class="m-pop" style="--d:0.06s">
+                <rect x="462" y="42" width="112" height="46" rx="16" fill="rgba(255,255,255,0.16)" stroke="${W}" stroke-width="1.9"/>
+                <text x="518" y="70" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="900">۱. امکان</text>
+              </g>
+              <g class="m-pop" style="--d:0.16s">
+                <rect x="320" y="42" width="112" height="46" rx="16" fill="rgba(255,255,255,0.12)" stroke="${W}" stroke-width="1.7"/>
+                <text x="376" y="70" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="900">۲. نیاز به علت</text>
+              </g>
+              <g class="m-pop" style="--d:0.26s">
+                <rect x="178" y="42" width="112" height="46" rx="16" fill="${F}" stroke="${W}" stroke-opacity="0.6"/>
+                <text x="234" y="70" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5" font-weight="700">۳. ایجاب علت</text>
+              </g>
+              <g class="m-pop" style="--d:0.36s">
+                <rect x="36" y="42" width="112" height="46" rx="16" fill="${F}" stroke="${W}" stroke-opacity="0.6"/>
+                <text x="92" y="70" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5" font-weight="700">۴. وجوب معلول</text>
+              </g>
+
+              <!-- Bend down to Row 2: 5 -> 6 -> 7 -->
+              <path class="m-draw" style="--d:0.44s" d="M 92 88 L 92 122 L 490 122" fill="none" stroke="${D}" stroke-width="1.6"/>
+              <g class="m-rise" style="--d:0.50s">
+                <rect x="36" y="112" width="132" height="44" rx="16" fill="${F}" stroke="${D}"/>
+                <text x="102" y="139" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5" font-weight="700">۵. ایجادِ علت</text>
+                <rect x="206" y="112" width="132" height="44" rx="16" fill="${F}" stroke="${D}"/>
+                <text x="272" y="139" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5" font-weight="700">۶. وجودِ معلول</text>
+                <rect x="380" y="112" width="184" height="44" rx="16" fill="${BG}" stroke="${W}" stroke-dasharray="4 4" stroke-width="1.8"/>
+                <text x="472" y="139" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="900">۷. حدوث (آخرِ صف!)</text>
+              </g>
+              <text class="m-pop" style="--d:0.66s" x="300" y="186" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.2" font-weight="700">حدوث ۵ مرتبه بعد از نیاز می‌آید ← محال است علت یا شرطِ نیاز باشد!</text>
+            </svg>`;
+
+          /* CH 6 · BEAT 2: Counterexample of Time Itself */
+          case 's4_ch6_time':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <g class="m-pop" style="--d:0.06s">
+                <circle cx="300" cy="64" r="44" fill="${F}" stroke="${W}" stroke-width="1.8"/>
+                <circle cx="300" cy="64" r="34" fill="none" stroke="${D}" stroke-dasharray="3 5" class="m-orbit"/>
+                <line x1="300" y1="64" x2="300" y2="38" stroke="${W}" stroke-width="2" stroke-linecap="round"/>
+                <line x1="300" y1="64" x2="320" y2="64" stroke="${S}" stroke-width="2" stroke-linecap="round"/>
+                <text x="300" y="88" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="900">خودِ زمان</text>
+              </g>
+              <g class="m-slide-r" style="--d:0.20s">
+                <rect x="382" y="34" width="190" height="60" rx="20" fill="${F}" stroke="${W}" stroke-opacity="0.72"/>
+                <text x="477" y="59" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="800">عدمِ زمانی پیش از زمان؟</text>
+                <text x="477" y="81" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">تناقض است (قدیم زمانی است)</text>
+              </g>
+              <g class="m-slide-l" style="--d:0.28s">
+                <rect x="28" y="34" width="190" height="60" rx="20" fill="${F}" stroke="${W}" stroke-opacity="0.72"/>
+                <text x="123" y="59" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="800">ولی ممکن و نیازمند است</text>
+                <text x="123" y="81" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">همراه حرکت و جسمِ متحرک</text>
+              </g>
+              <g class="m-rise" style="--d:0.46s">
+                <rect x="314" y="130" width="256" height="52" rx="18" fill="${BG}" stroke="${D}" stroke-dasharray="4 4"/>
+                <text x="442" y="152" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12" font-weight="800">فرار ۱: زمان وهمی است؟</text>
+                <text x="442" y="172" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="11">← کلِ «حدوث زمانی» خودتان نابود شد!</text>
+
+                <rect x="30" y="130" width="256" height="52" rx="18" fill="${BG}" stroke="${D}" stroke-dasharray="4 4"/>
+                <text x="158" y="152" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12" font-weight="800">فرار ۲: منتزع از ذات خداست؟</text>
+                <text x="158" y="172" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="11">← تغیر در ذات واجب یا سفسطه!</text>
+              </g>
+            </svg>`;
+
+          /* CH 7 · BEAT 1: Two Parallel Proofs (Quiddity vs Existential Poverty) */
+          case 's4_ch7_two_proofs':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <g class="m-slide-r" style="--d:0.08s">
+                <rect x="314" y="18" width="258" height="164" rx="26" fill="${F}" stroke="${W}" stroke-opacity="0.72" stroke-width="1.5"/>
+                <text x="443" y="48" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14.5" font-weight="900">مسیر ۱ · امکانِ ماهوی</text>
+                <rect x="342" y="68" width="202" height="36" rx="16" fill="${BG}" stroke="${D}"/>
+                <text x="443" y="91" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5">ماهیت در بقا هم محفوظ است</text>
+                <line x1="443" y1="104" x2="443" y2="126" stroke="${W}" stroke-width="1.6"/>
+                <rect x="342" y="126" width="202" height="36" rx="16" fill="rgba(255,255,255,0.10)" stroke="${W}"/>
+                <text x="443" y="149" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="800">پس امکان و نیازش باقی است</text>
+              </g>
+              <g class="m-slide-l" style="--d:0.18s">
+                <rect x="28" y="18" width="258" height="164" rx="26" fill="rgba(255,255,255,0.08)" stroke="${W}" stroke-width="1.8"/>
+                <text x="157" y="48" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14.5" font-weight="900">مسیر ۲ · امکانِ فقری (صدرایی)</text>
+                <rect x="56" y="68" width="202" height="36" rx="16" fill="${BG}" stroke="${W}" stroke-opacity="0.6"/>
+                <text x="157" y="91" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5">وجود معلول = عین ربط به علت</text>
+                <line x1="157" y1="104" x2="157" y2="126" stroke="${W}" stroke-width="1.6"/>
+                <rect x="56" y="126" width="202" height="36" rx="16" fill="rgba(255,255,255,0.14)" stroke="${W}"/>
+                <text x="157" y="149" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="800">قطع پیوند = نیستیِ همان لحظه</text>
+              </g>
+            </svg>`;
+
+          /* CH 7 · BEAT 2: Lamp & Light (Continuous Emanation) vs Mason & Wall (Wrong Analogy) */
+          default: // s4_ch7_lamp_vs_wall
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- Right: Lamp -> Continuous Radiance (TRUE) -->
+              <g class="m-slide-r" style="--d:0.06s">
+                <rect x="312" y="16" width="262" height="168" rx="26" fill="rgba(255,255,255,0.08)" stroke="${W}" stroke-width="1.8"/>
+                <text x="443" y="42" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="900">مثال درست: چراغ و روشنایی</text>
+                <circle cx="516" cy="100" r="22" fill="rgba(255,255,255,0.18)" stroke="${W}" stroke-width="1.8"/>
+                <circle cx="516" cy="100" r="32" fill="none" stroke="${W}" stroke-opacity="0.34" class="m-ripple"/>
+                <text x="516" y="105" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12" font-weight="900">چراغ</text>
+                <path class="m-flow" d="M 490 100 L 404 100 M 490 88 L 404 78 M 490 112 L 404 122" stroke="${W}" stroke-width="2"/>
+                <rect x="330" y="76" width="74" height="48" rx="16" fill="${BG}" stroke="${W}" stroke-opacity="0.8"/>
+                <text x="367" y="105" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="800">نور</text>
+                <text x="443" y="166" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12" font-weight="700">نیاز دائمی در حدوث و بقا</text>
+              </g>
+
+              <!-- Left: Mason & Wall (WRONG) -->
+              <g class="m-slide-l" style="--d:0.18s">
+                <rect x="26" y="16" width="262" height="168" rx="26" fill="${F}" stroke="${D}" stroke-dasharray="6 5" stroke-width="1.4"/>
+                <text x="157" y="42" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="14" font-weight="800">مثال غلط: بنّا و دیوار</text>
+                <rect x="190" y="78" width="72" height="44" rx="14" fill="${BG}" stroke="${D}" stroke-dasharray="4 4"/>
+                <text x="226" y="105" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="12">بنّا (رفت)</text>
+                <line x1="184" y1="100" x2="128" y2="100" stroke="${D}" stroke-dasharray="2 6"/>
+                <rect x="50" y="74" width="74" height="52" rx="12" fill="${BG}" stroke="${S}" stroke-width="1.4"/>
+                <text x="87" y="105" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">دیوار</text>
+                <text x="157" y="166" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="11.5">بنّا فقط چیدمان داد؛ علتِ هستی آجر نیست!</text>
+              </g>
+            </svg>`;
+        }
+      }
+
+      // Exact Magic Move title centering -> top-right docking
+      function positionHeroTitle(isDocked, animateEntry) {
+        const isMobile = window.innerWidth <= 640;
+        const anchorW = knHeroAnchor.clientWidth || (isMobile ? 320 : 720);
+        const stageH = knStage.clientHeight || (isMobile ? 460 : 520);
+        const blockW = knHeroBlock.offsetWidth || Math.min(isMobile ? 300 : 540, anchorW);
+        const blockH = knHeroBlock.offsetHeight || 100;
+
+        if (!isDocked) {
+          const dx = -Math.max(0, (anchorW - blockW) / 2);
+          const dy = Math.max(isMobile ? 32 : 42, (stageH - blockH) / 2 - (isMobile ? 42 : 48));
+          knHeroBlock.classList.remove('is-docked');
+          knStage.classList.remove('is-open');
+          knStudioLight.style.setProperty('--lx', '50%');
+          knStudioLight.style.setProperty('--ly', '46%');
+
+          if (animateEntry) {
+            knHeroBlock.style.transition = 'none';
+            knHeroBlock.classList.add('is-entering');
+            knHeroBlock.style.transform = `translate3d(${dx.toFixed(1)}px, ${(dy + 22).toFixed(1)}px, 0) scale(0.92)`;
+            void knHeroBlock.offsetWidth;
+            knHeroBlock.style.transition = '';
+            knHeroBlock.classList.remove('is-entering');
+            knHeroBlock.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0) scale(1)`;
+          } else {
+            knHeroBlock.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0) scale(1)`;
+          }
+        } else {
+          const dockScale = isMobile ? 0.68 : 0.56;
+          knHeroBlock.classList.add('is-docked');
+          knStage.classList.add('is-open');
+          knStudioLight.style.setProperty('--lx', '50%');
+          knStudioLight.style.setProperty('--ly', '62%');
+          knHeroBlock.style.transform = `translate3d(0px, 0px, 0) scale(${dockScale})`;
+        }
+      }
+
+      let renderedSceneKey = '';
+      let renderedBeatIdx = -1;
+      let exitTimer = null;
+
+      function renderKeynote(forceSceneReset) {
+        if (exitTimer) { clearTimeout(exitTimer); exitTimer = null; }
+        knCenterArena.classList.remove('is-exiting');
+
+        const ch = chapters.find((c) => c.id === knChId) || chapters[0];
+        if (knSceneIdx >= ch.scenes.length) knSceneIdx = 0;
+        const scene = ch.scenes[knSceneIdx];
+        const totalSteps = 1 + scene.beats.length * 2;
+        if (knStep >= totalSteps) knStep = totalSteps - 1;
+        if (knStep < 0) knStep = 0;
+
+        knChPills.innerHTML = chapters.map((c) => `
+          <button type="button" class="kn-ch-btn ${c.id === knChId ? 'active' : ''}" data-kch="${c.id}">فصل ${fa(c.id)}</button>
+        `).join('');
+        knChPills.querySelectorAll('.kn-ch-btn').forEach((b) => {
+          b.addEventListener('click', (e) => {
+            e.stopPropagation();
+            knChId = Number(b.getAttribute('data-kch'));
+            knSceneIdx = 0; knStep = 0;
+            renderKeynote(true);
+          });
+        });
+
+        knProgressBar.innerHTML = chapters.map((c) => {
+          let pct = 0;
+          if (c.id < knChId) pct = 100;
+          else if (c.id === knChId) pct = Math.round(((knStep + 1) / totalSteps) * 100);
+          return `<div class="kn-seg"><div class="kn-seg-fill" style="width:${pct}%"></div></div>`;
+        }).join('');
+
+        const sceneKey = `${knChId}_${knSceneIdx}`;
+        const isNewScene = forceSceneReset || sceneKey !== renderedSceneKey;
+
+        if (isNewScene) {
+          renderedSceneKey = sceneKey;
+          renderedBeatIdx = -1;
+          knKicker.textContent = scene.kicker;
+          knTitle.textContent = scene.title;
+          knSubLine.textContent = scene.subLine || '';
+        }
+
+        knDots.innerHTML = Array.from({ length: totalSteps }, (_, i) => `<span class="kn-dot ${i === knStep ? 'on' : ''}"></span>`).join('');
+        const isVeryStart = knChId === 1 && knSceneIdx === 0 && knStep === 0;
+        knPrevBtn.style.opacity = isVeryStart ? '0.32' : '1';
+
+        if (knStep === 0) {
+          renderedBeatIdx = -1;
+          knCopyStage.innerHTML = '';
+          knMotionSlot.innerHTML = '';
+          knMotionSlot.classList.remove('is-visible');
+          knCenterArena.classList.remove('has-motion');
+          knMetaText.textContent = window.innerWidth <= 640 ? 'برای شروع لمس کن یا بکش' : 'برای شروع روی صحنه کلیک کن';
+          requestAnimationFrame(() => positionHeroTitle(false, isNewScene));
+          return;
+        }
+
+        requestAnimationFrame(() => positionHeroTitle(true, false));
+
+        const beatIdx = Math.floor((knStep - 1) / 2);
+        const showMotion = (knStep - 1) % 2 === 1;
+        const beat = scene.beats[beatIdx];
+
+        knMetaText.textContent = `فصل ${fa(knChId)} از ۷  ·  ${showMotion ? 'شکل و حرکت' : 'توضیح'} (${fa(beatIdx + 1)}/${fa(scene.beats.length)})`;
+
+        function mountBeatTextAndOptionalMotion() {
+          renderedBeatIdx = beatIdx;
+          knCopyStage.innerHTML = `
+            <span class="kn-tag kn-stagger-1">${beat.tag}</span>
+            <div class="kn-lead kn-stagger-2">${beat.lead}</div>
+            <p class="kn-desc kn-stagger-3">${beat.desc}</p>
+            ${beat.keyPill ? `<div class="kn-key-pill kn-stagger-4">${beat.keyPill}</div>` : ''}
+          `;
+          if (showMotion) {
+            knCenterArena.classList.add('has-motion');
+            knMotionSlot.innerHTML = buildLivingMotion(beat.schematic);
+            requestAnimationFrame(() => knMotionSlot.classList.add('is-visible'));
+          } else {
+            knCenterArena.classList.remove('has-motion');
+            knMotionSlot.classList.remove('is-visible');
+            knMotionSlot.innerHTML = '';
+          }
+        }
+
+        if (beatIdx !== renderedBeatIdx) {
+          if (renderedBeatIdx !== -1 && !isNewScene) {
+            knCenterArena.classList.add('is-exiting');
+            exitTimer = setTimeout(() => {
+              exitTimer = null;
+              knCenterArena.classList.remove('is-exiting');
+              mountBeatTextAndOptionalMotion();
+            }, 250);
+          } else {
+            mountBeatTextAndOptionalMotion();
+          }
+        } else {
+          if (showMotion) {
+            knCenterArena.classList.add('has-motion');
+            knMotionSlot.innerHTML = buildLivingMotion(beat.schematic);
+            requestAnimationFrame(() => knMotionSlot.classList.add('is-visible'));
+          } else {
+            knCenterArena.classList.remove('has-motion');
+            knMotionSlot.classList.remove('is-visible');
+            setTimeout(() => { if (!knMotionSlot.classList.contains('is-visible')) knMotionSlot.innerHTML = ''; }, 420);
+          }
+        }
+      }
+
+      function keynoteNext() {
+        const ch = chapters.find((c) => c.id === knChId) || chapters[0];
+        const sc = ch.scenes[knSceneIdx];
+        const maxStep = sc.beats.length * 2;
+        if (knStep < maxStep) { knStep++; renderKeynote(false); }
+        else if (knSceneIdx < ch.scenes.length - 1) { knSceneIdx++; knStep = 0; renderKeynote(true); }
+        else if (knChId < chapters.length) { knChId++; knSceneIdx = 0; knStep = 0; renderKeynote(true); }
+        else { knChId = 1; knSceneIdx = 0; knStep = 0; renderKeynote(true); }
+      }
+
+      function keynotePrev() {
+        const ch = chapters.find((c) => c.id === knChId) || chapters[0];
+        if (knStep > 0) { knStep--; renderKeynote(false); }
+        else if (knSceneIdx > 0) {
+          knSceneIdx--;
+          knStep = ch.scenes[knSceneIdx].beats.length * 2;
+          renderKeynote(true);
+        } else if (knChId > 1) {
+          knChId--;
+          const prevCh = chapters.find((c) => c.id === knChId);
+          knSceneIdx = prevCh.scenes.length - 1;
+          knStep = prevCh.scenes[knSceneIdx].beats.length * 2;
+          renderKeynote(true);
+        }
+      }
+
+      // Mobile-Friendly Touch Swipe + Tap Navigation on Presentation Stage
+      let touchStartX = 0, touchStartY = 0, didSwipe = false;
+      knStage.addEventListener('touchstart', (e) => {
+        if (e.touches.length !== 1) return;
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+        didSwipe = false;
+      }, { passive: true });
+
+      knStage.addEventListener('touchend', (e) => {
+        if (!e.changedTouches || e.changedTouches.length !== 1) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+          didSwipe = true;
+          if (dx < 0) keynoteNext();
+          else keynotePrev();
+        }
+      }, { passive: true });
+
+      knStage.addEventListener('click', () => {
+        if (didSwipe) { didSwipe = false; return; }
+        keynoteNext();
+      });
+      knNextBtn.addEventListener('click', (e) => { e.stopPropagation(); keynoteNext(); });
+      knPrevBtn.addEventListener('click', (e) => { e.stopPropagation(); keynotePrev(); });
+
+      knFullscreenBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (!document.fullscreenElement) {
+          if (keynoteWrap.requestFullscreen) keynoteWrap.requestFullscreen().catch(() => {});
+        } else {
+          if (document.exitFullscreen) document.exitFullscreen().catch(() => {});
+        }
+      });
+
+      document.addEventListener('fullscreenchange', () => {
+        knFullscreenBtn.textContent = document.fullscreenElement ? 'خروج تمام‌صفحه' : 'تمام‌صفحه';
+        setTimeout(() => {
+          refreshOpticalGlass();
+          if (activeView === 'present') positionHeroTitle(knStep > 0, false);
+        }, 80);
+      });
+
+      window.addEventListener('keydown', (e) => {
+        if (activeView !== 'present') return;
+        if (e.code === 'Space' || e.key === 'ArrowLeft') { e.preventDefault(); keynoteNext(); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); keynotePrev(); }
+      });
+
+      // ==================== INIT ====================
+      applyTheme(getStore('theme', 'dark'), true);
+      renderChapterStrip();
+      renderActiveChapter();
+      renderDiagramFilters();
+      renderDiagram();
+      renderKeynote(true);
+      applyView(activeView);
+
+      let resizeT = null;
+      window.addEventListener('resize', () => {
+        if (resizeT) clearTimeout(resizeT);
+        resizeT = setTimeout(() => {
+          refreshOpticalGlass();
+          if (activeView === 'present') positionHeroTitle(knStep > 0, false);
+        }, 120);
+      });
+      requestAnimationFrame(() => setTimeout(refreshOpticalGlass, 80));
+    })();
+  </script>
+</body>
+</html>
