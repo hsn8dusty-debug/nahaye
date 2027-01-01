@@ -1,0 +1,2919 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>نهایة الحکمة · مرحله دوم (وجود مستقل و رابط)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* ==================== STAGE 2 SIGNATURE PALETTE: GLACIAL SAPPHIRE & TITANIUM SILVER ==================== */
+    :root {
+      --bg: #070a10;
+      --card-bg: rgba(140, 178, 230, 0.045);
+      --card-border: rgba(190, 214, 248, 0.11);
+      --text: #f2f5fa;
+      --text-soft: rgba(235, 242, 252, 0.80);
+      --muted: rgba(186, 200, 222, 0.58);
+      --accent: #82b4ff;
+      --accent-strong: #cde2ff;
+      --accent-mid: #5b8fe0;
+      --accent-soft: rgba(130, 180, 255, 0.14);
+      --silver: #bcc9db;
+      --frost: #86cad8;
+      --danger: #e4828d;
+      --scroll-thumb: rgba(186, 206, 236, 0.22);
+      --scroll-thumb-hover: rgba(130, 180, 255, 0.48);
+      --scroll-track: rgba(255, 255, 255, 0.02);
+      --spring: cubic-bezier(0.22, 1, 0.36, 1);
+      --spring-cine: cubic-bezier(0.16, 1, 0.3, 1);
+      --spring-bounce: cubic-bezier(0.30, 1.20, 0.46, 1);
+    }
+
+    html[data-theme="light"] {
+      --bg: #edf2f8;
+      --card-bg: rgba(255, 255, 255, 0.72);
+      --card-border: rgba(24, 42, 74, 0.09);
+      --text: #121a28;
+      --text-soft: rgba(18, 26, 40, 0.82);
+      --muted: rgba(46, 62, 88, 0.58);
+      --accent: #275db3;
+      --accent-strong: #173d7c;
+      --accent-mid: #3f73c7;
+      --accent-soft: rgba(39, 93, 179, 0.11);
+      --silver: #51627c;
+      --frost: #1d6f86;
+      --danger: #c44654;
+      --scroll-thumb: rgba(24, 42, 74, 0.20);
+      --scroll-thumb-hover: rgba(39, 93, 179, 0.46);
+      --scroll-track: rgba(24, 42, 74, 0.03);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scrollbar-width: thin;
+      scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+    }
+
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: var(--scroll-track); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb {
+      background: var(--scroll-thumb);
+      border-radius: 999px;
+      border: 1px solid transparent;
+      background-clip: padding-box;
+    }
+    ::-webkit-scrollbar-thumb:hover { background: var(--scroll-thumb-hover); }
+    ::-webkit-scrollbar-corner { background: transparent; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Vazirmatn", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+      line-height: 1.95;
+    }
+
+    /* ==================== HARMONIOUS GLACIAL SAPPHIRE ATMOSPHERE ==================== */
+    .ambient-world {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .aurora-orb {
+      position: absolute;
+      border-radius: 999px;
+      filter: blur(86px);
+      opacity: 0.56;
+      will-change: transform;
+    }
+    html[data-theme="light"] .aurora-orb { opacity: 0.40; filter: blur(94px); }
+
+    .orb-1 {
+      width: 54vw; height: 54vw; max-width: 680px; max-height: 680px;
+      top: -20vh; right: -12vw;
+      background: radial-gradient(circle, rgba(76, 134, 224, 0.52), rgba(50, 96, 178, 0.18) 58%, transparent 74%);
+    }
+    .orb-2 {
+      width: 50vw; height: 50vw; max-width: 640px; max-height: 640px;
+      top: 10vh; left: -16vw;
+      background: radial-gradient(circle, rgba(138, 172, 220, 0.36), rgba(80, 128, 198, 0.16) 56%, transparent 74%);
+    }
+    .orb-3 {
+      width: 46vw; height: 46vw; max-width: 580px; max-height: 580px;
+      bottom: -18vh; right: 12vw;
+      background: radial-gradient(circle, rgba(92, 166, 198, 0.34), rgba(66, 114, 188, 0.14) 56%, transparent 74%);
+    }
+    .orb-4 {
+      width: 44vw; height: 44vw; max-width: 540px; max-height: 540px;
+      bottom: 4vh; left: 8vw;
+      background: radial-gradient(circle, rgba(114, 152, 214, 0.34), rgba(164, 192, 232, 0.12) 56%, transparent 74%);
+    }
+
+    .grain-layer {
+      position: absolute;
+      inset: 0;
+      opacity: 0.085;
+      mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+    html[data-theme="light"] .grain-layer { opacity: 0.06; mix-blend-mode: multiply; }
+
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(195, 218, 255, 0.030) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(195, 218, 255, 0.030) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse 85% 65% at 50% 18%, black 12%, transparent 78%);
+      -webkit-mask-image: radial-gradient(ellipse 85% 65% at 50% 18%, black 12%, transparent 78%);
+    }
+    html[data-theme="light"] .hero-grid {
+      background-image:
+        linear-gradient(to right, rgba(24, 42, 74, 0.038) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(24, 42, 74, 0.038) 1px, transparent 1px);
+    }
+
+    /* ==================== TRUE APPLE LIQUID GLASS (Corner-Grazing Specular Arcs — NEVER a Full White Ring!) ==================== */
+    .lg-crystal {
+      position: relative;
+      border: none;
+      overflow: hidden;
+      backdrop-filter: blur(8px) saturate(145%) brightness(1.04);
+      -webkit-backdrop-filter: blur(8px) saturate(145%) brightness(1.04);
+      background: linear-gradient(
+        175deg,
+        rgba(255, 255, 255, 0.09) 0%,
+        rgba(255, 255, 255, 0.025) 45%,
+        rgba(0, 0, 0, 0.08) 100%
+      );
+      /* Deep float shadow + subtle inner volumetric lens shade (NO solid white top/bottom stripes!) */
+      box-shadow:
+        0 18px 42px rgba(0, 0, 0, 0.44),
+        0 3px 10px rgba(0, 0, 0, 0.24),
+        inset 0 -8px 16px rgba(0, 0, 0, 0.16),
+        inset 0 6px 14px rgba(255, 255, 255, 0.045);
+    }
+
+    html[data-theme="light"] .lg-crystal {
+      background: linear-gradient(
+        175deg,
+        rgba(255, 255, 255, 0.54) 0%,
+        rgba(255, 255, 255, 0.28) 52%,
+        rgba(220, 232, 248, 0.34) 100%
+      );
+      box-shadow:
+        0 16px 36px rgba(18, 32, 58, 0.11),
+        0 2px 6px rgba(18, 32, 58, 0.06),
+        inset 0 -8px 16px rgba(18, 36, 68, 0.05),
+        inset 0 6px 12px rgba(255, 255, 255, 0.45);
+    }
+
+    /* Localized Two-Corner Specular Rim: bright ONLY on grazing top-left & bottom-right curves, fading cleanly to 0% transparent on flanks! */
+    .lg-crystal::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1.15px;
+      background:
+        radial-gradient(ellipse 34% 110% at 10% 0%, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0.26) 44%, transparent 74%),
+        radial-gradient(ellipse 34% 110% at 90% 100%, rgba(255, 255, 255, 0.64) 0%, rgba(255, 255, 255, 0.18) 44%, transparent 74%),
+        rgba(255, 255, 255, 0.055);
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      mask-composite: exclude;
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    html[data-theme="light"] .lg-crystal::before {
+      background:
+        radial-gradient(ellipse 36% 115% at 10% 0%, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0.45) 45%, transparent 74%),
+        radial-gradient(ellipse 36% 115% at 90% 100%, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.32) 45%, transparent 74%),
+        rgba(18, 32, 58, 0.075);
+    }
+
+    /* Subtle dynamic pointer sheen inside glass */
+    .lg-crystal::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: radial-gradient(155px 76px at var(--mx, 18%) var(--my, 12%), rgba(255, 255, 255, 0.12), transparent 66%);
+      pointer-events: none;
+      mix-blend-mode: screen;
+      z-index: 1;
+    }
+
+    /* Calm Frosted Reading Card */
+    .lg-card {
+      position: relative;
+      background: var(--card-bg);
+      backdrop-filter: blur(22px) saturate(135%);
+      -webkit-backdrop-filter: blur(22px) saturate(135%);
+      border: 1px solid var(--card-border);
+      border-radius: 30px;
+      box-shadow:
+        0 20px 54px rgba(0, 0, 0, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.10);
+    }
+    html[data-theme="light"] .lg-card {
+      box-shadow:
+        0 18px 46px rgba(18, 32, 58, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.90);
+    }
+
+    /* ==================== SHELL & TOP BAR ==================== */
+    .app-shell {
+      position: relative;
+      z-index: 2;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 16px 76px;
+    }
+
+    .top-bar-wrap {
+      position: sticky;
+      top: 12px;
+      z-index: 40;
+      margin-bottom: 16px;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 9px 14px;
+      border-radius: 77px;
+      min-height: 54px;
+      background: linear-gradient(
+        172deg,
+        rgba(18, 26, 40, 0.54) 0%,
+        rgba(10, 15, 24, 0.44) 55%,
+        rgba(16, 24, 38, 0.52) 100%
+      );
+    }
+    /* Tighter corner-arc ratio for the wide top bar so highlights live strictly on the two opposing corners */
+    .top-bar::before {
+      background:
+        radial-gradient(ellipse 18% 120% at 4% 0%, rgba(255, 255, 255, 0.84) 0%, rgba(255, 255, 255, 0.22) 45%, transparent 74%),
+        radial-gradient(ellipse 18% 120% at 96% 100%, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.16) 45%, transparent 74%),
+        rgba(255, 255, 255, 0.05);
+    }
+    html[data-theme="light"] .top-bar {
+      background: linear-gradient(
+        172deg,
+        rgba(255, 255, 255, 0.64) 0%,
+        rgba(244, 248, 255, 0.44) 55%,
+        rgba(255, 255, 255, 0.56) 100%
+      );
+    }
+    html[data-theme="light"] .top-bar::before {
+      background:
+        radial-gradient(ellipse 18% 120% at 4% 0%, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0.42) 46%, transparent 74%),
+        radial-gradient(ellipse 18% 120% at 96% 100%, rgba(255, 255, 255, 0.90) 0%, rgba(255, 255, 255, 0.30) 46%, transparent 74%),
+        rgba(18, 32, 58, 0.075);
+    }
+    .top-bar > * { position: relative; z-index: 2; }
+
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand-gem {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(130, 180, 255, 0.24), rgba(188, 201, 219, 0.14));
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: var(--accent-strong);
+      flex-shrink: 0;
+    }
+    html[data-theme="light"] .brand-gem {
+      background: linear-gradient(135deg, rgba(39, 93, 179, 0.14), rgba(130, 180, 255, 0.18));
+      border-color: rgba(39, 93, 179, 0.20);
+    }
+
+    .brand-text { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; line-height: 1.3; }
+    .brand-title { font-size: 14.5px; font-weight: 800; letter-spacing: -0.01em; }
+    .brand-sub { font-size: 12px; color: var(--muted); font-weight: 500; }
+
+    .top-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .glass-icon-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.055);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: transform 0.2s var(--spring), background 0.2s ease, border-color 0.2s ease;
+    }
+    html[data-theme="light"] .glass-icon-btn {
+      border-color: rgba(18, 32, 58, 0.10);
+      background: rgba(255, 255, 255, 0.56);
+    }
+    .glass-icon-btn:hover { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-strong); }
+    .glass-icon-btn:active { transform: scale(0.92); }
+
+    /* ==================== HERO + NESTED TRANSLUCENT LIQUID GLASS SWITCH ==================== */
+    .hero {
+      text-align: center;
+      padding: 18px 8px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .hero-pill-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--accent-strong);
+      letter-spacing: 0.02em;
+      padding: 5px 15px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(130, 180, 255, 0.24);
+    }
+    html[data-theme="light"] .hero-pill-meta { border-color: rgba(39, 93, 179, 0.20); }
+
+    .hero-title {
+      font-size: clamp(24px, 4.8vw, 38px);
+      font-weight: 800;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      background: linear-gradient(125deg, #ffffff 18%, var(--accent-strong) 58%, var(--accent) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    html[data-theme="light"] .hero-title {
+      background: linear-gradient(125deg, #101929 14%, #1e4d98 62%, #3f73c7 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-ar {
+      font-family: "Amiri", serif;
+      font-size: clamp(17px, 2.5vw, 22px);
+      color: var(--muted);
+      margin-top: -4px;
+    }
+
+    .mode-switch-stage {
+      position: relative;
+      margin-top: 2px;
+      padding: 20px 44px;
+      background:
+        radial-gradient(closest-side at 30% 50%, rgba(102, 156, 240, 0.36), transparent 96%),
+        radial-gradient(closest-side at 70% 50%, rgba(162, 192, 232, 0.30), transparent 96%),
+        radial-gradient(closest-side at 50% 50%, rgba(114, 184, 212, 0.24), transparent 96%);
+    }
+    html[data-theme="light"] .mode-switch-stage {
+      background:
+        radial-gradient(closest-side at 30% 50%, rgba(90, 142, 228, 0.28), transparent 96%),
+        radial-gradient(closest-side at 70% 50%, rgba(130, 178, 224, 0.26), transparent 96%);
+    }
+
+    /* Outer Liquid Glass Capsule */
+    .mode-switch {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      width: min(372px, 88vw);
+      height: 58px;
+      padding: 5px;
+      border-radius: 77px;
+      user-select: none;
+      -webkit-user-select: none;
+      background: linear-gradient(
+        172deg,
+        rgba(255, 255, 255, 0.10) 0%,
+        rgba(140, 175, 226, 0.045) 54%,
+        rgba(0, 0, 0, 0.10) 100%
+      );
+    }
+    html[data-theme="light"] .mode-switch {
+      background: linear-gradient(
+        172deg,
+        rgba(255, 255, 255, 0.44) 0%,
+        rgba(218, 230, 248, 0.28) 54%,
+        rgba(200, 218, 242, 0.32) 100%
+      );
+    }
+
+    /* Inner Nested Liquid Glass Thumb — ALSO corner-lit specular arcs, NO full white ring! */
+    .mode-thumb {
+      position: absolute;
+      top: 5px;
+      bottom: 5px;
+      right: 5px;
+      width: calc((100% - 10px) / 3);
+      border-radius: 77px;
+      background: linear-gradient(
+        165deg,
+        rgba(255, 255, 255, 0.28) 0%,
+        rgba(255, 255, 255, 0.13) 54%,
+        rgba(255, 255, 255, 0.20) 100%
+      );
+      backdrop-filter: blur(12px) saturate(150%) brightness(1.10);
+      -webkit-backdrop-filter: blur(12px) saturate(150%) brightness(1.10);
+      box-shadow:
+        0 8px 22px rgba(4, 8, 18, 0.30),
+        inset 0 -6px 12px rgba(0, 0, 0, 0.12),
+        inset 0 5px 10px rgba(255, 255, 255, 0.14);
+      transition: transform 0.46s var(--spring-bounce);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    html[data-theme="light"] .mode-thumb {
+      background: linear-gradient(
+        165deg,
+        rgba(255, 255, 255, 0.88) 0%,
+        rgba(244, 249, 255, 0.66) 54%,
+        rgba(255, 255, 255, 0.80) 100%
+      );
+      box-shadow:
+        0 8px 20px rgba(22, 46, 92, 0.14),
+        inset 0 -6px 12px rgba(24, 52, 98, 0.05),
+        inset 0 5px 10px rgba(255, 255, 255, 0.72);
+    }
+
+    /* Localized Two-Corner Specular Glints on Inner Thumb */
+    .mode-thumb::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1.1px;
+      background:
+        radial-gradient(ellipse 46% 110% at 14% 0%, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.30) 44%, transparent 74%),
+        radial-gradient(ellipse 46% 110% at 86% 100%, rgba(255, 255, 255, 0.70) 0%, rgba(255, 255, 255, 0.22) 44%, transparent 74%),
+        rgba(255, 255, 255, 0.08);
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      mask-composite: exclude;
+    }
+
+    .mode-switch[data-active="content"] .mode-thumb { transform: translateX(0%); }
+    .mode-switch[data-active="chart"] .mode-thumb { transform: translateX(-100%); }
+    .mode-switch[data-active="present"] .mode-thumb { transform: translateX(-200%); }
+
+    .mode-tab {
+      position: relative;
+      z-index: 3;
+      border: none;
+      background: transparent;
+      color: rgba(232, 240, 252, 0.68);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      border-radius: 77px;
+      transition: color 0.25s ease, transform 0.18s var(--spring);
+    }
+    .mode-tab:active { transform: scale(0.95); }
+    .mode-tab.active { color: #ffffff; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.24); }
+    html[data-theme="light"] .mode-tab { color: rgba(22, 36, 62, 0.64); }
+    html[data-theme="light"] .mode-tab.active { color: #122d60; text-shadow: none; }
+    .mode-tab svg { width: 16px; height: 16px; flex-shrink: 0; }
+
+    /* ==================== VIEWS ==================== */
+    .view-panel { display: none; animation: panelIn 0.4s var(--spring) both; }
+    .view-panel.active { display: block; }
+    @keyframes panelIn {
+      from { opacity: 0; transform: translateY(10px) scale(0.992); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* ==================== TAB 1: CONTENT ==================== */
+    .chapter-strip {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 4px 2px 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .ch-pill {
+      border: 1px solid var(--card-border);
+      background: var(--card-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 77px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      transition: all 0.24s var(--spring);
+    }
+    .ch-pill:hover { border-color: rgba(130, 180, 255, 0.45); color: var(--text); transform: translateY(-1px); }
+    .ch-pill.active {
+      background: linear-gradient(135deg, rgba(130, 180, 255, 0.22), rgba(134, 202, 216, 0.12));
+      border-color: var(--accent);
+      color: var(--text);
+    }
+    .ch-pill .done-dot { width: 7px; height: 7px; border-radius: 999px; background: var(--frost); display: none; }
+    .ch-pill.mastered .done-dot { display: inline-block; }
+
+    .chapter-card { padding: clamp(22px, 4vw, 38px); }
+
+    .ch-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-bottom: 22px;
+      margin-bottom: 26px;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .ch-num-tag { font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
+    .ch-title { font-size: clamp(21px, 3.6vw, 28px); font-weight: 800; line-height: 1.35; }
+    .ch-ar-title { font-family: "Amiri", serif; font-size: 18px; color: var(--muted); margin-top: 4px; }
+
+    .launch-present-btn {
+      border: 1px solid rgba(130, 180, 255, 0.42);
+      background: linear-gradient(135deg, rgba(130, 180, 255, 0.20), rgba(188, 201, 219, 0.12));
+      color: var(--accent-strong);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 77px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.2s var(--spring), box-shadow 0.25s ease;
+    }
+    .launch-present-btn:hover { transform: translateY(-1px); box-shadow: 0 10px 24px rgba(130, 180, 255, 0.18); }
+    .launch-present-btn:active { transform: scale(0.96); }
+
+    .content-block {
+      margin-bottom: 28px;
+      padding-bottom: 26px;
+      border-bottom: 1px solid var(--card-border);
+    }
+    .content-block:last-of-type { margin-bottom: 18px; border-bottom: none; padding-bottom: 4px; }
+
+    .block-head { display: flex; align-items: center; gap: 11px; margin-bottom: 12px; }
+    .block-badge {
+      width: 28px; height: 28px; border-radius: 999px;
+      border: 1px solid rgba(130, 180, 255, 0.36);
+      background: var(--accent-soft); color: var(--accent-strong);
+      font-size: 12.5px; font-weight: 800; display: grid; place-items: center; flex-shrink: 0;
+    }
+    .block-head h3 { font-size: 17px; font-weight: 800; line-height: 1.45; }
+    .block-text { font-size: 15px; color: var(--text-soft); line-height: 2.05; }
+    .block-list { list-style: none; margin-top: 12px; display: flex; flex-direction: column; gap: 12px; }
+    .block-list li { position: relative; padding-right: 18px; font-size: 14.8px; color: var(--text-soft); line-height: 2; }
+    .block-list li::before { content: ""; position: absolute; right: 0; top: 13px; width: 6px; height: 6px; border-radius: 999px; background: var(--accent); }
+    .ar-term { font-family: "Amiri", serif; font-size: 1.12em; color: var(--accent-strong); padding: 0 3px; }
+
+    .example-callout {
+      margin-top: 14px; padding: 14px 18px; border-radius: 20px;
+      background: rgba(134, 202, 216, 0.085); border: 1px solid rgba(134, 202, 216, 0.24);
+      font-size: 14.3px; color: var(--text-soft); line-height: 1.95;
+    }
+    .example-callout strong { color: var(--frost); }
+
+    .ar-drawer { margin-top: 20px; border-radius: 22px; border: 1px solid var(--card-border); background: rgba(255, 255, 255, 0.025); overflow: hidden; }
+    .ar-drawer summary { list-style: none; cursor: pointer; padding: 14px 18px; font-size: 13.5px; font-weight: 700; color: var(--accent); display: flex; align-items: center; justify-content: space-between; user-select: none; }
+    .ar-drawer summary::-webkit-details-marker { display: none; }
+    .ar-drawer summary .chev { transition: transform 0.28s var(--spring); }
+    .ar-drawer[open] summary .chev { transform: rotate(180deg); }
+    .ar-body { padding: 4px 20px 20px; font-family: "Amiri", serif; font-size: 19px; line-height: 2.15; color: var(--text-soft); border-top: 1px solid var(--card-border); }
+
+    .quiz-box { margin-top: 22px; padding: clamp(18px, 3vw, 26px); border-radius: 26px; border: 1px solid var(--card-border); background: rgba(255, 255, 255, 0.028); }
+    .quiz-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
+    .quiz-top h4 { font-size: 15.5px; font-weight: 800; }
+    .quiz-count { font-size: 12px; color: var(--muted); }
+    .q-item { margin-bottom: 18px; }
+    .q-text { font-size: 14.3px; font-weight: 700; margin-bottom: 10px; line-height: 1.8; }
+    .q-opts { display: flex; flex-direction: column; gap: 8px; }
+    .q-opt {
+      text-align: right; font-family: inherit; font-size: 13.6px; line-height: 1.75;
+      padding: 11px 15px; border-radius: 16px; border: 1px solid var(--card-border);
+      background: rgba(255, 255, 255, 0.028); color: var(--text-soft); cursor: pointer;
+      transition: all 0.2s var(--spring);
+    }
+    .q-opt:hover { border-color: rgba(130, 180, 255, 0.45); color: var(--text); }
+    .q-opt.selected { border-color: var(--accent); background: var(--accent-soft); color: var(--text); }
+    .q-opt.correct { border-color: var(--frost); background: rgba(134, 202, 216, 0.18); color: var(--text); }
+    .q-opt.wrong { border-color: var(--danger); background: rgba(228, 130, 141, 0.16); color: var(--text); }
+
+    .quiz-actions { display: flex; align-items: center; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+    .btn-primary {
+      border: 1px solid rgba(130, 180, 255, 0.48);
+      background: linear-gradient(135deg, rgba(130, 180, 255, 0.24), rgba(91, 143, 224, 0.16));
+      color: var(--text); font-family: inherit; font-size: 13px; font-weight: 700;
+      padding: 10px 20px; border-radius: 77px; cursor: pointer;
+      transition: transform 0.18s var(--spring), box-shadow 0.2s ease;
+    }
+    .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(130, 180, 255, 0.18); }
+    .btn-primary:active { transform: scale(0.96); }
+    .btn-ghost {
+      border: 1px solid var(--card-border); background: transparent; color: var(--muted);
+      font-family: inherit; font-size: 12.5px; font-weight: 600;
+      padding: 10px 16px; border-radius: 77px; cursor: pointer; transition: color 0.2s ease, border-color 0.2s ease;
+    }
+    .btn-ghost:hover { color: var(--text); border-color: var(--accent); }
+    .quiz-result { margin-top: 14px; padding: 14px 16px; border-radius: 18px; font-size: 13.8px; line-height: 1.9; display: none; }
+    .quiz-result.show { display: block; }
+    .quiz-result.pass { background: rgba(134, 202, 216, 0.14); border: 1px solid rgba(134, 202, 216, 0.34); }
+    .quiz-result.warn { background: rgba(130, 180, 255, 0.14); border: 1px solid rgba(130, 180, 255, 0.34); }
+    .chapter-pager { margin-top: 18px; display: flex; justify-content: space-between; gap: 10px; }
+
+    /* ==================== TAB 2: UNSCRAMBLED RTL TREE DIAGRAM ==================== */
+    .diagram-card { padding: 18px; }
+    .diagram-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+    .diagram-filters { display: flex; flex-wrap: wrap; gap: 6px; }
+    .filter-pill {
+      border: 1px solid var(--card-border); background: rgba(255, 255, 255, 0.04);
+      color: var(--muted); font-family: inherit; font-size: 12px; font-weight: 600;
+      padding: 7px 13px; border-radius: 77px; cursor: pointer; transition: all 0.2s var(--spring);
+    }
+    .filter-pill.active, .filter-pill:hover { border-color: var(--accent); background: var(--accent-soft); color: var(--text); }
+
+    .zoom-group {
+      display: inline-flex; align-items: center; gap: 4px; padding: 4px;
+      border-radius: 77px; border: 1px solid var(--card-border); background: rgba(255, 255, 255, 0.04);
+    }
+    .zoom-btn {
+      border: none; background: transparent; color: var(--text); font-family: inherit;
+      font-size: 12.5px; font-weight: 700; min-width: 32px; height: 28px;
+      padding: 0 8px; border-radius: 77px; cursor: pointer;
+    }
+    .zoom-btn:hover { background: var(--accent-soft); color: var(--accent-strong); }
+
+    .diagram-viewport {
+      width: 100%;
+      height: 500px;
+      overflow: auto;
+      direction: ltr;
+      border-radius: 22px;
+      border: 1px solid var(--card-border);
+      background: rgba(6, 10, 18, 0.50);
+      position: relative;
+      cursor: grab;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    html[data-theme="light"] .diagram-viewport { background: rgba(255, 255, 255, 0.62); }
+    .diagram-viewport.is-panning, .diagram-viewport.is-panning * { cursor: grabbing !important; }
+
+    .diagram-canvas {
+      display: inline-block;
+      transform-origin: top left;
+      transition: transform 0.2s var(--spring);
+      padding: 18px;
+    }
+
+    .svg-node rect { transition: filter 0.2s ease, stroke-width 0.2s ease; }
+    .svg-node:hover rect { filter: brightness(1.12); }
+    .svg-node.is-selected rect { stroke-width: 2.6 !important; stroke-opacity: 1 !important; filter: drop-shadow(0 0 10px rgba(130, 180, 255, 0.36)); }
+
+    .diagram-inspector {
+      margin-top: 14px; padding: 14px 18px; border-radius: 22px;
+      border: 1px solid var(--card-border); background: rgba(255, 255, 255, 0.035);
+      display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+    }
+    .insp-title { font-size: 14.5px; font-weight: 800; color: var(--accent-strong); }
+    .insp-sub { font-size: 13.5px; color: var(--text-soft); margin-top: 2px; line-height: 1.75; }
+    .insp-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    /* ==================== TAB 3: MONOCHROME APPLE KEYNOTE MOTION ENGINE ==================== */
+    .keynote-wrapper {
+      position: relative;
+      border-radius: 32px;
+      overflow: hidden;
+      background: #020305;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: 0 38px 96px rgba(0, 0, 0, 0.80);
+      min-height: 640px;
+      display: flex;
+      flex-direction: column;
+      color: #ffffff;
+    }
+    .keynote-wrapper:fullscreen { border-radius: 0; border: none; min-height: 100vh; }
+
+    /* Dynamic monochrome volumetric studio light (shifts subtly with beat phase!) */
+    .kn-studio-light {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(620px 360px at var(--lx, 50%) var(--ly, 44%), rgba(255, 255, 255, 0.085), transparent 70%),
+        radial-gradient(480px 300px at 50% 96%, rgba(192, 206, 228, 0.045), transparent 70%);
+      transition: opacity 0.6s ease;
+    }
+
+    .kn-studio-grid {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.022) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(ellipse 74% 64% at 50% 50%, black 10%, transparent 76%);
+      -webkit-mask-image: radial-gradient(ellipse 74% 64% at 50% 50%, black 10%, transparent 76%);
+    }
+
+    .kn-top {
+      position: relative;
+      z-index: 8;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding: 18px 22px 10px;
+    }
+
+    .kn-ch-pills { display: flex; gap: 6px; flex-wrap: wrap; }
+
+    .kn-ch-btn {
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.035);
+      color: rgba(255, 255, 255, 0.56);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 77px;
+      cursor: pointer;
+      transition: all 0.24s var(--spring);
+    }
+    .kn-ch-btn:hover { color: rgba(255, 255, 255, 0.88); border-color: rgba(255, 255, 255, 0.30); }
+    .kn-ch-btn.active {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.48);
+      color: #ffffff;
+    }
+
+    .kn-progress-bar {
+      position: relative;
+      z-index: 8;
+      display: flex;
+      gap: 6px;
+      padding: 0 22px;
+    }
+    .kn-seg { flex: 1; height: 1.5px; border-radius: 999px; background: rgba(255, 255, 255, 0.12); overflow: hidden; }
+    .kn-seg-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0.58), #ffffff);
+      transition: width 0.58s var(--spring-cine);
+    }
+
+    /* ==================== CHOREOGRAPHED STAGE (1. Hero Blur-In Center -> 2. Magic Move Top-Right -> 3. Text -> 4. Motion Graphic -> 5. Smooth Dissolve) ==================== */
+    .kn-stage {
+      position: relative;
+      z-index: 4;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 20px clamp(20px, 4.5vw, 52px) 84px;
+      cursor: pointer;
+      user-select: none;
+      -webkit-user-select: none;
+      overflow: hidden;
+    }
+
+    /* Real FLIP / Dual-State Hero Title: Center Blur-to-Sharp -> Smooth Magic Move Arc to TOP-RIGHT! */
+    .kn-hero-anchor {
+      position: relative;
+      width: 100%;
+      min-height: 68px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start; /* RTL flex-start = RIGHT edge! */
+      z-index: 6;
+    }
+
+    .kn-hero-block {
+      position: relative;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      max-width: min(760px, 100%);
+      transform-origin: right top;
+      will-change: transform, opacity, filter;
+      transition:
+        transform 0.92s var(--spring-cine),
+        opacity 0.55s ease,
+        filter 0.72s var(--spring-cine);
+    }
+
+    /* Centered state (computed precisely in JS with translate3d so it smoothly flies from dead-center to top-right!) */
+    .kn-hero-block.is-entering {
+      opacity: 0;
+      filter: blur(22px);
+    }
+
+    .kn-hero-block.is-docked {
+      align-items: flex-start;
+      text-align: right;
+    }
+
+    .kn-kicker {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: rgba(206, 214, 226, 0.58);
+      margin-bottom: 8px;
+      transition: font-size 0.6s var(--spring-cine), margin-bottom 0.6s var(--spring-cine);
+    }
+    .kn-hero-block.is-docked .kn-kicker {
+      font-size: 11px;
+      margin-bottom: 3px;
+    }
+
+    .kn-title {
+      font-size: clamp(28px, 4.8vw, 46px);
+      font-weight: 900;
+      line-height: 1.28;
+      letter-spacing: -0.025em;
+      background: linear-gradient(180deg, #ffffff 34%, #b5c0cf 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .kn-ar-sub {
+      font-family: "Amiri", serif;
+      font-size: clamp(17px, 2.2vw, 22px);
+      color: rgba(202, 210, 222, 0.52);
+      margin-top: 10px;
+      max-height: 44px;
+      overflow: hidden;
+      transition: opacity 0.42s ease, max-height 0.52s var(--spring-cine), margin-top 0.52s var(--spring-cine);
+    }
+    .kn-hero-block.is-docked .kn-ar-sub {
+      opacity: 0;
+      max-height: 0;
+      margin-top: 0;
+    }
+
+    /* Hairline horizontal studio rule sweeping right-to-left once title docks top-right */
+    .kn-dock-rule {
+      width: 100%;
+      height: 1px;
+      margin-top: 12px;
+      background: linear-gradient(270deg, rgba(255, 255, 255, 0.34), rgba(255, 255, 255, 0.08) 55%, transparent);
+      transform-origin: right center;
+      transform: scaleX(0);
+      opacity: 0;
+      transition: transform 0.85s var(--spring-cine) 0.14s, opacity 0.5s ease 0.14s;
+    }
+    .kn-stage.is-open .kn-dock-rule { transform: scaleX(1); opacity: 1; }
+
+    /* ==================== CENTER CONTENT & SEPARATE MOTION STAGE ==================== */
+    .kn-center-arena {
+      flex: 1;
+      width: 100%;
+      max-width: 740px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      padding-top: 14px;
+      transition: opacity 0.28s ease, transform 0.34s var(--spring), filter 0.28s ease;
+    }
+
+    /* Smooth Blur-Out Exit between beats (NEVER snappy!) */
+    .kn-center-arena.is-exiting {
+      opacity: 0;
+      filter: blur(12px);
+      transform: translate3d(0, -18px, 0) scale(0.975);
+    }
+
+    /* Text block gently lifts up when the Motion Graphic opens below it */
+    .kn-copy-stage {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 11px;
+      transition: transform 0.78s var(--spring-cine);
+    }
+    .kn-center-arena.has-motion .kn-copy-stage {
+      transform: translate3d(0, -6px, 0);
+    }
+
+    .kn-stagger-1 { animation: knBlurRise 0.62s var(--spring-cine) 0.04s both; }
+    .kn-stagger-2 { animation: knBlurRise 0.72s var(--spring-cine) 0.14s both; }
+    .kn-stagger-3 { animation: knBlurRise 0.78s var(--spring-cine) 0.26s both; }
+    .kn-stagger-4 { animation: knBlurRise 0.78s var(--spring-cine) 0.38s both; }
+
+    @keyframes knBlurRise {
+      from { opacity: 0; transform: translate3d(0, 26px, 0) scale(0.985); filter: blur(12px); }
+      to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); filter: blur(0px); }
+    }
+
+    .kn-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: rgba(218, 226, 238, 0.76);
+      padding: 4px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .kn-lead {
+      font-size: clamp(20px, 3vw, 28px);
+      font-weight: 800;
+      line-height: 1.48;
+      color: #ffffff;
+      max-width: 670px;
+      letter-spacing: -0.015em;
+    }
+
+    .kn-desc {
+      font-size: clamp(14.5px, 2vw, 16.8px);
+      font-weight: 400;
+      line-height: 1.98;
+      color: rgba(216, 223, 234, 0.78);
+      max-width: 630px;
+    }
+    .kn-desc strong { color: #ffffff; font-weight: 700; }
+
+    .kn-ar-quote {
+      font-family: "Amiri", serif;
+      font-size: clamp(18px, 2.4vw, 22px);
+      color: rgba(235, 240, 248, 0.88);
+      padding: 3px 16px;
+      border-right: 1.5px solid rgba(255, 255, 255, 0.36);
+    }
+
+    /* ==================== SEPARATE MOTION GRAPHICS CONTAINER (Animates In On Next Click!) ==================== */
+    .kn-motion-slot {
+      width: 100%;
+      max-width: 620px;
+      min-height: 0;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transform: translate3d(0, 30px, 0) scale(0.95);
+      filter: blur(10px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition:
+        max-height 0.78s var(--spring-cine),
+        opacity 0.68s var(--spring-cine) 0.06s,
+        transform 0.82s var(--spring-cine) 0.04s,
+        filter 0.68s var(--spring-cine) 0.06s;
+    }
+
+    .kn-motion-slot.is-visible {
+      max-height: 220px;
+      min-height: 148px;
+      opacity: 1;
+      overflow: visible;
+      transform: translate3d(0, 0, 0) scale(1);
+      filter: blur(0px);
+    }
+
+    .kn-motion-slot svg {
+      width: 100%;
+      max-width: 600px;
+      height: auto;
+      overflow: visible;
+    }
+
+    /* ==================== REAL LIVING MONOCHROME MOTION PRIMITIVES (60FPS GPU) ==================== */
+    .m-draw {
+      stroke-dasharray: 720;
+      stroke-dashoffset: 720;
+      animation: mDraw 1.05s var(--spring-cine) var(--d, 0.15s) forwards;
+    }
+    @keyframes mDraw { to { stroke-dashoffset: 0; } }
+
+    .m-pop {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+      transform: scale(0.72) translateY(10px);
+      animation: mPop 0.76s var(--spring-bounce) var(--d, 0.08s) forwards;
+    }
+    @keyframes mPop { to { opacity: 1; transform: scale(1) translateY(0); } }
+
+    .m-slide-r {
+      opacity: 0;
+      transform: translateX(-64px);
+      animation: mSlideZero 0.92s var(--spring-cine) var(--d, 0.08s) forwards;
+    }
+    .m-slide-l {
+      opacity: 0;
+      transform: translateX(64px);
+      animation: mSlideZero 0.92s var(--spring-cine) var(--d, 0.08s) forwards;
+    }
+    @keyframes mSlideZero { to { opacity: 1; transform: translateX(0); } }
+
+    .m-merge-r {
+      transform: translateX(-52px);
+      opacity: 0;
+      animation: mMergeZero 1.05s var(--spring-cine) 0.12s forwards;
+    }
+    .m-merge-l {
+      transform: translateX(52px);
+      opacity: 0;
+      animation: mMergeZero 1.05s var(--spring-cine) 0.12s forwards;
+    }
+    @keyframes mMergeZero { to { opacity: 1; transform: translateX(0); } }
+
+    .m-cam-pull {
+      transform-box: view-box;
+      transform-origin: 35% 50%;
+      transform: scale(1.42) translateX(68px);
+      animation: mCamPull 1.35s var(--spring-cine) 0.18s forwards;
+    }
+    @keyframes mCamPull { to { transform: scale(1) translateX(0); } }
+
+    .m-ripple {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mRipple 2.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+    @keyframes mRipple {
+      0% { transform: scale(0.85); opacity: 0.72; }
+      100% { transform: scale(1.85); opacity: 0; }
+    }
+
+    .m-orbit {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mSpin 14s linear infinite;
+    }
+    @keyframes mSpin { to { transform: rotate(360deg); } }
+
+    .m-flow {
+      stroke-dasharray: 6 12;
+      animation: mFlow 1.5s linear infinite;
+    }
+    @keyframes mFlow { to { stroke-dashoffset: -36; } }
+
+    .m-dissolve {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mDissolve 1.3s var(--spring-cine) 0.65s forwards;
+    }
+    @keyframes mDissolve {
+      0% { opacity: 0.9; transform: scale(1); }
+      60% { opacity: 0.45; transform: scale(1.06); }
+      100% { opacity: 0.14; transform: scale(0.86); }
+    }
+
+    .m-reticle {
+      transform: translateX(132px);
+      animation: mReticleSweep 3.2s var(--spring-cine) 0.35s infinite alternate;
+    }
+    @keyframes mReticleSweep {
+      0%, 24% { transform: translateX(132px); }
+      76%, 100% { transform: translateX(-132px); }
+    }
+
+    .m-wave-drift {
+      stroke-dasharray: 18 6;
+      animation: mWaveDrift 2.2s linear infinite;
+    }
+    @keyframes mWaveDrift { to { stroke-dashoffset: -48; } }
+
+    .m-scan {
+      animation: mScan 2.8s var(--spring-cine) 0.25s infinite alternate;
+    }
+    @keyframes mScan {
+      0% { transform: translateX(126px); opacity: 0.85; }
+      100% { transform: translateX(-126px); opacity: 0.85; }
+    }
+
+    /* ==================== COMPACT BOTTOM-CORNER LIQUID GLASS PREV/NEXT + MINIMAL FOOTER ==================== */
+    .kn-corner-btn {
+      position: absolute;
+      bottom: 18px;
+      z-index: 10;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: transform 0.22s var(--spring), opacity 0.24s ease;
+    }
+    .kn-corner-btn.prev-corner { right: 18px; }
+    .kn-corner-btn.next-corner { left: 18px; }
+    .kn-corner-btn:hover { transform: scale(1.08); }
+    .kn-corner-btn:active { transform: scale(0.92); }
+    .kn-corner-btn svg { position: relative; z-index: 3; width: 18px; height: 18px; }
+
+    /* Circular corner buttons: crisp corner-arc light ONLY on two opposite 45deg arcs */
+    .kn-corner-btn::before {
+      background:
+        radial-gradient(circle 22px at 18% 12%, rgba(255, 255, 255, 0.90) 0%, rgba(255, 255, 255, 0.22) 48%, transparent 78%),
+        radial-gradient(circle 22px at 82% 88%, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.14) 48%, transparent 78%),
+        rgba(255, 255, 255, 0.06);
+    }
+
+    html[data-theme="light"] .keynote-wrapper .kn-corner-btn {
+      background: linear-gradient(172deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0.03) 52%, rgba(0, 0, 0, 0.12) 100%);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.54), inset 0 -6px 12px rgba(0, 0, 0, 0.22);
+      color: #ffffff;
+    }
+    html[data-theme="light"] .keynote-wrapper .kn-corner-btn::before {
+      background:
+        radial-gradient(circle 22px at 18% 12%, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0.22) 48%, transparent 78%),
+        radial-gradient(circle 22px at 82% 88%, rgba(255, 255, 255, 0.60) 0%, rgba(255, 255, 255, 0.14) 48%, transparent 78%),
+        rgba(255, 255, 255, 0.06);
+    }
+
+    .kn-bottom-meta {
+      position: absolute;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 8;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      pointer-events: none;
+    }
+
+    .kn-dots { display: flex; align-items: center; gap: 6px; }
+    .kn-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.20);
+      transition: width 0.36s var(--spring), background 0.36s ease;
+    }
+    .kn-dot.on { width: 18px; background: rgba(255, 255, 255, 0.88); }
+
+    .kn-meta-text {
+      font-size: 11px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.42);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      padding: 10px 18px;
+      border-radius: 77px;
+      background: rgba(14, 20, 32, 0.92);
+      color: #f2f5fa;
+      border: 1px solid rgba(190, 214, 248, 0.18);
+      font-size: 12.5px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.32s var(--spring);
+      z-index: 80;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 600px) {
+      .brand-sub { display: none; }
+      .mode-switch { height: 54px; }
+      .mode-tab { font-size: 12.5px; gap: 5px; }
+      .keynote-wrapper { min-height: 580px; }
+      .kn-corner-btn { width: 40px; height: 40px; bottom: 14px; }
+      .kn-corner-btn.prev-corner { right: 14px; }
+      .kn-corner-btn.next-corner { left: 14px; }
+      .kn-bottom-meta { bottom: 18px; }
+    }
+
+    @media print {
+      .ambient-world, .top-bar-wrap, .mode-switch-stage, .chapter-strip, .quiz-box, .chapter-pager, .launch-present-btn, .toast, #viewChart, #viewPresent {
+        display: none !important;
+      }
+      body, html { background: #fff !important; color: #111 !important; }
+      .lg-card { background: #fff !important; border: 1px solid #ddd !important; box-shadow: none !important; }
+      .block-text, .block-list li, .ar-body { color: #111 !important; }
+      .ar-drawer { display: block !important; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Pure Achromatic Liquid Glass SVG Filters (Clean Snell Edge Refraction, ZERO Rainbow Text Smear) -->
+  <svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true">
+    <defs>
+      <filter id="lg-top-filter" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feImage id="lgTopMap" x="0" y="0" width="888" height="54" preserveAspectRatio="none" result="dispMap" />
+        <feDisplacementMap in="SourceGraphic" in2="dispMap" scale="22" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+
+      <filter id="lg-pill-filter" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feImage id="lgPillMap" x="0" y="0" width="372" height="58" preserveAspectRatio="none" result="dispMap" />
+        <feDisplacementMap in="SourceGraphic" in2="dispMap" scale="28" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+
+      <filter id="lg-btn-prev-filter" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feImage id="lgPrevMap" x="0" y="0" width="44" height="44" preserveAspectRatio="none" result="dispMap" />
+        <feDisplacementMap in="SourceGraphic" in2="dispMap" scale="18" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+
+      <filter id="lg-btn-next-filter" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feImage id="lgNextMap" x="0" y="0" width="44" height="44" preserveAspectRatio="none" result="dispMap" />
+        <feDisplacementMap in="SourceGraphic" in2="dispMap" scale="18" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- Living Glacial Sapphire Atmosphere + Subtle Grain -->
+  <div class="ambient-world" aria-hidden="true">
+    <div class="aurora-orb orb-1" id="orb1"></div>
+    <div class="aurora-orb orb-2" id="orb2"></div>
+    <div class="aurora-orb orb-3" id="orb3"></div>
+    <div class="aurora-orb orb-4" id="orb4"></div>
+    <div class="hero-grid"></div>
+    <div class="grain-layer"></div>
+  </div>
+
+  <div class="app-shell">
+    <!-- Top Bar: Corner-Lit Apple Liquid Glass -->
+    <div class="top-bar-wrap">
+      <header class="top-bar lg-crystal" id="lgTopBar">
+        <div class="brand">
+          <div class="brand-gem" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+              <polyline points="2 17 12 22 22 17"></polyline>
+              <polyline points="2 12 12 17 22 12"></polyline>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-title">نهایة الحکمة</span>
+            <span class="brand-sub">مرحله دوم · وجود مستقل و رابط</span>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button type="button" class="glass-icon-btn" id="themeBtn" aria-label="تغییر حالت تاریک و روشن" title="تغییر حالت تاریک و روشن">
+            <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </button>
+          <button type="button" class="glass-icon-btn" id="printBtn" aria-label="چاپ یا ذخیره PDF" title="چاپ / ذخیره PDF">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+          </button>
+        </div>
+      </header>
+    </div>
+
+    <!-- Hero + Nested Translucent Liquid Glass Switch -->
+    <section class="hero">
+      <div class="hero-pill-meta">علامه طباطبایی · ۳ فصل · متن روان + نمودار + نمایش سینمایی</div>
+      <h1 class="hero-title">مرحله دوم: وجود مستقل و رابط</h1>
+      <div class="hero-ar">المرحلة الثانية: في الوجود المستقلّ والرابط</div>
+
+      <div class="mode-switch-stage">
+        <div class="mode-switch lg-crystal" id="modeSwitch" data-active="content" role="tablist" aria-label="حالت مطالعه">
+          <div class="mode-thumb" aria-hidden="true"></div>
+
+          <button type="button" class="mode-tab active" id="tabContent" role="tab" aria-selected="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+            <span>محتوا</span>
+          </button>
+
+          <button type="button" class="mode-tab" id="tabChart" role="tab" aria-selected="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"></rect><rect x="14" y="3" width="7" height="7" rx="2"></rect><rect x="14" y="14" width="7" height="7" rx="2"></rect><path d="M10 6.5h4M17.5 10v4"></path></svg>
+            <span>نمودار</span>
+          </button>
+
+          <button type="button" class="mode-tab" id="tabPresent" role="tab" aria-selected="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+            <span>نمایش</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 1: CONTENT ==================== -->
+    <main id="viewContent" class="view-panel active">
+      <nav class="chapter-strip" id="chapterStrip" aria-label="فصل‌های مرحله دوم"></nav>
+      <article class="lg-card chapter-card" id="chapterStage"></article>
+      <div class="chapter-pager">
+        <button type="button" class="btn-ghost" id="prevChBtn">فصل قبلی</button>
+        <button type="button" class="btn-ghost" id="nextChBtn">فصل بعدی</button>
+      </div>
+    </main>
+
+    <!-- ==================== TAB 2: CLEAN RTL TREE DIAGRAM ==================== -->
+    <section id="viewChart" class="view-panel">
+      <div class="lg-card diagram-card">
+        <div class="diagram-toolbar">
+          <div class="diagram-filters" id="diagramFilters"></div>
+          <div class="zoom-group">
+            <button type="button" class="zoom-btn" id="zoomOutBtn" aria-label="کوچک‌نمایی">−</button>
+            <button type="button" class="zoom-btn" id="zoomResetBtn" aria-label="اندازه اصلی">۱۰۰٪</button>
+            <button type="button" class="zoom-btn" id="zoomInBtn" aria-label="بزرگ‌نمایی">+</button>
+          </div>
+        </div>
+        <div class="diagram-viewport" id="diagramViewport">
+          <div class="diagram-canvas" id="diagramCanvas">
+            <svg id="stageDiagramSvg" dir="ltr" width="1020" height="720" viewBox="0 0 1020 720" xmlns="http://www.w3.org/2000/svg"></svg>
+          </div>
+        </div>
+        <div class="diagram-inspector">
+          <div>
+            <div class="insp-title" id="inspTitle">مرحله دوم: وجود مستقل و رابط</div>
+            <div class="insp-sub" id="inspSub">روی هر گره کلیک کن تا توضیح کاملش را ببینی؛ برای حرکت روی نمودار با موس بکش.</div>
+          </div>
+          <div class="insp-actions">
+            <button type="button" class="btn-primary" id="inspJumpBtn">رفتن به این فصل</button>
+            <button type="button" class="btn-ghost" id="inspPresentBtn">پخش نمایش</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: MONOCHROME APPLE KEYNOTE MOTION STAGE ==================== -->
+    <section id="viewPresent" class="view-panel">
+      <div class="keynote-wrapper" id="keynoteWrap">
+        <div class="kn-studio-light" id="knStudioLight" aria-hidden="true"></div>
+        <div class="kn-studio-grid" aria-hidden="true"></div>
+
+        <div class="kn-top">
+          <div class="kn-ch-pills" id="knChPills"></div>
+          <button type="button" class="kn-ch-btn" id="knFullscreenBtn" aria-label="تمام‌صفحه">تمام‌صفحه</button>
+        </div>
+
+        <div class="kn-progress-bar" id="knProgressBar"></div>
+
+        <div class="kn-stage" id="knStage" tabindex="0" aria-label="صحنه نمایش — برای گام بعدی کلیک کن">
+          <div class="kn-hero-anchor" id="knHeroAnchor">
+            <div class="kn-hero-block" id="knHeroBlock">
+              <div class="kn-kicker" id="knKicker"></div>
+              <h2 class="kn-title" id="knTitle"></h2>
+              <div class="kn-ar-sub" id="knArSub"></div>
+            </div>
+            <div class="kn-dock-rule" aria-hidden="true"></div>
+          </div>
+
+          <div class="kn-center-arena" id="knCenterArena">
+            <div class="kn-copy-stage" id="knCopyStage"></div>
+            <div class="kn-motion-slot" id="knMotionSlot"></div>
+          </div>
+        </div>
+
+        <!-- Compact Bottom-Right Liquid Glass Previous Button -->
+        <button type="button" class="kn-corner-btn prev-corner lg-crystal" id="knPrevBtn" aria-label="گام قبلی" title="قبلی">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+
+        <!-- Minimal Center Progress Pips -->
+        <div class="kn-bottom-meta">
+          <div class="kn-dots" id="knDots"></div>
+          <div class="kn-meta-text" id="knMetaText"></div>
+        </div>
+
+        <!-- Compact Bottom-Left Liquid Glass Next Button -->
+        <button type="button" class="kn-corner-btn next-corner lg-crystal" id="knNextBtn" aria-label="گام بعدی" title="بعدی">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const STORE = 'nahayat_s2_v4_';
+      const getStore = (k, fb) => { try { const v = localStorage.getItem(STORE + k); return v !== null ? v : fb; } catch (e) { return fb; } };
+      const setStore = (k, v) => { try { localStorage.setItem(STORE + k, String(v)); } catch (e) {} };
+      const fa = (n) => String(n).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[Number(d)]);
+
+      const toastEl = document.getElementById('toast');
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2800);
+      }
+
+      // ==================== ACHROMATIC SNELL BEVEL REFRACTION ====================
+      const isChromium = Boolean(window.chrome) || /Edg\/|Chrome\/|CriOS\/|Chromium\//.test(navigator.userAgent);
+
+      function squircleHeight(t) {
+        const c = Math.max(0, Math.min(1, t));
+        return Math.pow(Math.max(0, 1 - Math.pow(1 - c, 4)), 0.25);
+      }
+
+      function snellOffset(t) {
+        const eps = 0.004;
+        const deriv = (squircleHeight(t + eps) - squircleHeight(t - eps)) / (2 * eps);
+        const nLen = Math.hypot(-deriv, 1);
+        const sin1 = Math.min(0.99, Math.abs(deriv) / nLen);
+        const sin2 = sin1 / 1.5;
+        const cos2 = Math.sqrt(Math.max(0.0001, 1 - sin2 * sin2));
+        return Math.min(1, (sin1 - sin2 * cos2) * 1.35 * (t * t));
+      }
+
+      const snellLUT = new Float32Array(256);
+      (function () {
+        let maxD = 0.0001;
+        for (let i = 0; i < 256; i++) { snellLUT[i] = snellOffset(i / 255); if (snellLUT[i] > maxD) maxD = snellLUT[i]; }
+        for (let i = 0; i < 256; i++) snellLUT[i] /= maxD;
+      })();
+
+      function buildDispMap(w, h, radius, bezel) {
+        const W = Math.max(36, Math.round(w)), H = Math.max(36, Math.round(h));
+        const c = document.createElement('canvas');
+        c.width = W; c.height = H;
+        const ctx = c.getContext('2d');
+        const img = ctx.createImageData(W, H);
+        const d = img.data;
+
+        const r = Math.max(4, Math.min(radius, Math.min(W, H) / 2));
+        const bz = Math.max(5, Math.min(bezel, Math.min(W, H) / 2));
+        const hw = W / 2, hh = H / 2, ix = hw - r, iy = hh - r;
+
+        for (let py = 0; py < H; py++) {
+          for (let px = 0; px < W; px++) {
+            const lx = px - hw, ly = py - hh;
+            const qx = Math.abs(lx) - ix, qy = Math.abs(ly) - iy;
+            const ox = Math.max(qx, 0), oy = Math.max(qy, 0);
+            const sdf = Math.hypot(ox, oy) + Math.min(Math.max(qx, qy), 0) - r;
+            let nx = 0, ny = 0, mag = 0;
+            if (sdf <= 0 && sdf > -bz) {
+              const t = 1 + sdf / bz;
+              mag = snellLUT[Math.max(0, Math.min(255, Math.round(t * 255)))];
+              if (qx > 0 && qy > 0) {
+                const len = Math.max(0.0001, Math.hypot(ox, oy));
+                nx = (ox / len) * (lx < 0 ? -1 : 1);
+                ny = (oy / len) * (ly < 0 ? -1 : 1);
+              } else if (qx > qy) { nx = lx < 0 ? -1 : 1; }
+              else { ny = ly < 0 ? -1 : 1; }
+            }
+            const i = (py * W + px) * 4;
+            d[i] = Math.round(128 + nx * mag * 127);
+            d[i + 1] = Math.round(128 + ny * mag * 127);
+            d[i + 2] = 128;
+            d[i + 3] = 255;
+          }
+        }
+        ctx.putImageData(img, 0, 0);
+        return { url: c.toDataURL('image/png'), W, H };
+      }
+
+      const opticalTargets = [
+        { el: document.getElementById('lgTopBar'), mapEl: document.getElementById('lgTopMap'), filterId: 'lg-top-filter', bezel: 9, radius: 77, blur: 6 },
+        { el: document.getElementById('modeSwitch'), mapEl: document.getElementById('lgPillMap'), filterId: 'lg-pill-filter', bezel: 10, radius: 77, blur: 3 },
+        { el: document.getElementById('knPrevBtn'), mapEl: document.getElementById('lgPrevMap'), filterId: 'lg-btn-prev-filter', bezel: 8, radius: 22, blur: 4 },
+        { el: document.getElementById('knNextBtn'), mapEl: document.getElementById('lgNextMap'), filterId: 'lg-btn-next-filter', bezel: 8, radius: 22, blur: 4 }
+      ];
+
+      function refreshOpticalGlass() {
+        if (!isChromium) return;
+        opticalTargets.forEach((t) => {
+          if (!t.el || !t.mapEl) return;
+          const rect = t.el.getBoundingClientRect();
+          if (rect.width < 20 || rect.height < 20) return;
+          const m = buildDispMap(rect.width, rect.height, t.radius, t.bezel);
+          t.mapEl.setAttribute('width', String(m.W));
+          t.mapEl.setAttribute('height', String(m.H));
+          t.mapEl.setAttribute('href', m.url);
+          const bf = `url(#${t.filterId}) blur(${t.blur}px) saturate(145%) brightness(1.04)`;
+          t.el.style.backdropFilter = bf;
+          t.el.style.webkitBackdropFilter = bf;
+        });
+      }
+
+      document.addEventListener('pointermove', (e) => {
+        const el = e.target.closest('.lg-crystal');
+        if (!el) return;
+        const r = el.getBoundingClientRect();
+        el.style.setProperty('--mx', ((e.clientX - r.left) / Math.max(1, r.width) * 100).toFixed(1) + '%');
+        el.style.setProperty('--my', ((e.clientY - r.top) / Math.max(1, r.height) * 100).toFixed(1) + '%');
+      }, { passive: true });
+
+      (function initAurora() {
+        const orbs = ['orb1', 'orb2', 'orb3', 'orb4'].map((id) => document.getElementById(id));
+        let smoothP = 0, vel = 0, lastS = window.scrollY, t = 0;
+        function tick() {
+          t += 0.006;
+          const maxS = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+          const curS = window.scrollY;
+          vel = vel * 0.86 + (curS - lastS) * 0.035;
+          lastS = curS;
+          smoothP += (Math.max(0, Math.min(1, curS / maxS)) - smoothP) * 0.055;
+          const kick = Math.max(-20, Math.min(20, vel));
+          orbs[0].style.transform = `translate3d(${(Math.sin(t) * 24 - smoothP * 50).toFixed(1)}px, ${(Math.cos(t * 0.8) * 18 + smoothP * 48 + kick).toFixed(1)}px, 0)`;
+          orbs[1].style.transform = `translate3d(${(Math.cos(t * 0.9) * 28 + smoothP * 60).toFixed(1)}px, ${(Math.sin(t * 0.7) * 20 - smoothP * 36 - kick).toFixed(1)}px, 0)`;
+          orbs[2].style.transform = `translate3d(${(Math.sin(t * 0.7 + 1) * 26 - smoothP * 42).toFixed(1)}px, ${(Math.cos(t * 0.85) * 22 - smoothP * 54 + kick * 0.8).toFixed(1)}px, 0)`;
+          orbs[3].style.transform = `translate3d(${(Math.cos(t * 0.75 + 2) * 22 + smoothP * 46).toFixed(1)}px, ${(Math.sin(t * 0.9) * 18 + smoothP * 36 - kick * 0.7).toFixed(1)}px, 0)`;
+          requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      })();
+
+      // ==================== GROUNDED STAGE 2 DATA (Zare'i Sabzevari Edition, pp. 27-33) ====================
+      const chapters = [
+        {
+          id: 1,
+          short: 'فصل ۱ · مستقل و رابط',
+          title: 'تقسیم وجود به مستقل و رابط (و ۵ نتیجه‌ی آن)',
+          arTitle: 'الفصل الأوّل: في انقسام الوجود إلى المستقلّ والرابط',
+          blocks: [
+            {
+              heading: 'فرق وجود مستقل و وجود رابط به زبان ساده چیه؟',
+              text: 'هر چیزی که تو عالم هست، یا <strong>خودش مستقلاً ایستاده</strong> (<span class="ar-term">وجود مستقل / محمولی / نفسی</span>)، یا اصلاً به‌تنهایی معنا نداره و فقط <strong>بین دو تا چیز دیگه</strong> وجود داره و اون‌ها رو به هم وصل می‌کنه (<span class="ar-term">وجود رابط</span> — وجودی که «در غیرِ خودش» هست).',
+              example: '<strong>مثال روزمره:</strong> به جمله‌ی «زید ایستاده است» (<span class="ar-term">زیدٌ قائمٌ</span>) یا ترکیب «ایستادنِ زید» (<span class="ar-term">قیامُ زید</span>) نگاه کن. تو «زید» رو جدا می‌فهمی، «ایستادن» رو هم جدا می‌فهمی؛ اما اون <strong>پیوند و نسبت</strong> که بین زید و ایستادن هست، نه توی زیدِ تنها پیدا می‌شه و نه توی ایستادنِ تنها. پس یک حقیقتِ سوم به نام «ربط» در کاره.'
+            },
+            {
+              heading: 'چرا «ربط» نمی‌تونه یه چیزِ جدا و مستقل باشه؟ (برهان تسلسل بین حاصرین)',
+              text: 'شاید بگی «خب اون پیوند هم یه چیزِ مستقل مثل زید و ایستادن باشه!». علامه با یک استدلال فوق‌العاده شفاف ردش می‌کنه: اگه اون پیوند مثل یه آجرِ جدا و مستقل بین «زید» و «ایستادن» قرار بگیره، خب باز هم خودش به زید نچسبیده و به ایستادن هم نچسبیده! پس دو تا پیوندِ جدید می‌خواد (۳ تا چیز می‌شن <strong>۵ تا</strong>). اون دو تا پیوندِ جدید هم اگه مستقل باشن، ۴ تا پیوند دیگه می‌خوان (۵ تا می‌شن <strong>۹ تا</strong>) و همین‌طور تا <strong>بی‌نهایت</strong>!<br>جمع شدنِ بی‌نهایت جزء در فاصله‌ی محدودِ بین دو طرف (<span class="ar-term">تسلسل محصور بین حاصرین</span>) محاله. پس <strong>وجود رابط مستقل نیست</strong>؛ یعنی وجودش دقیقاً «در دو طرف» قائمه — نه عینِ دو طرفه، نه جزء اون‌هاست و نه ازشون جدا می‌شه.'
+            },
+            {
+              heading: 'پنج نتیجه‌ی مهم و امتحانی (الأمور الخمسة)',
+              list: [
+                '<strong>۱. ظرفِ رابط همون ظرفِ دو طرفشه (مسانخت):</strong> پیوند هیچ‌وقت از دو طرفش بیرون نمی‌زنه. پس پیوندِ خارجی فقط بین دو چیزِ خارجیه، و پیوندِ ذهنی فقط بین دو چیزِ ذهنی. به این هماهنگی می‌گن <span class="ar-term">مسانخت</span>.',
+                '<strong>۲. هرجا رابط واقعی باشه، نوعی اتحاد وجودی هست:</strong> چون رابط یگانه‌ست و در هر دو طرف حضور داره، باعث می‌شه بین دو طرفش نوعی یگانگی و پیوند واقعی به وجود بیاد — چه تو جمله‌ها (حمل) و چه تو ترکیب‌های وصفی و اضافی.',
+                '<strong>۳. تو «حمل أوّلی» و «هلیّات بسیطه» رابطِ واقعی نداریم:</strong> تو جمله‌ی «انسان، انسان است» یا «انسان موجود است»، پیوند فقط <em>اعتبار ذهنی</em> است؛ چون معنی نداره یک چیز برای وصل شدن به <strong>خودش</strong> نیاز به پل و رابط داشته باشه!',
+                '<strong>۴. چیزی به اسم «عدمِ رابط» وجود نداره:</strong> عدم هیچ‌چیز نیست (فصل ۴ مرحله ۱). پس تو جمله‌هایی که یک یا دو طرفش عدمه (مثل «زید معدوم است» یا «شریک خدا معدوم است») و تو جمله‌های منفی (مثل «انسان سنگ نیست»)، پیوندِ واقعی نداریم؛ فقط ذهن ما به شکلِ رابط تصورش می‌کنه.',
+                '<strong>۵. وجودهای رابط ماهیت ندارن:</strong> چرا؟ چون ماهیت چیزیه که تو جوابِ «چیست؟» (<span class="ar-term">ما هو</span>) گفته می‌شه و باید مفهومِ مستقل داشته باشه؛ در حالی که وجود رابط هیچ مفهوم مستقلی نداره.'
+              ]
+            }
+          ],
+          bookText: 'ينقسم الموجود إلى ما وجوده في نفسه ونسمّيه الوجود المستقلّ والمحموليّ أو النفسيّ، وما وجوده في غيره ونسمّيه الوجود الرابط... وليس منفصل الذات عن الطرفين... وإلّا احتاج إلى رابط يربطه بالموضوع ورابط آخر يربطه بالمحمول، فكان المفروض ثلاثةً خمسةً، واحتاج الخمسة إلى أربعة روابط أُخر وصارت تسعةً وهلمّ جرّاً، فتسلسل أجزاء القضيّة أو المركّب إلى غير النهاية وهي محصورة بين حاصرين، هذا محال... والخامس أنّ الوجودات الرابطة لا ماهيّة لها؛ لأنّ الماهيّات هي المقولة في جواب ما هو فهي مستقلّة بالمفهوميّة، والوجودات الرابطة لا مفهوم لها مستقلّاً بالمفهوميّة.',
+          chart: [
+            { title: 'تقسیم پایه: مستقل و رابط', sub: 'مستقل (فی نفسه) در برابر رابط (فی غیره)' },
+            { title: 'برهان تسلسل بین حاصرین', sub: 'اگر مستقل بود: ۳ ← ۵ ← ۹ ← ∞ (محال)' },
+            { title: 'نتایج ۱ تا ۳ (وعاء · اتحاد · حمل أوّلی)', sub: 'هم‌ظرفی، اتحاد وجودی، اعتباری بودن حمل أوّلی' },
+            { title: 'نتایج ۴ و ۵ (عدم · بی‌ماهیتی)', sub: 'نبود عدم رابط · نداشتن مفهوم مستقل و ماهیت' }
+          ],
+          quiz: [
+            { topic: 'برهان غیرمستقل بودن وجود رابط', q: 'اگر وجودِ رابط در قضیه‌ی «زید قائم» یک موجود مستقل و جدا از دو طرف بود، چه محالی پیش می‌آمد؟', opts: ['تبدیل قضیه به حمل أوّلی', 'تسلسل اجزای قضیه به بی‌نهایت در فاصله‌ی محدود (محصور بین حاصرین)', 'از بین رفتن ماهیت زید'], ans: 1 },
+            { topic: 'فرع ۳ (حمل أوّلی و هلیّات بسیطه)', q: 'وضعیت وجود رابط در قضایایی مثل «الإنسان إنسان» و «الإنسان موجود» چگونه است؟', opts: ['دارای رابط حقیقی خارجی هستند', 'فقط به اعتبار ذهنی رابط دارند، چون رابط بین شیء و خودش معنا ندارد', 'دارای عدم رابط هستند'], ans: 1 },
+            { topic: 'فرع ۴ (عدم رابط)', q: 'چرا در قضیه‌ی «شریک الباری معدوم» یا «لیس الإنسان بحجر» عدمِ رابط واقعی وجود ندارد؟', opts: ['چون عدم هیچ شیئیت و تمایزی ندارد تا قائم به دو طرف شود', 'چون موضوع آن کلی است', 'چون هر دو طرف وجود خارجی دارند'], ans: 0 },
+            { topic: 'فرع ۵ (بی‌ماهیتی وجود رابط)', q: 'دلیل علامه بر اینکه وجودهای رابط «ماهیت ندارند» چیست؟', opts: ['چون در خارج وجود ندارند', 'چون ماهیت در جواب «ما هو» می‌آید و مستقل بالمفهومیه است، ولی وجود رابط مفهوم مستقل ندارد', 'چون از مقوله‌ی اضافه هستند'], ans: 1 }
+          ],
+          scenes: [
+            {
+              kicker: 'فصل اول · بخش ۱ از ۴',
+              title: 'وجود مستقل و وجود رابط',
+              arSub: 'في انقسام الوجود إلى المستقلّ والرابط',
+              beats: [
+                {
+                  tag: 'تقسیم بنیادین',
+                  lead: 'هر موجودی یا در خودش ایستاده، یا فقط در غیرِ خودش معنا دارد.',
+                  desc: 'نوع اول را <strong>وجود مستقل</strong> (محمولی یا نفسی) می‌نامیم و نوع دوم را <strong>وجود رابط</strong> — وجودی که به‌تنهایی هیچ استقلال و تعیّنی ندارد و تنها میان دو طرف تحقق می‌یابد.',
+                  schematic: 'ch1_split'
+                },
+                {
+                  tag: 'مثال کتاب',
+                  lead: 'در جمله‌ی «زید ایستاده است» یک حقیقتِ سوم پنهان است.',
+                  desc: 'تو «زید» را جدا می‌فهمی و «ایستادن» را هم جدا می‌فهمی؛ اما آن <strong>پیوند و نسبت</strong> در «زیدٌ قائمٌ» یا «قیامُ زید»، نه درون زیدِ تنهاست و نه درون ایستادنِ تنها.',
+                  ar: 'زَيدٌ قَائِمٌ  ·  قِيَامُ زَيدٍ',
+                  schematic: 'ch1_link'
+                },
+                {
+                  tag: 'نتیجه‌ی اولیه‌ی بحث',
+                  lead: 'ربط، حقیقتی واقعی است که قوامش صرفاً به دو طرف است.',
+                  desc: 'نه عینِ دو طرف است، نه جزئی مستقل در کنار آن‌ها، و نه از آن دو جداشدنی است؛ وجودش دقیقاً <strong>در متنِ دو طرف</strong> تحقق می‌یابد.',
+                  schematic: 'ch1_union'
+                }
+              ]
+            },
+            {
+              kicker: 'فصل اول · بخش ۲ از ۴',
+              title: 'برهان امتناع استقلالِ وجود رابط',
+              arSub: 'استحالة تسلسل الأجزاء بين حاصرين',
+              beats: [
+                {
+                  tag: 'فرض خلاف',
+                  lead: 'فرض کن پیوندِ وسط، خودش موجودی مستقل و جدا باشد.',
+                  desc: 'اگر رابط مثل یک قطعه‌ی مستقل میان «زید» و «ایستادن» بنشیند، هنوز نه به زید وصل شده و نه به ایستادن. پس دو شکاف خالی ایجاد می‌شود.',
+                  schematic: 'ch1_gap3'
+                },
+                {
+                  tag: 'تصاعد بی‌نهایت',
+                  lead: '۳ جزء به ۵، ۵ به ۹، و ۹ تا بی‌نهایت تکثیر می‌شود.',
+                  desc: 'برای بستن آن دو شکاف، دو رابط جدید می‌خواهی (۳ ← <strong>۵</strong>). اگر آن‌ها هم مستقل باشند، ۴ رابط دیگر لازم است (۵ ← <strong>۹</strong> ← ۱۷ ← ∞).',
+                  schematic: 'ch1_regress'
+                },
+                {
+                  tag: 'بطلان و نتیجه',
+                  lead: 'تسلسل محصور بین حاصرین محال است.',
+                  desc: 'جا شدن بی‌نهایت جزء در فاصله‌ی محدودِ میان دو طرف ممکن نیست. پس وجود رابط <strong>ذاتاً غیرمستقل</strong> و پیوسته در متن دو طرف است.',
+                  ar: 'فتسلسل أجزاء القضيّة وهي محصورة بين حاصرين، هذا محال',
+                  schematic: 'ch1_seamless'
+                }
+              ]
+            },
+            {
+              kicker: 'فصل اول · بخش ۳ از ۴',
+              title: 'نتایج اول تا سومِ وجود رابط',
+              arSub: 'المسانخة · الاتّحاد الوجودي · الحمل الأوّلي',
+              beats: [
+                {
+                  tag: 'نتیجه‌ی ۱ · هم‌ظرفی (مسانخت)',
+                  lead: 'ظرفِ رابط دقیقاً همان ظرفِ دو طرفش است.',
+                  desc: 'رابط از دو طرفش بیرون نمی‌زند؛ بنابراین ربطِ خارجی فقط میان دو موجود خارجی است و ربطِ ذهنی تنها میان دو امر ذهنی (<strong>مسانختِ وعاء</strong>).',
+                  schematic: 'ch1_vessel'
+                },
+                {
+                  tag: 'نتیجه‌ی ۲ · اتحاد وجودی',
+                  lead: 'هرجا رابط واقعی باشد، نوعی یگانگی واقعی پدید می‌آید.',
+                  desc: 'چون یک وجودِ رابطِ واحد در هر دو طرف حضور دارد، میان آن دو نوعی <strong>اتحاد وجودی</strong> می‌سازد — هم در قضایا (حمل) و هم در ترکیب‌های وصفی و اضافی.',
+                  schematic: 'ch1_union'
+                },
+                {
+                  tag: 'نتیجه‌ی ۳ · حمل أوّلی و هلیّات بسیطه',
+                  lead: 'یک شیء برای پیوند با خودش، پل و رابط نمی‌خواهد.',
+                  desc: 'در قضایایی چون «الإنسان إنسان» و «الإنسان موجود»، رابطِ حقیقی وجود ندارد؛ بلکه ذهن ما تنها به <strong>اعتبارِ ذهنی</strong> نسبت را میان شیء و خودش تصویر می‌کند.',
+                  ar: 'الإنسانُ إنسانٌ  ·  الإنسانُ موجودٌ',
+                  schematic: 'ch1_mirror'
+                }
+              ]
+            },
+            {
+              kicker: 'فصل اول · بخش ۴ از ۴',
+              title: 'نتایج چهارم و پنجمِ وجود رابط',
+              arSub: 'انتفاء العدم الرابط · لا ماهيّة للوجود الرابط',
+              beats: [
+                {
+                  tag: 'نتیجه‌ی ۴ · نبودِ «عدمِ رابط»',
+                  lead: 'عدم هیچ‌چیز نیست؛ پس پیوند نمی‌سازد.',
+                  desc: 'چون عدم هیچ شیئیت و تمایزی ندارد، در قضایای عدمی و منفی مثل <strong>«زید معدوم است»</strong>، <strong>«شریک خدا معدوم است»</strong> و <strong>«انسان سنگ نیست»</strong>، رابطِ واقعی وجود ندارد؛ ذهن تنها آن را به صورت رابط اعتبار می‌کند.',
+                  ar: 'زَيدٌ معدومٌ · شريكُ الباري معدومٌ · ليس الإنسانُ بحجرٍ',
+                  schematic: 'ch1_void'
+                },
+                {
+                  tag: 'نتیجه‌ی ۵ · بی‌ماهیتی وجود رابط',
+                  lead: 'وجودهای رابط هیچ «ماهیتی» ندارند.',
+                  desc: 'چرا؟ چون ماهیت چیزی است که در پاسخ <strong>«ما هو؟» (چیست؟)</strong> گفته می‌شود و باید مفهومِ مستقل داشته باشد؛ در حالی که وجود رابط هیچ مفهوم مستقلی ندارد.',
+                  ar: 'الوجودات الرابطة لا ماهيّة لها',
+                  schematic: 'ch1_no_quiddity'
+                }
+              ]
+            }
+          ]
+        },
+        {
+          id: 2,
+          short: 'فصل ۲ · کیفیت اختلاف',
+          title: 'آیا فرق مستقل و رابط ذاتی و جدایی‌ناپذیر است؟',
+          arTitle: 'الفصل الثاني: في كيفيّة اختلاف الوجود الرابط والمستقلّ',
+          blocks: [
+            {
+              heading: 'سؤال اصلی فصل دوم چیه؟',
+              text: 'آیا وجود مستقل و وجود رابط دو <strong>نوعِ کاملاً جدا</strong> هستن (<span class="ar-term">اختلاف نوعی</span>) — جوری که هر چیزی «رابط» بود، دیگه هیچ‌جوره نشه مستقل بهش نگاه کرد — یا نه، ممکنه <strong>یه وجودِ واحد</strong> از یک زاویه مستقل باشه و از زاویه‌ی دیگه رابط؟'
+            },
+            {
+              heading: 'پاسخ علامه: نه! اختلافشون «نوعی» نیست (برهان علت و معلول)',
+              text: 'علامه می‌گه جوابِ درست <strong>دومی</strong> است: اختلافشون نوعی نیست. چرا؟ چون تو مبحث علت و معلول ثابت می‌شه که <strong>نیازِ معلول به علت، در خودِ ذات و ریشه‌ی معلول است</strong> — یعنی معلول عینِ نیاز و وابستگی به علته و بدون علت اصلاً هیچ استقلالی نداره.<br>نتیجه چیه؟ پس وجودِ هر معلولی (چه جوهر باشه مثل درخت و انسان، چه عرض باشه مثل رنگ و علم) دو تا چهره داره:',
+              list: [
+                '<strong>وقتی به خودش یا به هم‌رده‌های خودش نگاه کنی:</strong> کاملاً مستقل به نظر میاد (<span class="ar-term">وجود مستقل</span> — جوهر یا عرضِ موجود در خودش).',
+                '<strong>وقتی نسبت به علتش (خدا) نگاه کنی:</strong> عینِ وابستگی و پیونده (<span class="ar-term">وجود رابط</span> — بدون هیچ استقلالی در برابر علت).'
+              ],
+              example: '<strong>مثال ساده:</strong> یه موجِ روی دریا یا نورِ یه چراغ رو تصور کن. اگه دو تا موج رو با هم مقایسه کنی، هر کدوم یه چیزِ مشخص و مستقل‌ان؛ اما اگه موج رو نسبت به خودِ دریا بسنجی، اصلاً چیزی جدا از دریا نیست — عینِ وابستگی به دریاست!'
+            },
+            {
+              heading: 'سه نتیجه‌ی شگفت‌انگیز فصل دوم (الأمور الثلاثة)',
+              list: [
+                '<strong>۱. مفهوم به خودی خود خنثی و مُبهمه:</strong> استقلال یا رابط بودنِ یک مفهوم، از خودش نیست؛ بلکه تابعِ <em>وجودیه</em> که ازش گرفته شده. مثلاً مرزهای جوهرها و عرض‌ها وقتی با هم سنجیده بشن، ماهیتِ مستقل‌ان؛ وقتی نسبت به خدا سنجیده بشن، رابط‌های وجودی‌ان؛ و اگه جدا از وجودشون در نظر گرفته بشن، نه مستقل‌ان و نه رابط!',
+                '<strong>۲. رابطِ یک‌طرفه در کنار رابطِ دوطرفه:</strong> تو فصل ۱ دیدیم رابط‌هایی مثل «قیام زید» به <strong>دو طرف</strong> قائمن؛ اما اینجا معلوم شد یه نوع رابطِ عمیق‌تر هم هست که فقط به <strong>یک طرف</strong> (علت) قائمه — مثل وجودِ معلول نسبت به علتش (<span class="ar-term">ما یقوم بطرف واحد</span>).',
+                '<strong>۳. اوجِ بحث (توحیدِ وجودی):</strong> تو کلِ جهان هستی (<span class="ar-term">نشأة الوجود</span>)، فقط و فقط <strong>یک وجودِ حقیقتاً مستقل</strong> وجود داره که همون <strong>خداوند (واجب‌الوجود)</strong> است؛ و همه‌ی باقیِ عالم، صرفاً روابط، نسبت‌ها و وابستگی‌ها به او هستن!'
+              ]
+            }
+          ],
+          bookText: 'هل الاختلاف بين الوجود المستقلّ والرابط اختلاف نوعيّ أو لا... الحقّ هو الثاني، لما سيأتي في أبحاث العلّة والمعلول أنّ حاجة المعلول إلى العلّة مستقرّة في ذاته، ولازم ذلك أن يكون عين الحاجة وقائم الذات بوجود العلّة لا استقلال له دونها بوجه... الثاني أنّ من الوجودات الرابطة ما يقوم بطرف واحد كوجود المعلول بالقياس إلى علّته، كما أنّ منها ما يقوم بطرفين كوجودات سائر النسب والإضافات. الثالث أنّ نشأة الوجود لا تتضمّن إلّا وجوداً واحداً مستقلّاً هو الواجب عزّ اسمه، والباقي روابط ونسب وإضافات.',
+          chart: [
+            { title: 'پرسش اصلی: آیا اختلاف نوعی است؟', sub: 'پاسخ علامه: خیر — اختلاف نوعی نیست' },
+            { title: 'برهان علت و معلول', sub: 'معلول کنار هم‌رده‌ها مستقل، نسبت به علت عین ربط است' },
+            { title: 'نتیجه ۱ و ۲ (ابهام · رابط یک‌طرفه)', sub: 'مفهوم تابع وجود است · رابط یک‌طرفه vs دوطرفه' },
+            { title: 'نتیجه ۳ (توحید وجودی)', sub: 'فقط یک وجود مستقل (واجب) و بقیه همه روابط‌اند' }
+          ],
+          quiz: [
+            { topic: 'برهان غیرنوعی بودن اختلاف', q: 'علامه چگونه ثابت می‌کند اختلاف میان وجود مستقل و رابط «اختلاف نوعی» نیست؟', opts: ['چون وجود هر معلول نسبت به خودش مستقل و نسبت به علتش عینِ ربط و نیاز است', 'چون هر دو دارای یک ماهیت نوعی هستند', 'چون در ذهن می‌توان هر رابطی را تبدیل به جوهر کرد'], ans: 0 },
+            { topic: 'نتیجه ۲ (رابط یک‌طرفه و دوطرفه)', q: 'نمونه‌ی وجود رابطی که فقط به «یک طرف» قائم است (<span class="ar-term">یقوم بطرف واحد</span>) چیست؟', opts: ['نسبت بین زید و قیام در «زید قائم»', 'وجود معلول در مقایسه با علتش', 'نسبت در قضایای سالبه'], ans: 1 },
+            { topic: 'نتیجه ۳ (نشأه‌ی وجود)', q: 'طبق نتیجه‌ی سوم فصل دوم، در کل «نشأه‌ی وجود» چند وجودِ حقیقتاً مستقل داریم؟', opts: ['به تعداد همه‌ی جوهرهای عالم', 'دو وجود مستقل: واجب و عقل اول', 'فقط یک وجود مستقل (واجب‌الوجود) و بقیه همه روابط و نسب هستند'], ans: 2 }
+          ],
+          scenes: [
+            {
+              kicker: 'فصل دوم · بخش ۱ از ۳',
+              title: 'آیا اختلاف مستقل و رابط نوعی است؟',
+              arSub: 'في كيفيّة اختلاف الوجود الرابط والمستقلّ',
+              beats: [
+                {
+                  tag: 'پرسش اصلی و پاسخ علامه',
+                  lead: 'خیر؛ میان مستقل و رابط، دیوارِ جداییِ نوعی وجود ندارد.',
+                  desc: 'ممکن است <strong>یک وجودِ واحد</strong> از یک زاویه مستقل باشد و از زاویه‌ای دیگر عینِ ربط و وابستگی.',
+                  schematic: 'ch2_lens'
+                },
+                {
+                  tag: 'برهان علت و معلول',
+                  lead: 'نیازِ معلول به علت، در خودِ ذاتِ او ریشه دارد.',
+                  desc: 'هر معلولی (چه جوهر و چه عرض) وقتی کنار هم‌رده‌هایش سنجیده شود، <strong>مستقل</strong> است؛ اما در برابر علتش <strong>عینِ حاجت و وجودِ رابط</strong> است و بدون او هیچ استقلالی ندارد.',
+                  ar: 'حاجة المعلول إلى العلّة مستقرّة في ذاته، فهو عين الحاجة',
+                  schematic: 'ch2_tether'
+                },
+                {
+                  tag: 'مثال روشنگر',
+                  lead: 'مثل دو موج روی دریا در برابر خودِ دریا.',
+                  desc: 'دو موج را اگر با یکدیگر بسنجی، هرکدام تعیّنی مستقل دارند؛ اما نسبت به دریا هیچ استقلالی ندارند — عینِ وابستگی و جلوه‌ی دریا هستند.',
+                  schematic: 'ch2_wave'
+                }
+              ]
+            },
+            {
+              kicker: 'فصل دوم · بخش ۲ از ۳',
+              title: 'ابهام مفاهیم و رابطِ یک‌طرفه',
+              arSub: 'تَبَعيّة المفهوم للوجود · الرابط بطرف واحد',
+              beats: [
+                {
+                  tag: 'نتیجه‌ی ۱ · ابهام ذاتی مفهوم',
+                  lead: 'مفهوم به خودی خود خنثی و مُبهم است.',
+                  desc: 'استقلال یا رابط بودنِ یک مفهوم از ذات خودش نیست؛ بلکه تابعِ <strong>وجودی</strong> است که از آن انتزاع شده. جدا از وجود، نه مستقل است و نه رابط.',
+                  schematic: 'ch2_prism'
+                },
+                {
+                  tag: 'نتیجه‌ی ۲ · یک‌طرفه در برابر دوطرفه',
+                  lead: 'برخی وجودهای رابط تنها به «یک طرف» قائم‌اند.',
+                  desc: 'در کنار نسبت‌ها و اضافات که به <strong>دو طرف</strong> قائم‌اند (مثل زید و قیام)، وجودِ معلول نسبت به علتش یک <strong>رابطِ یک‌طرفه</strong> است.',
+                  ar: 'ما يقوم بطرف واحد  ≠  ما يقوم بطرفين',
+                  schematic: 'ch2_poles'
+                }
+              ]
+            },
+            {
+              kicker: 'فصل دوم · بخش ۳ از ۳',
+              title: 'اوجِ بحث: توحید وجودی',
+              arSub: 'لا تتضمّن نشأة الوجود إلّا وجوداً واحداً مستقلّاً',
+              beats: [
+                {
+                  tag: 'نتیجه‌ی ۳ · یکتایی استقلال در هستی',
+                  lead: 'در سراسرِ نشأه‌ی وجود، فقط یک وجودِ حقیقتاً مستقل هست.',
+                  desc: 'آن یک وجودِ مستقل، <strong>واجب‌الوجود عزّ اسمه</strong> است؛ و تمامیِ عالمِ امکان چیزی جز <strong>روابط، نسبت‌ها و اضافات</strong> قائم به او نیستند.',
+                  ar: 'هو الواجب عزّ اسمه، والباقي روابط ونسب وإضافات',
+                  schematic: 'ch2_unity'
+                }
+              ]
+            }
+          ]
+        },
+        {
+          id: 3,
+          short: 'فصل ۳ · لنفسه و لغیره',
+          title: 'تقسیم وجود مستقل به «برای خود» و «برای غیر» (ناعت)',
+          arTitle: 'الفصل الثالث: في انقسام الوجود في نفسه إلى ما لنفسه وما لغيره',
+          blocks: [
+            {
+              heading: 'وجود «لنفسه» و «لغیره» دقیقاً چه فرقی دارن؟',
+              text: 'خودِ وجودهای مستقل (<span class="ar-term">موجود فی نفسه</span>) دو دسته‌اند:',
+              list: [
+                '<strong>وجود لنفسه (فقط برای خودش):</strong> وقتی پا به عالم می‌ذاره، فقط «نبودنِ» خودش رو کنار می‌زنه و بس؛ مثلاً <strong>انسان</strong> یا <strong>اسب</strong> (انواع کاملِ جوهری).',
+                '<strong>وجود لغیره / ناعت (برای دیگری و صفت‌دهنده):</strong> وقتی پا به عالم می‌ذاره، <em>با یک تیر دو نشان می‌زنه!</em> هم «نبودنِ» ماهیتِ خودش رو از بین می‌بره، و هم همزمان یک <strong>نقص و نبودِ اضافی</strong> رو از یه چیزِ دیگه (موضوعش) پاک می‌کنه.'
+              ],
+              example: '<strong>مثال درخشان کتاب (علم و جهل):</strong> وقتی «علم» تو ذهنِ تو به وجود میاد، هم نبودِ خودِ علم رو از بین می‌بره، و هم دقیقاً با همون یک وجود، <strong>«جهل»</strong> (که یه نبود و نقصِ اضافی روی ذات تو بود) رو از تو دور می‌کنه!'
+            },
+            {
+              heading: 'یک قیدِ خیلی مهم: چرا نقصِ «اضافی» و نه اصلِ ذاتِ دیگری؟',
+              text: 'دقت کن! علم، نبودِ اصلِ «انسان بودنِ» تو رو از بین نمی‌بره (تو قبل از یادگیری هم انسان بودی)، بلکه فقط نبودِ <em>اضافی</em> (جهل) رو کنار می‌زنه. چرا؟ چون اگه یک وجودِ واحد می‌خواست اصلِ نبودِ دو تا ماهیتِ مختلف رو همزمان از بین ببره، لازمه‌ش این بود که <strong>یک موجودِ واحد دو تا ماهیتِ مستقل داشته باشه</strong> (<span class="ar-term">لموجود واحد ماهیتان</span>) که محاله.'
+            },
+            {
+              heading: 'دو مصداق واقعی برای «وجود لغیره» (دلیلِ تحققش)',
+              list: [
+                '<strong>۱. عرض‌ها (<span class="ar-term">الأعراض</span>):</strong> مثل علم، رنگ، گرما و شیرینی. هر عرضی هم نبودِ خودش رو کنار می‌زنه و هم یک نقصِ اضافی رو از جوهرِ زیرِ پاش (موضوعش) برطرف می‌کنه.',
+                '<strong>۲. صورت‌های نوعیِ منطبعه (<span class="ar-term">الصور النوعیة المنطبعة</span>):</strong> یعنی شکل و هویتِ چیزهای مادی که در ماده‌ی خام (<span class="ar-term">هیولا</span>) پیاده می‌شن؛ این صورت‌ها اصلِ ذاتِ ماده رو نمی‌سازن، بلکه یک <strong>نقصِ جوهری</strong> رو از ماده برطرف می‌کنن و کاملش می‌کنن.'
+              ]
+            },
+            {
+              heading: 'دو نتیجه‌ی مهم و امتحانی در پایان فصل ۳',
+              list: [
+                '<strong>نتیجه‌ی اول (پیوند با جوهر و ماده):</strong> پس وجودِ عرض‌ها از <strong>شئون و جلوه‌های وجودِ جوهرها</strong> است (نه چیزهایی بیگانه روی جوهر)، و صورت‌های منطبعه هم از وجودِ ماده‌شون جدا و بیگانه (<span class="ar-term">مباین</span>) نیستن.',
+                '<strong>نتیجه‌ی دوم (چرا «سیاه‌بودنِ جسم» ماهیت نیست؟):</strong> به این نکته‌ی ظریفِ امتحانی دقت کن! معیارِ اینکه یک مفهوم «ماهیتِ» یک وجود باشه اینه که اون وجود، نبودِ <em>خودِ همون مفهوم</em> رو کنار بزنه. مثلاً وجودِ <strong>«سیاهی» (<span class="ar-term">سواد</span>)</strong> نبودِ خودِ سیاهی رو کنار می‌زنه؛ پس «سیاهی» ماهیتِ اونه. اما مفهومِ صفت‌دهنده‌ی <strong>«سیاه‌کننده بودنِ جسم» (أسود / وجود ناعت)</strong> نه نبودِ سیاهی رو کنار می‌زنه و نه نبودِ اصلِ جسم رو، بلکه فقط یه صفتِ بیرونی رو به جسم می‌ده — بنابراین مفاهیمِ برگرفته از وجودِ ناعت، <strong>نه ماهیتِ عرض‌ان و نه ماهیتِ موضوع!</strong>'
+              ]
+            }
+          ],
+          bookText: 'ينقسم الموجود في نفسه إلى ما وجوده لنفسه وما وجوده لغيره، والمراد بكون وجود الشيء لغيره أن يكون وجوده في نفسه - وهو الوجود الذي يطرد عن ماهيّته العدم - هو بعينه طارداً للعدم عن شيء آخر، لا لعدم ماهيّة ذلك الشيء الآخر وذاته، وإلّا كانت لموجود واحد ماهيّتان وهو محال، بل لعدم زائد على ماهيّته وذاته له نوع من المقارنة له، كالعلم الذي يطرد بوجوده العدم عن ماهيّة نفسه وهو بعينه يطرد الجهل الذي هو عدم ما عن موضوعه... ويتبيّن به أيضاً أنّ المفاهيم المنتزعة عن الوجودات الناعتة التي هي أوصاف لموضوعاتها ليست بماهيّات لها ولا لموضوعاتها.',
+          chart: [
+            { title: 'تقسیم وجودِ فی نفسه', sub: 'لنفسه (انسان/اسب) در برابر لغیره/ناعت (علم/رنگ)' },
+            { title: 'قید عدمِ زائد + مثال علم', sub: 'عدمِ ذات غیر محال است (دو ماهیت!) · علم جهل را می‌برد' },
+            { title: 'دو مصداق واقعی', sub: '۱) اعراض (شئون جوهر) · ۲) صور منطبعه (کمال ماده)' },
+            { title: 'نکته‌ی سواد و أسود', sub: 'مفاهیم منتزع از وجود ناعت ماهیت نیستند' }
+          ],
+          quiz: [
+            { topic: 'قید «عدمِ زائد» در وجود لغیره', q: 'چرا وجودِ لغیره نمی‌تواند عدمِ «ذات و ماهیتِ» موضوعش را طرد کند؟', opts: ['چون در این صورت یک موجودِ واحد، دو ماهیتِ مستقل خواهد داشت که محال است', 'چون موضوع اصلاً وجود ندارد', 'چون وجود لغیره همان وجود رابط است'], ans: 0 },
+            { topic: 'دو مصداق وجود لغیره', q: 'در فصل سوم، «صور نوعیه‌ی منطبعه» چه نوع عدمی را از ماده‌ی خود طرد می‌کنند؟', opts: ['عدمِ اصل ذات و ماهیت ماده را', 'یک نقصِ جوهری را که ماده با طرد آن کامل می‌شود', 'یک عدمِ عرضیِ بیرونی را'], ans: 1 },
+            { topic: 'نتیجه‌ی دوم (سواد vs سیاه بودن جسم)', q: 'مفاهیم منتزع از «وجودات ناعت» (مثل سیاه بودنِ جسم) از نظر ماهیت بودن چه حکمی دارند؟', opts: ['ماهیتِ خودِ عرض هستند', 'ماهیتِ موضوع (جسم) هستند', 'نه ماهیتِ عرض‌اند و نه ماهیتِ موضوع (فقط سیاهیِ فی‌نفسه ماهیتِ عرض است)'], ans: 2 }
+          ],
+          scenes: [
+            {
+              kicker: 'فصل سوم · بخش ۱ از ۴',
+              title: 'وجود لنفسه در برابر وجود لغیره',
+              arSub: 'انقسام الوجود في نفسه إلى ما لنفسه وما لغيره',
+              beats: [
+                {
+                  tag: '۱. وجود لنفسه',
+                  lead: 'وجودی که تنها عدمِ ماهیتِ خودش را طرد می‌کند.',
+                  desc: 'انواع کامل جوهری مانند <strong>انسان</strong> و <strong>اسب</strong> وقتی متحقق می‌شوند، صرفاً نبودِ ذات خودشان را از میان می‌برند.',
+                  schematic: 'ch3_self'
+                },
+                {
+                  tag: '۲. وجود لغیره (ناعت)',
+                  lead: 'یک وجودِ واحد که همزمان دو عدم را کنار می‌زند.',
+                  desc: 'هم عدمِ ماهیتِ خود را طرد می‌کند، و هم به عینِ همان وجود، یک <strong>عدم و نقصِ اضافی</strong> را از موضوعِ دیگر برطرف می‌سازد.',
+                  schematic: 'ch3_dual'
+                },
+                {
+                  tag: 'مثال کتاب · علم و جهل',
+                  lead: 'علم با یک حضور، هم نبودِ علم و هم جهلِ عالِم را محو می‌کند.',
+                  desc: 'علم در عین حال که ماهیتِ خود را از عدم بیرون می‌آورد، «جهل» را که نقصی زائد بر ذاتِ عالِم است از او دور می‌کند.',
+                  ar: 'كالعلم يطرد العدم عن نفسه ويطرد الجهل عن موضوعه',
+                  schematic: 'ch3_science'
+                }
+              ]
+            },
+            {
+              kicker: 'فصل سوم · بخش ۲ از ۴',
+              title: 'قید حیاتی: عدمِ زائد، نه عدمِ ذات',
+              arSub: 'وإلّا كانت لموجود واحد ماهيّتان وهو محال',
+              beats: [
+                {
+                  tag: 'مرزِ دقیقِ تعریف',
+                  lead: 'وجود ناعت، اصلِ ذاتِ موضوع را نمی‌سازد.',
+                  desc: 'علم نبودِ «انسان بودن» تو را برطرف نمی‌کند؛ تو پیش از علم هم انسان بودی. علم فقط <strong>نقصِ زائد</strong> بر ذات (جهل) را می‌برد.',
+                  schematic: 'ch3_guard'
+                },
+                {
+                  tag: 'محذورِ فلسفی',
+                  lead: 'یک موجودِ واحد نمی‌تواند دو ماهیتِ مستقل داشته باشد.',
+                  desc: 'اگر یک وجود، هم عدمِ ماهیتِ خود و هم عدمِ ذاتِ شیء دیگر را طرد می‌کرد، لازم می‌آمد یک موجود دارای <strong>دو ماهیت متباین</strong> باشد — و این محال است.',
+                  ar: 'وإلّا كانت لموجود واحد ماهيّتان وهو محال',
+                  schematic: 'ch3_impossible'
+                }
+              ]
+            },
+            {
+              kicker: 'فصل سوم · بخش ۳ از ۴',
+              title: 'دو مصداق واقعی در جهان هستی',
+              arSub: 'الأعراض · الصور النوعيّة المنطبعة',
+              beats: [
+                {
+                  tag: 'مصداق ۱ · اعراض',
+                  lead: 'عرض‌ها جلوه‌ها و شئونِ وجودِ جوهر هستند.',
+                  desc: 'مانند علم، رنگ و گرما؛ هر عرضی هم عدمِ خود را طرد می‌کند و هم نقصی زائد را از جوهرِ موضوعش می‌برد و بیگانه از وجود جوهر نیست.',
+                  schematic: 'ch3_araz'
+                },
+                {
+                  tag: 'مصداق ۲ · صورت‌های نوعیه‌ی منطبعه',
+                  lead: 'صورتِ مادی، نقصِ جوهری را از هیولا برطرف می‌کند.',
+                  desc: 'صورت‌های منطبعه در ماده‌ی خام (هیولا) ذاتِ ماده را نمی‌سازند، بلکه یک <strong>نقصِ جوهری</strong> را از آن برطرف و کاملش می‌کنند و از وجود ماده <strong>مباین نیستند</strong>.',
+                  ar: 'شؤون وجود الجواهر  ·  غير مباينة لوجود مادّتها',
+                  schematic: 'ch3_matter'
+                }
+              ]
+            },
+            {
+              kicker: 'فصل سوم · بخش ۴ از ۴',
+              title: 'نکته‌ی ظریفِ «سَواد» و «أَسوَد»',
+              arSub: 'المفاهيم المنتزعة عن الوجودات الناعتة ليست بماهيّات',
+              beats: [
+                {
+                  tag: 'معیارِ ماهیت بودن',
+                  lead: '«سَواد» (خودِ سیاهی) ماهیتِ عرض است.',
+                  desc: 'معیار ماهیت این است که وجود، عدمِ <em>خودِ آن مفهوم</em> را طرد کند. وجودِ سیاهی، نبودِ خودِ سیاهی را می‌برد؛ پس «سواد» ماهیتِ عرض است.',
+                  schematic: 'ch3_sawad'
+                },
+                {
+                  tag: 'حکمِ وجودِ ناعت',
+                  lead: '«أَسوَد» (سیاه‌بودنِ جسم) نه ماهیت عرض است و نه ماهیت موضوع.',
+                  desc: 'مفهومِ وصفی و ناعت که تنها صفت‌دهنده‌ی موضوع است، نه عدمِ سیاهی را طرد می‌کند و نه عدمِ اصلِ جسم را؛ پس از سنخِ <strong>ماهیت نیست</strong>.',
+                  ar: 'ليست بماهيّات لها ولا لموضوعاتها',
+                  schematic: 'ch3_aswad'
+                }
+              ]
+            }
+          ]
+        }
+      ];
+
+      // ==================== STATE ====================
+      let activeView = getStore('view', 'content');
+      let activeChId = Number(getStore('ch', '1')) || 1;
+      let knChId = activeChId;
+      let knSceneIdx = 0;
+      // Step index inside scene:
+      // 0 = Hero Title Dead-Center Blur-In
+      // 1 = Title Magic Move Top-Right + Beat 0 Text
+      // 2 = Beat 0 Motion Graphic animates in below Text
+      // 3 = Beat 0 Dissolves Out -> Beat 1 Text enters
+      // 4 = Beat 1 Motion Graphic animates in below Text ...
+      let knStep = 0;
+
+      let masteredInit = [];
+      try {
+        const p = JSON.parse(getStore('mastered', '[]'));
+        if (Array.isArray(p)) masteredInit = p;
+      } catch (e) { masteredInit = []; }
+      const masteredSet = new Set(masteredInit);
+      const selectedAnswers = {};
+
+      const themeBtn = document.getElementById('themeBtn');
+      const themeIcon = document.getElementById('themeIcon');
+      const printBtn = document.getElementById('printBtn');
+      const modeSwitch = document.getElementById('modeSwitch');
+      const tabContent = document.getElementById('tabContent');
+      const tabChart = document.getElementById('tabChart');
+      const tabPresent = document.getElementById('tabPresent');
+      const viewContent = document.getElementById('viewContent');
+      const viewChart = document.getElementById('viewChart');
+      const viewPresent = document.getElementById('viewPresent');
+      const chapterStrip = document.getElementById('chapterStrip');
+      const chapterStage = document.getElementById('chapterStage');
+      const prevChBtn = document.getElementById('prevChBtn');
+      const nextChBtn = document.getElementById('nextChBtn');
+
+      function applyTheme(t) {
+        document.documentElement.setAttribute('data-theme', t);
+        setStore('theme', t);
+        themeIcon.innerHTML = t === 'dark'
+          ? '<circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>'
+          : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+        if (activeView === 'chart') renderDiagram();
+      }
+      applyTheme(getStore('theme', 'dark'));
+      themeBtn.addEventListener('click', () => {
+        applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+      });
+
+      printBtn.addEventListener('click', () => {
+        showToast('پنجره چاپ باز شد — برای خروجی PDF گزینه Save as PDF را انتخاب کن.');
+        setTimeout(() => window.print(), 260);
+      });
+
+      function applyView(v) {
+        activeView = v;
+        setStore('view', v);
+        modeSwitch.setAttribute('data-active', v);
+        tabContent.classList.toggle('active', v === 'content');
+        tabChart.classList.toggle('active', v === 'chart');
+        tabPresent.classList.toggle('active', v === 'present');
+        tabContent.setAttribute('aria-selected', String(v === 'content'));
+        tabChart.setAttribute('aria-selected', String(v === 'chart'));
+        tabPresent.setAttribute('aria-selected', String(v === 'present'));
+
+        viewContent.classList.toggle('active', v === 'content');
+        viewChart.classList.toggle('active', v === 'chart');
+        viewPresent.classList.toggle('active', v === 'present');
+
+        if (v === 'present') {
+          renderKeynote(true);
+          setTimeout(refreshOpticalGlass, 60);
+        } else if (v === 'chart') {
+          renderDiagram();
+        }
+      }
+
+      tabContent.addEventListener('click', () => applyView('content'));
+      tabChart.addEventListener('click', () => applyView('chart'));
+      tabPresent.addEventListener('click', () => applyView('present'));
+
+      // ==================== TAB 1: CONTENT ====================
+      function renderChapterStrip() {
+        chapterStrip.innerHTML = chapters.map((c) => `
+          <button type="button" class="ch-pill ${c.id === activeChId ? 'active' : ''} ${masteredSet.has(c.id) ? 'mastered' : ''}" data-ch="${c.id}">
+            <span class="done-dot"></span><span>${c.short}</span>
+          </button>
+        `).join('');
+        chapterStrip.querySelectorAll('.ch-pill').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeChId = Number(btn.getAttribute('data-ch'));
+            setStore('ch', activeChId);
+            renderChapterStrip();
+            renderActiveChapter();
+          });
+        });
+      }
+
+      function renderActiveChapter() {
+        const ch = chapters.find((c) => c.id === activeChId) || chapters[0];
+        if (!selectedAnswers[ch.id]) selectedAnswers[ch.id] = {};
+
+        const blocksHtml = ch.blocks.map((b, idx) => `
+          <section class="content-block">
+            <div class="block-head"><span class="block-badge">${fa(idx + 1)}</span><h3>${b.heading}</h3></div>
+            ${b.text ? `<p class="block-text">${b.text}</p>` : ''}
+            ${b.list ? `<ul class="block-list">${b.list.map((li) => `<li>${li}</li>`).join('')}</ul>` : ''}
+            ${b.example ? `<div class="example-callout">${b.example}</div>` : ''}
+          </section>
+        `).join('');
+
+        const quizHtml = ch.quiz.map((q, qi) => `
+          <div class="q-item" data-qi="${qi}">
+            <div class="q-text">${fa(qi + 1)}. ${q.q}</div>
+            <div class="q-opts">
+              ${q.opts.map((opt, oi) => `<button type="button" class="q-opt ${selectedAnswers[ch.id][qi] === oi ? 'selected' : ''}" data-qi="${qi}" data-oi="${oi}">${opt}</button>`).join('')}
+            </div>
+          </div>
+        `).join('');
+
+        chapterStage.innerHTML = `
+          <div class="ch-header">
+            <div>
+              <div class="ch-num-tag">مرحله دوم · فصل ${fa(ch.id)} از ۳</div>
+              <h2 class="ch-title">${ch.title}</h2>
+              <div class="ch-ar-title">${ch.arTitle}</div>
+            </div>
+            <button type="button" class="launch-present-btn" id="launchPresentFromCh">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+              <span>پخش نمایش این فصل</span>
+            </button>
+          </div>
+          ${blocksHtml}
+          <details class="ar-drawer">
+            <summary>
+              <span>متن عربی کتاب در این فصل (تصحیح زارعی سبزواری)</span>
+              <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="ar-body" dir="rtl" lang="ar">${ch.bookText}</div>
+          </details>
+          <div class="quiz-box">
+            <div class="quiz-top"><h4>سنجش کوتاه فصل ${fa(ch.id)}</h4><span class="quiz-count">${fa(ch.quiz.length)} پرسش امتحانی</span></div>
+            ${quizHtml}
+            <div class="quiz-actions">
+              <button type="button" class="btn-primary" id="gradeQuizBtn">بررسی پاسخ‌ها</button>
+              <button type="button" class="btn-ghost" id="resetQuizBtn">پاک کردن</button>
+            </div>
+            <div class="quiz-result" id="quizResult"></div>
+          </div>
+        `;
+
+        document.getElementById('launchPresentFromCh').addEventListener('click', () => {
+          knChId = ch.id; knSceneIdx = 0; knStep = 0; applyView('present');
+        });
+
+        chapterStage.querySelectorAll('.q-opt').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const qi = Number(btn.getAttribute('data-qi'));
+            const oi = Number(btn.getAttribute('data-oi'));
+            selectedAnswers[ch.id][qi] = oi;
+            btn.parentElement.querySelectorAll('.q-opt').forEach((o) => o.classList.remove('selected', 'correct', 'wrong'));
+            btn.classList.add('selected');
+          });
+        });
+
+        document.getElementById('gradeQuizBtn').addEventListener('click', () => {
+          let correct = 0;
+          const missed = [];
+          ch.quiz.forEach((q, qi) => {
+            const chosen = selectedAnswers[ch.id][qi];
+            const itemEl = chapterStage.querySelector(`.q-item[data-qi="${qi}"]`);
+            itemEl.querySelectorAll('.q-opt').forEach((o, oi) => {
+              o.classList.remove('correct', 'wrong');
+              if (oi === q.ans) o.classList.add('correct');
+              else if (oi === chosen) o.classList.add('wrong');
+            });
+            if (chosen === q.ans) correct++;
+            else missed.push(q.topic);
+          });
+          const resEl = document.getElementById('quizResult');
+          resEl.classList.add('show');
+          if (correct === ch.quiz.length) {
+            masteredSet.add(ch.id);
+            setStore('mastered', JSON.stringify(Array.from(masteredSet)));
+            renderChapterStrip();
+            resEl.className = 'quiz-result show pass';
+            resEl.innerHTML = `<strong>عالی! ${fa(correct)} از ${fa(ch.quiz.length)} درست.</strong> این فصل کاملاً جا افتاده.`;
+          } else {
+            resEl.className = 'quiz-result show warn';
+            resEl.innerHTML = `<strong>امتیاز: ${fa(correct)} از ${fa(ch.quiz.length)}.</strong> این بخش‌ها را یک بار دیگر ببین: <strong>${missed.join(' · ')}</strong>.`;
+          }
+        });
+
+        document.getElementById('resetQuizBtn').addEventListener('click', () => {
+          selectedAnswers[ch.id] = {};
+          renderActiveChapter();
+        });
+
+        prevChBtn.disabled = ch.id === 1;
+        nextChBtn.disabled = ch.id === chapters.length;
+        prevChBtn.style.opacity = ch.id === 1 ? '0.4' : '1';
+        nextChBtn.style.opacity = ch.id === chapters.length ? '0.4' : '1';
+      }
+
+      prevChBtn.addEventListener('click', () => {
+        if (activeChId > 1) { activeChId--; setStore('ch', activeChId); renderChapterStrip(); renderActiveChapter(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+      });
+      nextChBtn.addEventListener('click', () => {
+        if (activeChId < chapters.length) { activeChId++; setStore('ch', activeChId); renderChapterStrip(); renderActiveChapter(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+      });
+
+      // ==================== TAB 2: HARMONIOUS GLACIAL SAPPHIRE RTL TREE DIAGRAM ====================
+      const diagramFilters = document.getElementById('diagramFilters');
+      const diagramViewport = document.getElementById('diagramViewport');
+      const diagramCanvas = document.getElementById('diagramCanvas');
+      const stageDiagramSvg = document.getElementById('stageDiagramSvg');
+      const zoomOutBtn = document.getElementById('zoomOutBtn');
+      const zoomResetBtn = document.getElementById('zoomResetBtn');
+      const zoomInBtn = document.getElementById('zoomInBtn');
+      const inspTitle = document.getElementById('inspTitle');
+      const inspSub = document.getElementById('inspSub');
+      const inspJumpBtn = document.getElementById('inspJumpBtn');
+      const inspPresentBtn = document.getElementById('inspPresentBtn');
+
+      let diagramFocus = 0;
+      let diagramZoom = 1;
+      let inspChId = 1;
+
+      function applyDiagramZoom() {
+        diagramCanvas.style.transform = `scale(${diagramZoom})`;
+        zoomResetBtn.textContent = fa(Math.round(diagramZoom * 100)) + '٪';
+      }
+      zoomInBtn.addEventListener('click', () => { diagramZoom = Math.min(1.5, Number((diagramZoom + 0.15).toFixed(2))); applyDiagramZoom(); });
+      zoomOutBtn.addEventListener('click', () => { diagramZoom = Math.max(0.65, Number((diagramZoom - 0.15).toFixed(2))); applyDiagramZoom(); });
+      zoomResetBtn.addEventListener('click', () => { diagramZoom = 1; applyDiagramZoom(); });
+
+      (function enablePan() {
+        let down = false, sx = 0, sy = 0, sl = 0, st = 0;
+        diagramViewport.addEventListener('pointerdown', (e) => {
+          if (e.button !== 0 || e.pointerType === 'touch') return;
+          down = true; sx = e.clientX; sy = e.clientY; sl = diagramViewport.scrollLeft; st = diagramViewport.scrollTop;
+          diagramViewport.classList.add('is-panning');
+        });
+        window.addEventListener('pointermove', (e) => {
+          if (!down) return;
+          const dx = e.clientX - sx, dy = e.clientY - sy;
+          if (Math.abs(dx) > 2 || Math.abs(dy) > 2) {
+            diagramViewport.scrollLeft = sl - dx;
+            diagramViewport.scrollTop = st - dy;
+          }
+        }, { passive: true });
+        function stop() { if (!down) return; down = false; diagramViewport.classList.remove('is-panning'); }
+        window.addEventListener('pointerup', stop);
+        window.addEventListener('pointercancel', stop);
+        window.addEventListener('blur', stop);
+      })();
+
+      function renderDiagramFilters() {
+        const items = [{ id: 0, label: 'همه‌ی مرحله ۲' }, ...chapters.map((c) => ({ id: c.id, label: c.short }))];
+        diagramFilters.innerHTML = items.map((it) => `
+          <button type="button" class="filter-pill ${diagramFocus === it.id ? 'active' : ''}" data-f="${it.id}">${it.label}</button>
+        `).join('');
+        diagramFilters.querySelectorAll('.filter-pill').forEach((b) => {
+          b.addEventListener('click', () => {
+            diagramFocus = Number(b.getAttribute('data-f'));
+            renderDiagramFilters();
+            renderDiagram();
+          });
+        });
+      }
+
+      function renderDiagram() {
+        const visibleChs = diagramFocus === 0 ? chapters : chapters.filter((c) => c.id === diagramFocus);
+        const totalLeaves = visibleChs.reduce((acc, c) => acc + c.chart.length, 0);
+        const leafH = 62, leafGap = 16, chGap = 24;
+        const svgW = 1020;
+        const svgH = Math.max(360, totalLeaves * (leafH + leafGap) + (visibleChs.length - 1) * chGap + 56);
+
+        stageDiagramSvg.setAttribute('viewBox', `0 0 ${svgW} ${svgH}`);
+        stageDiagramSvg.setAttribute('width', String(svgW));
+        stageDiagramSvg.setAttribute('height', String(svgH));
+
+        const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+        const lineCol = isLight ? 'rgba(39, 93, 179, 0.36)' : 'rgba(130, 180, 255, 0.34)';
+        const nodeBg = isLight ? '#ffffff' : '#0f1522';
+        const textCol = isLight ? '#121a28' : '#f2f5fa';
+        const subCol = isLight ? '#51627c' : 'rgba(202, 214, 232, 0.66)';
+        const chColors = isLight ? ['#275db3', '#3b73a8', '#2a7b8c'] : ['#82b4ff', '#a7c2e6', '#86cad8'];
+
+        const rootX = 810, rootW = 185, rootH = 74, rootY = (svgH - rootH) / 2;
+        const chX = 520, chW = 220, chH = 56;
+        const lx = 24, lw = 425;
+
+        let out = '';
+        let cursorY = 28;
+
+        visibleChs.forEach((ch) => {
+          const accent = chColors[(ch.id - 1) % chColors.length];
+          const groupStartY = cursorY;
+          const groupHeight = ch.chart.length * leafH + (ch.chart.length - 1) * leafGap;
+          const chY = groupStartY + (groupHeight - chH) / 2;
+
+          const rStartX = rootX, rStartY = rootY + rootH / 2;
+          const cEndX = chX + chW, cEndY = chY + chH / 2;
+          out += `<path d="M ${rStartX} ${rStartY} C ${rStartX - 38} ${rStartY}, ${cEndX + 38} ${cEndY}, ${cEndX} ${cEndY}" fill="none" stroke="${lineCol}" stroke-width="2" />`;
+
+          ch.chart.forEach((leaf, li) => {
+            const ly = groupStartY + li * (leafH + leafGap);
+            const cStartX = chX, cStartY = chY + chH / 2;
+            const lEndX = lx + lw, lEndY = ly + leafH / 2;
+            out += `<path d="M ${cStartX} ${cStartY} C ${cStartX - 34} ${cStartY}, ${lEndX + 34} ${lEndY}, ${lEndX} ${lEndY}" fill="none" stroke="${accent}" stroke-opacity="0.46" stroke-width="1.8" />`;
+
+            const cx = lx + lw / 2;
+            out += `
+              <g class="svg-node" data-ch="${ch.id}" data-title="${leaf.title.replace(/"/g, '&quot;')}" data-sub="${leaf.sub.replace(/"/g, '&quot;')}" style="cursor:pointer">
+                <rect x="${lx}" y="${ly}" width="${lw}" height="${leafH}" rx="18" fill="${nodeBg}" stroke="${accent}" stroke-opacity="0.46" stroke-width="1.3" />
+                <text x="${cx}" y="${ly + 26}" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="${textCol}" font-family="Vazirmatn, sans-serif" font-size="13.2" font-weight="700">${leaf.title}</text>
+                <text x="${cx}" y="${ly + 46}" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="${subCol}" font-family="Vazirmatn, sans-serif" font-size="11.2">${leaf.sub}</text>
+              </g>
+            `;
+          });
+
+          out += `
+            <g class="svg-node" data-ch="${ch.id}" data-title="${ch.title.replace(/"/g, '&quot;')}" data-sub="${ch.arTitle.replace(/"/g, '&quot;')}" style="cursor:pointer">
+              <rect x="${chX}" y="${chY}" width="${chW}" height="${chH}" rx="22" fill="${nodeBg}" stroke="${accent}" stroke-width="2" />
+              <text x="${chX + chW / 2}" y="${chY + 33}" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="${textCol}" font-family="Vazirmatn, sans-serif" font-size="13.5" font-weight="800">${ch.short}</text>
+            </g>
+          `;
+
+          cursorY += groupHeight + chGap + leafGap;
+        });
+
+        out += `
+          <g class="svg-node" data-ch="1" data-title="مرحله دوم: وجود مستقل و رابط" data-sub="شامل ۳ فصل: تقسیم به مستقل و رابط · کیفیت اختلاف آن دو · تقسیم مستقل به لنفسه و لغیره" style="cursor:pointer">
+            <rect x="${rootX}" y="${rootY}" width="${rootW}" height="${rootH}" rx="26" fill="${nodeBg}" stroke="${chColors[0]}" stroke-width="2.2" />
+            <text x="${rootX + rootW / 2}" y="${rootY + 32}" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="${textCol}" font-family="Vazirmatn, sans-serif" font-size="15" font-weight="800">مرحله دوم</text>
+            <text x="${rootX + rootW / 2}" y="${rootY + 53}" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="${subCol}" font-family="Vazirmatn, sans-serif" font-size="11.5">وجود مستقل و رابط</text>
+          </g>
+        `;
+
+        stageDiagramSvg.innerHTML = out;
+        stageDiagramSvg.querySelectorAll('.svg-node').forEach((g) => {
+          g.addEventListener('click', () => {
+            stageDiagramSvg.querySelectorAll('.svg-node.is-selected').forEach((el) => el.classList.remove('is-selected'));
+            g.classList.add('is-selected');
+            inspChId = Number(g.getAttribute('data-ch')) || 1;
+            inspTitle.textContent = g.getAttribute('data-title');
+            inspSub.textContent = g.getAttribute('data-sub');
+          });
+        });
+
+        diagramViewport.scrollLeft = Math.max(0, diagramViewport.scrollWidth - diagramViewport.clientWidth);
+      }
+
+      inspJumpBtn.addEventListener('click', () => {
+        activeChId = inspChId; setStore('ch', activeChId); renderChapterStrip(); renderActiveChapter(); applyView('content');
+      });
+      inspPresentBtn.addEventListener('click', () => {
+        knChId = inspChId; knSceneIdx = 0; knStep = 0; applyView('present');
+      });
+
+      // ==================== TAB 3: LIVING MONOCHROME APPLE KEYNOTE MOTION ENGINE ====================
+      const keynoteWrap = document.getElementById('keynoteWrap');
+      const knStudioLight = document.getElementById('knStudioLight');
+      const knChPills = document.getElementById('knChPills');
+      const knFullscreenBtn = document.getElementById('knFullscreenBtn');
+      const knProgressBar = document.getElementById('knProgressBar');
+      const knStage = document.getElementById('knStage');
+      const knHeroAnchor = document.getElementById('knHeroAnchor');
+      const knHeroBlock = document.getElementById('knHeroBlock');
+      const knKicker = document.getElementById('knKicker');
+      const knTitle = document.getElementById('knTitle');
+      const knArSub = document.getElementById('knArSub');
+      const knCenterArena = document.getElementById('knCenterArena');
+      const knCopyStage = document.getElementById('knCopyStage');
+      const knMotionSlot = document.getElementById('knMotionSlot');
+      const knDots = document.getElementById('knDots');
+      const knMetaText = document.getElementById('knMetaText');
+      const knPrevBtn = document.getElementById('knPrevBtn');
+      const knNextBtn = document.getElementById('knNextBtn');
+
+      // Bespoke 60FPS Living Monochrome Motion Graphics (Pure Black · White · Titanium Silver)
+      function buildLivingMotion(id) {
+        const W = '#ffffff';
+        const S = 'rgba(214, 222, 234, 0.72)';
+        const D = 'rgba(255, 255, 255, 0.24)';
+        const F = 'rgba(255, 255, 255, 0.05)';
+
+        switch (id) {
+          case 'ch1_split':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <line class="m-draw" style="--d:0.05s" x1="300" y1="20" x2="300" y2="124" stroke="${D}" stroke-width="1"/>
+              <g class="m-slide-r" style="--d:0.12s">
+                <circle cx="448" cy="70" r="46" fill="none" stroke="${W}" stroke-opacity="0.16" stroke-dasharray="3 7" class="m-orbit"/>
+                <circle cx="448" cy="70" r="34" fill="${F}" stroke="${W}" stroke-opacity="0.86" stroke-width="1.5"/>
+                <text x="448" y="67" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">مستقل</text>
+                <text x="448" y="85" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="10.5">فی نفسه</text>
+              </g>
+              <g class="m-slide-l" style="--d:0.20s">
+                <circle cx="152" cy="70" r="34" fill="none" stroke="${W}" stroke-opacity="0.44" stroke-dasharray="5 5" stroke-width="1.3"/>
+                <circle cx="152" cy="70" r="44" fill="none" stroke="${W}" stroke-opacity="0.18" class="m-ripple"/>
+                <text x="152" y="67" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">رابط</text>
+                <text x="152" y="85" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="10.5">فی غیره</text>
+              </g>
+            </svg>`;
+
+          case 'ch1_link':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <g class="m-slide-r" style="--d:0.05s">
+                <circle cx="496" cy="72" r="38" fill="${F}" stroke="${W}" stroke-opacity="0.80" stroke-width="1.4"/>
+                <text x="496" y="77" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="15" font-weight="800">زید</text>
+              </g>
+              <g class="m-slide-l" style="--d:0.08s">
+                <circle cx="104" cy="72" r="38" fill="${F}" stroke="${W}" stroke-opacity="0.80" stroke-width="1.4"/>
+                <text x="104" y="77" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">ایستادن</text>
+              </g>
+              <path class="m-draw" style="--d:0.32s" d="M 458 72 L 142 72" stroke="${W}" stroke-opacity="0.32" stroke-width="1.2"/>
+              <path class="m-flow" d="M 458 72 L 142 72" stroke="${W}" stroke-width="2.2" stroke-linecap="round"/>
+              <g class="m-pop" style="--d:0.54s">
+                <rect x="234" y="52" width="132" height="40" rx="20" fill="#05070b" stroke="${W}" stroke-opacity="0.72" stroke-width="1.2"/>
+                <text x="300" y="77" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="800">وجودِ رابط</text>
+              </g>
+            </svg>`;
+
+          case 'ch1_union':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <g class="m-merge-r">
+                <circle cx="344" cy="68" r="46" fill="${F}" stroke="${W}" stroke-opacity="0.65" stroke-width="1.3"/>
+                <text x="366" y="73" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">طرف ۱</text>
+              </g>
+              <g class="m-merge-l">
+                <circle cx="256" cy="68" r="46" fill="${F}" stroke="${W}" stroke-opacity="0.65" stroke-width="1.3"/>
+                <text x="234" y="73" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">طرف ۲</text>
+              </g>
+              <circle cx="300" cy="68" r="10" fill="none" stroke="${W}" stroke-opacity="0.6" class="m-ripple"/>
+              <circle cx="300" cy="68" r="5" fill="${W}" class="m-pop" style="--d:0.55s"/>
+              <text class="m-pop" style="--d:0.68s" x="300" y="134" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">اتحاد وجودی در متن دو طرف</text>
+            </svg>`;
+
+          case 'ch1_gap3':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <g class="m-slide-r" style="--d:0.05s">
+                <rect x="478" y="30" width="72" height="78" rx="18" fill="${F}" stroke="${W}" stroke-opacity="0.82" stroke-width="1.4"/>
+                <text x="514" y="74" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">زید</text>
+              </g>
+              <g class="m-slide-l" style="--d:0.05s">
+                <rect x="50" y="30" width="72" height="78" rx="18" fill="${F}" stroke="${W}" stroke-opacity="0.82" stroke-width="1.4"/>
+                <text x="86" y="74" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">ایستادن</text>
+              </g>
+              <g class="m-pop" style="--d:0.32s">
+                <rect x="262" y="34" width="76" height="70" rx="18" fill="${F}" stroke="${W}" stroke-opacity="0.52" stroke-dasharray="4 4" stroke-width="1.3"/>
+                <text x="300" y="74" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="700">رابط ۱</text>
+              </g>
+              <g class="m-pop" style="--d:0.56s">
+                <line x1="354" y1="69" x2="462" y2="69" stroke="${D}" stroke-dasharray="3 5" stroke-width="1.4"/>
+                <line x1="138" y1="69" x2="246" y2="69" stroke="${D}" stroke-dasharray="3 5" stroke-width="1.4"/>
+                <text x="408" y="60" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">شکاف خالی</text>
+                <text x="192" y="60" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">شکاف خالی</text>
+              </g>
+            </svg>`;
+
+          case 'ch1_regress':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <line class="m-draw" style="--d:0.02s" x1="540" y1="24" x2="540" y2="108" stroke="${W}" stroke-width="2.5"/>
+              <line class="m-draw" style="--d:0.02s" x1="60" y1="24" x2="60" y2="108" stroke="${W}" stroke-width="2.5"/>
+              <path class="m-draw" style="--d:0.12s" d="M 76 66 L 524 66" stroke="${D}" stroke-width="1"/>
+              <!-- Wave 1: 1 center node -->
+              <circle class="m-pop" style="--d:0.18s" cx="300" cy="66" r="13" fill="#05070b" stroke="${W}" stroke-width="1.6"/>
+              <!-- Wave 2: 2 new nodes (5 total) -->
+              <circle class="m-pop" style="--d:0.46s" cx="420" cy="66" r="9.5" fill="#05070b" stroke="${W}" stroke-opacity="0.86" stroke-width="1.4"/>
+              <circle class="m-pop" style="--d:0.46s" cx="180" cy="66" r="9.5" fill="#05070b" stroke="${W}" stroke-opacity="0.86" stroke-width="1.4"/>
+              <!-- Wave 3: 4 new nodes (9 total) -->
+              <circle class="m-pop" style="--d:0.78s" cx="480" cy="66" r="6" fill="${W}" fill-opacity="0.82"/>
+              <circle class="m-pop" style="--d:0.78s" cx="360" cy="66" r="6" fill="${W}" fill-opacity="0.82"/>
+              <circle class="m-pop" style="--d:0.78s" cx="240" cy="66" r="6" fill="${W}" fill-opacity="0.82"/>
+              <circle class="m-pop" style="--d:0.78s" cx="120" cy="66" r="6" fill="${W}" fill-opacity="0.82"/>
+              <!-- Wave 4: 8 micro nodes -> infinity -->
+              <g class="m-pop" style="--d:1.12s">
+                <circle cx="510" cy="66" r="3" fill="${S}"/><circle cx="450" cy="66" r="3" fill="${S}"/>
+                <circle cx="390" cy="66" r="3" fill="${S}"/><circle cx="330" cy="66" r="3" fill="${S}"/>
+                <circle cx="270" cy="66" r="3" fill="${S}"/><circle cx="210" cy="66" r="3" fill="${S}"/>
+                <circle cx="150" cy="66" r="3" fill="${S}"/><circle cx="90" cy="66" r="3" fill="${S}"/>
+              </g>
+              <text class="m-pop" style="--d:1.25s" x="300" y="132" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="800">۳  ←  ۵  ←  ۹  ←  ۱۷  ←  ∞  (تسلسل محصور = محال)</text>
+            </svg>`;
+
+          case 'ch1_seamless':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <line class="m-draw" style="--d:0.05s" x1="520" y1="26" x2="520" y2="108" stroke="${W}" stroke-width="2.2"/>
+              <line class="m-draw" style="--d:0.05s" x1="80" y1="26" x2="80" y2="108" stroke="${W}" stroke-width="2.2"/>
+              <path class="m-draw" style="--d:0.22s" d="M 520 67 C 430 16, 366 118, 300 67 C 234 16, 170 118, 80 67" fill="none" stroke="${W}" stroke-opacity="0.34" stroke-width="2"/>
+              <path class="m-flow" d="M 520 67 C 430 16, 366 118, 300 67 C 234 16, 170 118, 80 67" fill="none" stroke="${W}" stroke-width="2.6" stroke-linecap="round"/>
+              <text class="m-pop" style="--d:0.55s" x="300" y="134" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">ربط پیوسته در متن دو طرف — بدون هیچ شکاف</text>
+            </svg>`;
+
+          case 'ch1_vessel':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <g class="m-slide-r" style="--d:0.06s">
+                <rect x="326" y="20" width="234" height="96" rx="26" fill="${F}" stroke="${W}" stroke-opacity="0.58" stroke-width="1.2"/>
+                <text x="443" y="48" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="700">وعاءِ خارج</text>
+                <circle cx="504" cy="84" r="6" fill="${W}"/><circle cx="382" cy="84" r="6" fill="${W}"/>
+                <path class="m-flow" d="M 498 84 L 388 84" stroke="${W}" stroke-width="1.8"/>
+              </g>
+              <g class="m-slide-l" style="--d:0.18s">
+                <rect x="40" y="20" width="234" height="96" rx="26" fill="${F}" stroke="${W}" stroke-opacity="0.34" stroke-width="1.2"/>
+                <text x="157" y="48" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5" font-weight="700">وعاءِ ذهن</text>
+                <circle cx="218" cy="84" r="6" fill="${S}"/><circle cx="96" cy="84" r="6" fill="${S}"/>
+                <path class="m-flow" d="M 212 84 L 102 84" stroke="${S}" stroke-width="1.8"/>
+              </g>
+            </svg>`;
+
+          case 'ch1_mirror':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <circle cx="300" cy="64" r="46" fill="none" stroke="${W}" stroke-opacity="0.18" stroke-dasharray="4 8" class="m-orbit"/>
+              <g class="m-pop" style="--d:0.08s">
+                <circle cx="300" cy="64" r="34" fill="${F}" stroke="${W}" stroke-width="1.5"/>
+                <text x="300" y="69" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">انسان</text>
+              </g>
+              <path class="m-draw" style="--d:0.35s" d="M 336 48 C 398 18, 398 110, 336 80" fill="none" stroke="${W}" stroke-opacity="0.52" stroke-dasharray="4 4" stroke-width="1.4"/>
+              <text class="m-pop" style="--d:0.55s" x="300" y="132" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">نسبتِ شیء با خودش تنها به اعتبار ذهن است</text>
+            </svg>`;
+
+          case 'ch1_void':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <g class="m-slide-r" style="--d:0.06s">
+                <circle cx="424" cy="68" r="34" fill="${F}" stroke="${W}" stroke-opacity="0.80" stroke-width="1.4"/>
+                <text x="424" y="73" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">موضوع</text>
+              </g>
+              <path class="m-draw" style="--d:0.30s" d="M 390 68 L 314 68" stroke="${W}" stroke-width="1.6"/>
+              <g class="m-pop" style="--d:0.52s">
+                <line x1="292" y1="56" x2="308" y2="80" stroke="${W}" stroke-width="1.6"/>
+                <line x1="308" y1="56" x2="292" y2="80" stroke="${W}" stroke-width="1.6"/>
+              </g>
+              <g class="m-dissolve">
+                <circle cx="176" cy="68" r="34" fill="none" stroke="${D}" stroke-dasharray="3 6" stroke-width="1.4"/>
+                <text x="176" y="73" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13.5">عدم</text>
+              </g>
+            </svg>`;
+
+          case 'ch1_no_quiddity':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <g class="m-pop" style="--d:0.06s">
+                <rect x="294" y="26" width="256" height="84" rx="24" fill="${F}" stroke="${W}" stroke-opacity="0.72" stroke-width="1.3"/>
+                <text x="422" y="61" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">چارچوبِ ماهیت</text>
+                <text x="422" y="86" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">مفهوم مستقل در پاسخ «ما هو»</text>
+              </g>
+              <g class="m-slide-l" style="--d:0.36s">
+                <rect x="52" y="38" width="190" height="60" rx="30" fill="none" stroke="${D}" stroke-dasharray="4 5" stroke-width="1.3"/>
+                <text x="147" y="73" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5">وجود رابط (بیرون از چارچوب)</text>
+              </g>
+            </svg>`;
+
+          case 'ch2_lens':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <circle cx="300" cy="70" r="28" fill="${F}" stroke="${W}" stroke-width="1.6"/>
+              <text x="300" y="75" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12" font-weight="800">یک وجود</text>
+              <path class="m-draw" style="--d:0.15s" d="M 328 70 L 478 70 M 272 70 L 122 70" stroke="${D}" stroke-width="1.2"/>
+              <text x="488" y="74" text-anchor="start" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="700">مستقل</text>
+              <text x="112" y="74" text-anchor="end" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="700">رابط</text>
+              <!-- Sweeping optical focus reticle -->
+              <g class="m-reticle">
+                <rect x="266" y="36" width="68" height="68" rx="18" fill="none" stroke="${W}" stroke-opacity="0.72" stroke-dasharray="10 14" stroke-width="1.4"/>
+              </g>
+            </svg>`;
+
+          case 'ch2_tether':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <!-- Live Cinematic Camera Pull-Back revealing the Origin (علت) -->
+              <g class="m-cam-pull">
+                <circle cx="492" cy="72" r="46" fill="none" stroke="${W}" stroke-opacity="0.22" class="m-ripple"/>
+                <circle cx="492" cy="72" r="36" fill="rgba(255,255,255,0.12)" stroke="${W}" stroke-width="1.8"/>
+                <text x="492" y="77" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">علت</text>
+
+                <path class="m-draw" style="--d:0.55s" d="M 456 72 L 284 72" stroke="${W}" stroke-opacity="0.32" stroke-width="1.2"/>
+                <path class="m-flow" d="M 456 72 L 284 72" stroke="${W}" stroke-width="2"/>
+                <path class="m-draw" style="--d:0.65s" d="M 456 72 C 368 14, 210 14, 140 50" fill="none" stroke="${W}" stroke-opacity="0.58" stroke-width="1.5"/>
+
+                <circle cx="256" cy="72" r="28" fill="${F}" stroke="${W}" stroke-opacity="0.72" stroke-width="1.3"/>
+                <text x="256" y="77" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12">معلول ۱</text>
+                <circle cx="114" cy="72" r="28" fill="${F}" stroke="${W}" stroke-opacity="0.72" stroke-width="1.3"/>
+                <text x="114" y="77" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12">معلول ۲</text>
+              </g>
+            </svg>`;
+
+          case 'ch2_wave':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <path class="m-draw" style="--d:0.06s" d="M 54 84 Q 130 22, 206 84 T 358 84 T 510 84" fill="none" stroke="${W}" stroke-opacity="0.32" stroke-width="1.6"/>
+              <path class="m-wave-drift" d="M 54 84 Q 130 22, 206 84 T 358 84 T 510 84" fill="none" stroke="${W}" stroke-width="2.2" stroke-linecap="round"/>
+              <line x1="54" y1="106" x2="546" y2="106" stroke="${D}" stroke-width="1"/>
+              <text class="m-pop" style="--d:0.42s" x="300" y="132" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">موج در کنار موج مستقل، اما در نسبت با دریا عینِ وابستگی است</text>
+            </svg>`;
+
+          case 'ch2_prism':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <g class="m-orbit" style="animation-duration:22s">
+                <polygon points="300,20 352,72 300,124 248,72" fill="${F}" stroke="${W}" stroke-opacity="0.58" stroke-width="1.3"/>
+              </g>
+              <text x="300" y="77" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="800">مفهوم</text>
+              <path class="m-draw" style="--d:0.25s" d="M 366 72 L 474 72 M 234 72 L 126 72" stroke="${D}" stroke-dasharray="4 4" stroke-width="1.4"/>
+              <text class="m-slide-r" style="--d:0.35s" x="484" y="76" text-anchor="start" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">تابعِ مستقل</text>
+              <text class="m-slide-l" style="--d:0.35s" x="116" y="76" text-anchor="end" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">تابعِ رابط</text>
+            </svg>`;
+
+          case 'ch2_poles':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <g class="m-slide-r" style="--d:0.06s">
+                <rect x="326" y="22" width="234" height="96" rx="24" fill="${F}" stroke="${W}" stroke-opacity="0.48" stroke-width="1.2"/>
+                <text x="443" y="52" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="700">رابطِ دوطرفه (بطرفین)</text>
+                <circle cx="504" cy="86" r="6" fill="${W}"/><circle cx="382" cy="86" r="6" fill="${W}"/>
+                <path class="m-flow" d="M 498 86 L 388 86" stroke="${W}" stroke-width="1.8"/>
+              </g>
+              <g class="m-slide-l" style="--d:0.18s">
+                <rect x="40" y="22" width="234" height="96" rx="24" fill="${F}" stroke="${W}" stroke-opacity="0.86" stroke-width="1.4"/>
+                <text x="157" y="52" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="800">رابطِ یک‌طرفه (بطرف واحد)</text>
+                <circle cx="218" cy="86" r="8" fill="${W}"/>
+                <path class="m-flow" d="M 210 86 L 96 86" stroke="${W}" stroke-width="2"/>
+                <circle cx="96" cy="86" r="3.5" fill="none" stroke="${S}" stroke-width="1.2"/>
+              </g>
+            </svg>`;
+
+          case 'ch2_unity':
+            return `<svg dir="ltr" viewBox="0 0 600 154">
+              <circle cx="300" cy="77" r="64" fill="none" stroke="${D}" stroke-dasharray="2 7" class="m-orbit"/>
+              <path class="m-draw" style="--d:0.18s" d="M 300 77 L 512 77 M 300 77 L 88 77 M 300 77 L 456 22 M 300 77 L 144 22 M 300 77 L 456 132 M 300 77 L 144 132" stroke="${W}" stroke-opacity="0.34" stroke-width="1.2"/>
+              <g class="m-pop" style="--d:0.65s">
+                <circle cx="512" cy="77" r="4.5" fill="${S}"/><circle cx="88" cy="77" r="4.5" fill="${S}"/>
+                <circle cx="456" cy="22" r="4" fill="${S}"/><circle cx="144" cy="22" r="4" fill="${S}"/>
+                <circle cx="456" cy="132" r="4" fill="${S}"/><circle cx="144" cy="132" r="4" fill="${S}"/>
+              </g>
+              <circle cx="300" cy="77" r="44" fill="none" stroke="${W}" stroke-opacity="0.32" class="m-ripple"/>
+              <g class="m-pop" style="--d:0.06s">
+                <circle cx="300" cy="77" r="39" fill="rgba(255,255,255,0.13)" stroke="${W}" stroke-width="1.9"/>
+                <text x="300" y="82" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="900">واجب‌الوجود</text>
+              </g>
+            </svg>`;
+
+          case 'ch3_self':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <g class="m-slide-r" style="--d:0.06s">
+                <circle cx="392" cy="72" r="38" fill="${F}" stroke="${W}" stroke-width="1.5"/>
+                <text x="392" y="77" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14.5" font-weight="800">انسان</text>
+              </g>
+              <path class="m-draw" style="--d:0.32s" d="M 354 72 L 246 72" stroke="${W}" stroke-width="1.8"/>
+              <g class="m-dissolve">
+                <rect x="116" y="46" width="126" height="52" rx="26" fill="none" stroke="${D}" stroke-dasharray="4 4" stroke-width="1.3"/>
+                <text x="179" y="77" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5">عدمِ خود</text>
+              </g>
+            </svg>`;
+
+          case 'ch3_dual':
+            return `<svg dir="ltr" viewBox="0 0 600 148">
+              <g class="m-pop" style="--d:0.06s">
+                <circle cx="464" cy="74" r="36" fill="rgba(255,255,255,0.08)" stroke="${W}" stroke-width="1.6"/>
+                <text x="464" y="79" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="800">وجودِ ناعت</text>
+              </g>
+              <path class="m-draw" style="--d:0.28s" d="M 428 60 L 274 36" stroke="${W}" stroke-width="1.6"/>
+              <path class="m-draw" style="--d:0.42s" d="M 428 88 L 274 112" stroke="${W}" stroke-opacity="0.72" stroke-width="1.6"/>
+              <g class="m-slide-l" style="--d:0.50s">
+                <rect x="74" y="14" width="196" height="44" rx="22" fill="${F}" stroke="${W}" stroke-opacity="0.65"/>
+                <text x="172" y="41" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12">۱. طرد عدمِ ماهیت خود</text>
+              </g>
+              <g class="m-slide-l" style="--d:0.64s">
+                <rect x="74" y="90" width="196" height="44" rx="22" fill="${F}" stroke="${W}" stroke-opacity="0.65"/>
+                <text x="172" y="117" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12">۲. طرد نقصِ زائد از غیر</text>
+              </g>
+            </svg>`;
+
+          case 'ch3_science':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <circle cx="446" cy="72" r="46" fill="none" stroke="${W}" stroke-opacity="0.22" class="m-ripple"/>
+              <g class="m-pop" style="--d:0.06s">
+                <circle cx="446" cy="72" r="38" fill="rgba(255,255,255,0.12)" stroke="${W}" stroke-width="1.7"/>
+                <text x="446" y="78" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="16" font-weight="900">علم</text>
+              </g>
+              <path class="m-draw" style="--d:0.28s" d="M 408 72 L 204 72" stroke="${W}" stroke-width="2.2"/>
+              <path class="m-flow" d="M 408 72 L 204 72" stroke="${W}" stroke-width="2.4"/>
+              <g class="m-dissolve">
+                <circle cx="156" cy="72" r="38" fill="none" stroke="${D}" stroke-dasharray="4 5" stroke-width="1.4"/>
+                <text x="156" y="77" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="14.5">جهل</text>
+              </g>
+            </svg>`;
+
+          case 'ch3_guard':
+          case 'ch3_impossible':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <g class="m-pop" style="--d:0.06s">
+                <circle cx="424" cy="72" r="32" fill="${F}" stroke="${W}" stroke-width="1.5"/>
+                <text x="424" y="77" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="800">۱ وجود</text>
+              </g>
+              <path class="m-draw" style="--d:0.24s" d="M 392 60 L 254 38 M 392 84 L 254 106" stroke="${D}" stroke-dasharray="4 5" stroke-width="1.5"/>
+              <g class="m-slide-l" style="--d:0.35s">
+                <rect x="112" y="18" width="136" height="40" rx="20" fill="none" stroke="${D}"/>
+                <text x="180" y="43" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">ماهیتِ مستقل ۱</text>
+                <rect x="112" y="86" width="136" height="40" rx="20" fill="none" stroke="${D}"/>
+                <text x="180" y="111" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">ماهیتِ مستقل ۲</text>
+              </g>
+              <g class="m-pop" style="--d:0.65s">
+                <rect x="288" y="56" width="66" height="32" rx="16" fill="#05070b" stroke="${W}" stroke-opacity="0.72"/>
+                <text x="321" y="77" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12" font-weight="800">محال</text>
+              </g>
+            </svg>`;
+
+          case 'ch3_araz':
+          case 'ch3_matter':
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <g class="m-slide-r" style="--d:0.08s">
+                <rect x="324" y="24" width="234" height="92" rx="24" fill="${F}" stroke="${W}" stroke-opacity="${id === 'ch3_araz' ? '0.90' : '0.26'}" stroke-width="${id === 'ch3_araz' ? '1.6' : '1.1'}"/>
+                <text x="441" y="62" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">اعراض</text>
+                <text x="441" y="88" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">شئونِ وجودِ جوهر</text>
+              </g>
+              <g class="m-slide-l" style="--d:0.18s">
+                <rect x="42" y="24" width="234" height="92" rx="24" fill="${F}" stroke="${W}" stroke-opacity="${id === 'ch3_matter' ? '0.90' : '0.26'}" stroke-width="${id === 'ch3_matter' ? '1.6' : '1.1'}"/>
+                <text x="159" y="62" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">صور نوعیه‌ی منطبعه</text>
+                <text x="159" y="88" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">کمال جوهری هیولا</text>
+              </g>
+            </svg>`;
+
+          default: // ch3_sawad / ch3_aswad
+            return `<svg dir="ltr" viewBox="0 0 600 144">
+              <g class="m-slide-r" style="--d:0.08s">
+                <rect x="324" y="24" width="234" height="92" rx="24" fill="${F}" stroke="${W}" stroke-opacity="${id === 'ch3_sawad' ? '0.90' : '0.26'}" stroke-width="${id === 'ch3_sawad' ? '1.6' : '1.1'}"/>
+                <text x="441" y="62" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">سَواد (خودِ سیاهی)</text>
+                <text x="441" y="88" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">ماهیتِ عرض است</text>
+              </g>
+              <g class="m-slide-l" style="--d:0.18s">
+                <rect x="42" y="24" width="234" height="92" rx="24" fill="${F}" stroke="${W}" stroke-opacity="${id === 'ch3_aswad' ? '0.90' : '0.26'}" stroke-dasharray="${id === 'ch3_aswad' ? '6 5' : 'none'}" stroke-width="${id === 'ch3_aswad' ? '1.6' : '1.1'}"/>
+                <text x="159" y="62" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">أَسوَد (سیاه‌بودنِ جسم)</text>
+                <text x="159" y="88" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">وصف ناعت · ماهیت نیست</text>
+              </g>
+              <line class="m-scan" x1="300" y1="16" x2="300" y2="124" stroke="${W}" stroke-opacity="0.28" stroke-width="1"/>
+            </svg>`;
+        }
+      }
+
+      // Compute exact pixel delta to center the Hero Title dead-center on Beat 0, then smoothly fly it to TOP-RIGHT on Beat >= 1!
+      function positionHeroTitle(isDocked, animateEntry) {
+        const anchorW = knHeroAnchor.clientWidth || 720;
+        const stageH = knStage.clientHeight || 520;
+        const blockW = knHeroBlock.offsetWidth || Math.min(540, anchorW);
+        const blockH = knHeroBlock.offsetHeight || 110;
+
+        if (!isDocked) {
+          // Dead-center inside stage (in RTL, block starts at right edge -> move LEFT by -(anchorW - blockW)/2)
+          const dx = -Math.max(0, (anchorW - blockW) / 2);
+          const dy = Math.max(40, (stageH - blockH) / 2 - 48);
+          knHeroBlock.classList.remove('is-docked');
+          knStage.classList.remove('is-open');
+          knStudioLight.style.setProperty('--lx', '50%');
+          knStudioLight.style.setProperty('--ly', '46%');
+
+          if (animateEntry) {
+            knHeroBlock.style.transition = 'none';
+            knHeroBlock.classList.add('is-entering');
+            knHeroBlock.style.transform = `translate3d(${dx.toFixed(1)}px, ${(dy + 22).toFixed(1)}px, 0) scale(0.92)`;
+            void knHeroBlock.offsetWidth;
+            knHeroBlock.style.transition = '';
+            knHeroBlock.classList.remove('is-entering');
+            knHeroBlock.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0) scale(1)`;
+          } else {
+            knHeroBlock.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0) scale(1)`;
+          }
+        } else {
+          // Magic Move to TOP-RIGHT (origin right top -> translate3d(0,0,0) scale(0.56))
+          knHeroBlock.classList.add('is-docked');
+          knStage.classList.add('is-open');
+          knStudioLight.style.setProperty('--lx', '50%');
+          knStudioLight.style.setProperty('--ly', '62%');
+          knHeroBlock.style.transform = 'translate3d(0px, 0px, 0) scale(0.56)';
+        }
+      }
+
+      let renderedSceneKey = '';
+      let renderedBeatIdx = -1;
+      let exitTimer = null;
+
+      function renderKeynote(forceSceneReset) {
+        if (exitTimer) { clearTimeout(exitTimer); exitTimer = null; }
+        knCenterArena.classList.remove('is-exiting');
+
+        const ch = chapters.find((c) => c.id === knChId) || chapters[0];
+        if (knSceneIdx >= ch.scenes.length) knSceneIdx = 0;
+        const scene = ch.scenes[knSceneIdx];
+        const totalSteps = 1 + scene.beats.length * 2; // 0=Title, then (Text, Motion) per beat
+        if (knStep >= totalSteps) knStep = totalSteps - 1;
+        if (knStep < 0) knStep = 0;
+
+        // Top chapter selector
+        knChPills.innerHTML = chapters.map((c) => `
+          <button type="button" class="kn-ch-btn ${c.id === knChId ? 'active' : ''}" data-kch="${c.id}">${c.short}</button>
+        `).join('');
+        knChPills.querySelectorAll('.kn-ch-btn').forEach((b) => {
+          b.addEventListener('click', (e) => {
+            e.stopPropagation();
+            knChId = Number(b.getAttribute('data-kch'));
+            knSceneIdx = 0; knStep = 0;
+            renderKeynote(true);
+          });
+        });
+
+        // Thin silver top progress bar
+        knProgressBar.innerHTML = ch.scenes.map((sc, si) => {
+          const scTotal = 1 + sc.beats.length * 2;
+          let pct = 0;
+          if (si < knSceneIdx) pct = 100;
+          else if (si === knSceneIdx) pct = Math.round(((knStep + 1) / scTotal) * 100);
+          return `<div class="kn-seg"><div class="kn-seg-fill" style="width:${pct}%"></div></div>`;
+        }).join('');
+
+        const sceneKey = `${knChId}_${knSceneIdx}`;
+        const isNewScene = forceSceneReset || sceneKey !== renderedSceneKey;
+
+        if (isNewScene) {
+          renderedSceneKey = sceneKey;
+          renderedBeatIdx = -1;
+          knKicker.textContent = scene.kicker;
+          knTitle.textContent = scene.title;
+          knArSub.textContent = scene.arSub || '';
+        }
+
+        // Bottom pips & minimal caption
+        knDots.innerHTML = Array.from({ length: totalSteps }, (_, i) => `<span class="kn-dot ${i === knStep ? 'on' : ''}"></span>`).join('');
+        const isVeryStart = knChId === 1 && knSceneIdx === 0 && knStep === 0;
+        knPrevBtn.style.opacity = isVeryStart ? '0.32' : '1';
+
+        if (knStep === 0) {
+          // STEP 0: Title emerges from blur dead-center; arena empty
+          renderedBeatIdx = -1;
+          knCopyStage.innerHTML = '';
+          knMotionSlot.innerHTML = '';
+          knMotionSlot.classList.remove('is-visible');
+          knCenterArena.classList.remove('has-motion');
+          knMetaText.textContent = 'برای شروع روی صحنه کلیک کن';
+          requestAnimationFrame(() => positionHeroTitle(false, isNewScene));
+          return;
+        }
+
+        // STEP >= 1: Title smoothly flies to Top-Right!
+        requestAnimationFrame(() => positionHeroTitle(true, false));
+
+        const beatIdx = Math.floor((knStep - 1) / 2);
+        const showMotion = (knStep - 1) % 2 === 1;
+        const beat = scene.beats[beatIdx];
+
+        knMetaText.textContent = `بخش ${fa(knSceneIdx + 1)} از ${fa(ch.scenes.length)}  ·  ${showMotion ? 'نمایش تصویر' : 'توضیح'} (${fa(beatIdx + 1)}/${fa(scene.beats.length)})`;
+
+        function mountBeatTextAndOptionalMotion() {
+          renderedBeatIdx = beatIdx;
+          knCopyStage.innerHTML = `
+            <span class="kn-tag kn-stagger-1">${beat.tag}</span>
+            <div class="kn-lead kn-stagger-2">${beat.lead}</div>
+            <p class="kn-desc kn-stagger-3">${beat.desc}</p>
+            ${beat.ar ? `<div class="kn-ar-quote kn-stagger-4" dir="rtl" lang="ar">${beat.ar}</div>` : ''}
+          `;
+          if (showMotion) {
+            knCenterArena.classList.add('has-motion');
+            knMotionSlot.innerHTML = buildLivingMotion(beat.schematic);
+            requestAnimationFrame(() => knMotionSlot.classList.add('is-visible'));
+          } else {
+            knCenterArena.classList.remove('has-motion');
+            knMotionSlot.classList.remove('is-visible');
+            knMotionSlot.innerHTML = '';
+          }
+        }
+
+        if (beatIdx !== renderedBeatIdx) {
+          if (renderedBeatIdx !== -1 && !isNewScene) {
+            // Smooth blur-out exit of previous text + motion before entering next text!
+            knCenterArena.classList.add('is-exiting');
+            exitTimer = setTimeout(() => {
+              exitTimer = null;
+              knCenterArena.classList.remove('is-exiting');
+              mountBeatTextAndOptionalMotion();
+            }, 250);
+          } else {
+            mountBeatTextAndOptionalMotion();
+          }
+        } else {
+          // Same beat: toggling Motion Graphic in or out smoothly below the already-visible Text!
+          if (showMotion) {
+            knCenterArena.classList.add('has-motion');
+            knMotionSlot.innerHTML = buildLivingMotion(beat.schematic);
+            requestAnimationFrame(() => knMotionSlot.classList.add('is-visible'));
+          } else {
+            knCenterArena.classList.remove('has-motion');
+            knMotionSlot.classList.remove('is-visible');
+            setTimeout(() => { if (!knMotionSlot.classList.contains('is-visible')) knMotionSlot.innerHTML = ''; }, 420);
+          }
+        }
+      }
+
+      function keynoteNext() {
+        const ch = chapters.find((c) => c.id === knChId) || chapters[0];
+        const sc = ch.scenes[knSceneIdx];
+        const maxStep = sc.beats.length * 2;
+        if (knStep < maxStep) { knStep++; renderKeynote(false); }
+        else if (knSceneIdx < ch.scenes.length - 1) { knSceneIdx++; knStep = 0; renderKeynote(true); }
+        else if (knChId < chapters.length) { knChId++; knSceneIdx = 0; knStep = 0; renderKeynote(true); }
+        else { knChId = 1; knSceneIdx = 0; knStep = 0; renderKeynote(true); }
+      }
+
+      function keynotePrev() {
+        const ch = chapters.find((c) => c.id === knChId) || chapters[0];
+        if (knStep > 0) { knStep--; renderKeynote(false); }
+        else if (knSceneIdx > 0) {
+          knSceneIdx--;
+          knStep = ch.scenes[knSceneIdx].beats.length * 2;
+          renderKeynote(true);
+        } else if (knChId > 1) {
+          knChId--;
+          const prevCh = chapters.find((c) => c.id === knChId);
+          knSceneIdx = prevCh.scenes.length - 1;
+          knStep = prevCh.scenes[knSceneIdx].beats.length * 2;
+          renderKeynote(true);
+        }
+      }
+
+      knStage.addEventListener('click', keynoteNext);
+      knNextBtn.addEventListener('click', (e) => { e.stopPropagation(); keynoteNext(); });
+      knPrevBtn.addEventListener('click', (e) => { e.stopPropagation(); keynotePrev(); });
+
+      knFullscreenBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (!document.fullscreenElement) {
+          if (keynoteWrap.requestFullscreen) keynoteWrap.requestFullscreen().catch(() => {});
+        } else {
+          if (document.exitFullscreen) document.exitFullscreen().catch(() => {});
+        }
+      });
+
+      document.addEventListener('fullscreenchange', () => {
+        knFullscreenBtn.textContent = document.fullscreenElement ? 'خروج تمام‌صفحه' : 'تمام‌صفحه';
+        setTimeout(() => {
+          refreshOpticalGlass();
+          if (activeView === 'present') positionHeroTitle(knStep > 0, false);
+        }, 80);
+      });
+
+      window.addEventListener('keydown', (e) => {
+        if (activeView !== 'present') return;
+        if (e.code === 'Space' || e.key === 'ArrowLeft') { e.preventDefault(); keynoteNext(); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); keynotePrev(); }
+      });
+
+      // ==================== INIT ====================
+      renderChapterStrip();
+      renderActiveChapter();
+      renderDiagramFilters();
+      renderDiagram();
+      renderKeynote(true);
+      applyView(activeView);
+
+      let resizeT = null;
+      window.addEventListener('resize', () => {
+        if (resizeT) clearTimeout(resizeT);
+        resizeT = setTimeout(() => {
+          refreshOpticalGlass();
+          if (activeView === 'present') positionHeroTitle(knStep > 0, false);
+        }, 120);
+      });
+      requestAnimationFrame(() => setTimeout(refreshOpticalGlass, 80));
+    })();
+  </script>
+</body>
+</html>
