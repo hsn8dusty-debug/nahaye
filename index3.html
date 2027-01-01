@@ -1,0 +1,3135 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>نهایة الحکمة · مرحله سوم (وجود ذهنی و خارجی)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    /* ==================== STAGE 3 SIGNATURE PALETTE: DEEP EMERALD / IMPERIAL JADE & BRUSHED SILVER ==================== */
+    :root {
+      --bg: #050c0a;
+      --card-bg: rgba(118, 214, 180, 0.042);
+      --card-border: rgba(180, 236, 216, 0.11);
+      --text: #f1f8f5;
+      --text-soft: rgba(232, 246, 240, 0.82);
+      --muted: rgba(176, 208, 196, 0.60);
+      --accent: #56d8a9;
+      --accent-strong: #c4f7e3;
+      --accent-mid: #31a880;
+      --accent-soft: rgba(86, 216, 169, 0.13);
+      --silver: #b9cec7;
+      --frost: #7ad8c9;
+      --danger: #e4828d;
+      --scroll-thumb: rgba(176, 224, 206, 0.22);
+      --scroll-thumb-hover: rgba(86, 216, 169, 0.48);
+      --scroll-track: rgba(255, 255, 255, 0.02);
+      --spring: cubic-bezier(0.22, 1, 0.36, 1);
+      --spring-cine: cubic-bezier(0.16, 1, 0.3, 1);
+      --spring-bounce: cubic-bezier(0.30, 1.20, 0.46, 1);
+    }
+
+    html[data-theme="light"] {
+      --bg: #ecf5f2;
+      --card-bg: rgba(255, 255, 255, 0.74);
+      --card-border: rgba(14, 62, 48, 0.09);
+      --text: #0f211b;
+      --text-soft: rgba(15, 33, 27, 0.84);
+      --muted: rgba(42, 78, 66, 0.62);
+      --accent: #0f7b59;
+      --accent-strong: #09523b;
+      --accent-mid: #1c966f;
+      --accent-soft: rgba(15, 123, 89, 0.11);
+      --silver: #4b685f;
+      --frost: #167a72;
+      --danger: #c44654;
+      --scroll-thumb: rgba(14, 62, 48, 0.20);
+      --scroll-thumb-hover: rgba(15, 123, 89, 0.46);
+      --scroll-track: rgba(14, 62, 48, 0.03);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scrollbar-width: thin;
+      scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+    }
+
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: var(--scroll-track); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb {
+      background: var(--scroll-thumb);
+      border-radius: 999px;
+      border: 1px solid transparent;
+      background-clip: padding-box;
+    }
+    ::-webkit-scrollbar-thumb:hover { background: var(--scroll-thumb-hover); }
+    ::-webkit-scrollbar-corner { background: transparent; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Vazirmatn", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+      line-height: 1.95;
+    }
+
+    /* ==================== HARMONIOUS DEEP EMERALD & SILVER ATMOSPHERE ==================== */
+    .ambient-world {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .aurora-orb {
+      position: absolute;
+      border-radius: 999px;
+      filter: blur(88px);
+      opacity: 0.56;
+      will-change: transform;
+    }
+    html[data-theme="light"] .aurora-orb { opacity: 0.38; filter: blur(96px); }
+
+    .orb-1 {
+      width: 54vw; height: 54vw; max-width: 680px; max-height: 680px;
+      top: -20vh; right: -12vw;
+      background: radial-gradient(circle, rgba(46, 178, 134, 0.48), rgba(24, 114, 86, 0.18) 58%, transparent 74%);
+    }
+    .orb-2 {
+      width: 50vw; height: 50vw; max-width: 640px; max-height: 640px;
+      top: 10vh; left: -16vw;
+      background: radial-gradient(circle, rgba(132, 206, 188, 0.34), rgba(54, 146, 122, 0.15) 56%, transparent 74%);
+    }
+    .orb-3 {
+      width: 46vw; height: 46vw; max-width: 580px; max-height: 580px;
+      bottom: -18vh; right: 12vw;
+      background: radial-gradient(circle, rgba(64, 168, 152, 0.34), rgba(32, 112, 96, 0.14) 56%, transparent 74%);
+    }
+    .orb-4 {
+      width: 44vw; height: 44vw; max-width: 540px; max-height: 540px;
+      bottom: 4vh; left: 8vw;
+      background: radial-gradient(circle, rgba(102, 186, 156, 0.32), rgba(164, 218, 202, 0.12) 56%, transparent 74%);
+    }
+
+    .grain-layer {
+      position: absolute;
+      inset: 0;
+      opacity: 0.08;
+      mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+    html[data-theme="light"] .grain-layer { opacity: 0.055; mix-blend-mode: multiply; }
+
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(182, 240, 220, 0.030) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(182, 240, 220, 0.030) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse 85% 65% at 50% 18%, black 12%, transparent 78%);
+      -webkit-mask-image: radial-gradient(ellipse 85% 65% at 50% 18%, black 12%, transparent 78%);
+    }
+    html[data-theme="light"] .hero-grid {
+      background-image:
+        linear-gradient(to right, rgba(14, 62, 48, 0.038) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(14, 62, 48, 0.038) 1px, transparent 1px);
+    }
+
+    /* ==================== TRUE APPLE LIQUID GLASS (Corner-Grazing Specular Arcs — NEVER a Uniform White Ring!) ==================== */
+    .lg-crystal {
+      position: relative;
+      border: none;
+      overflow: hidden;
+      backdrop-filter: blur(8px) saturate(145%) brightness(1.04);
+      -webkit-backdrop-filter: blur(8px) saturate(145%) brightness(1.04);
+      background: linear-gradient(
+        175deg,
+        rgba(255, 255, 255, 0.09) 0%,
+        rgba(255, 255, 255, 0.025) 45%,
+        rgba(0, 0, 0, 0.08) 100%
+      );
+      box-shadow:
+        0 18px 42px rgba(0, 0, 0, 0.44),
+        0 3px 10px rgba(0, 0, 0, 0.24),
+        inset 0 -8px 16px rgba(0, 0, 0, 0.16),
+        inset 0 6px 14px rgba(255, 255, 255, 0.045);
+    }
+
+    html[data-theme="light"] .lg-crystal {
+      background: linear-gradient(
+        175deg,
+        rgba(255, 255, 255, 0.56) 0%,
+        rgba(255, 255, 255, 0.28) 52%,
+        rgba(218, 240, 232, 0.34) 100%
+      );
+      box-shadow:
+        0 16px 36px rgba(12, 48, 36, 0.11),
+        0 2px 6px rgba(12, 48, 36, 0.06),
+        inset 0 -8px 16px rgba(12, 52, 40, 0.05),
+        inset 0 6px 12px rgba(255, 255, 255, 0.48);
+    }
+
+    .lg-crystal::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1.15px;
+      background:
+        radial-gradient(ellipse 34% 110% at 10% 0%, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0.26) 44%, transparent 74%),
+        radial-gradient(ellipse 34% 110% at 90% 100%, rgba(255, 255, 255, 0.64) 0%, rgba(255, 255, 255, 0.18) 44%, transparent 74%),
+        rgba(255, 255, 255, 0.055);
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      mask-composite: exclude;
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    html[data-theme="light"] .lg-crystal::before {
+      background:
+        radial-gradient(ellipse 36% 115% at 10% 0%, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0.45) 45%, transparent 74%),
+        radial-gradient(ellipse 36% 115% at 90% 100%, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.32) 45%, transparent 74%),
+        rgba(14, 52, 40, 0.075);
+    }
+
+    .lg-crystal::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: radial-gradient(155px 76px at var(--mx, 18%) var(--my, 12%), rgba(255, 255, 255, 0.12), transparent 66%);
+      pointer-events: none;
+      mix-blend-mode: screen;
+      z-index: 1;
+    }
+
+    /* Calm Frosted Reading Card */
+    .lg-card {
+      position: relative;
+      background: var(--card-bg);
+      backdrop-filter: blur(22px) saturate(135%);
+      -webkit-backdrop-filter: blur(22px) saturate(135%);
+      border: 1px solid var(--card-border);
+      border-radius: 30px;
+      box-shadow:
+        0 20px 54px rgba(0, 0, 0, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.10);
+    }
+    html[data-theme="light"] .lg-card {
+      box-shadow:
+        0 18px 46px rgba(12, 48, 36, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.90);
+    }
+
+    /* ==================== SHELL & TOP BAR ==================== */
+    .app-shell {
+      position: relative;
+      z-index: 2;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 16px 76px;
+    }
+
+    .top-bar-wrap {
+      position: sticky;
+      top: 12px;
+      z-index: 40;
+      margin-bottom: 16px;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 9px 14px;
+      border-radius: 77px;
+      min-height: 54px;
+      background: linear-gradient(
+        172deg,
+        rgba(12, 32, 26, 0.56) 0%,
+        rgba(7, 18, 15, 0.46) 55%,
+        rgba(12, 30, 24, 0.54) 100%
+      );
+    }
+    .top-bar::before {
+      background:
+        radial-gradient(ellipse 18% 120% at 4% 0%, rgba(255, 255, 255, 0.84) 0%, rgba(255, 255, 255, 0.22) 45%, transparent 74%),
+        radial-gradient(ellipse 18% 120% at 96% 100%, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.16) 45%, transparent 74%),
+        rgba(255, 255, 255, 0.05);
+    }
+    html[data-theme="light"] .top-bar {
+      background: linear-gradient(
+        172deg,
+        rgba(255, 255, 255, 0.66) 0%,
+        rgba(240, 250, 246, 0.46) 55%,
+        rgba(255, 255, 255, 0.58) 100%
+      );
+    }
+    html[data-theme="light"] .top-bar::before {
+      background:
+        radial-gradient(ellipse 18% 120% at 4% 0%, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0.42) 46%, transparent 74%),
+        radial-gradient(ellipse 18% 120% at 96% 100%, rgba(255, 255, 255, 0.90) 0%, rgba(255, 255, 255, 0.30) 46%, transparent 74%),
+        rgba(14, 52, 40, 0.075);
+    }
+    .top-bar > * { position: relative; z-index: 2; }
+
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand-gem {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(86, 216, 169, 0.24), rgba(185, 206, 199, 0.14));
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: var(--accent-strong);
+      flex-shrink: 0;
+    }
+    html[data-theme="light"] .brand-gem {
+      background: linear-gradient(135deg, rgba(15, 123, 89, 0.14), rgba(86, 216, 169, 0.20));
+      border-color: rgba(15, 123, 89, 0.20);
+    }
+
+    .brand-text { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; line-height: 1.3; min-width: 0; }
+    .brand-title { font-size: 14.5px; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap; }
+    .brand-sub { font-size: 12px; color: var(--muted); font-weight: 500; white-space: nowrap; }
+
+    .top-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .glass-icon-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.055);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: transform 0.2s var(--spring), background 0.2s ease, border-color 0.2s ease;
+    }
+    html[data-theme="light"] .glass-icon-btn {
+      border-color: rgba(14, 52, 40, 0.10);
+      background: rgba(255, 255, 255, 0.58);
+    }
+    .glass-icon-btn:hover { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-strong); }
+    .glass-icon-btn:active { transform: scale(0.92); }
+
+    /* ==================== HERO (CLEAN — ZERO META PILL) + NESTED TRANSLUCENT LIQUID GLASS SWITCH ==================== */
+    .hero {
+      text-align: center;
+      padding: 16px 8px 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hero-title {
+      font-size: clamp(24px, 4.8vw, 38px);
+      font-weight: 800;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      background: linear-gradient(125deg, #ffffff 18%, var(--accent-strong) 58%, var(--accent) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    html[data-theme="light"] .hero-title {
+      background: linear-gradient(125deg, #0b1f18 14%, #0c694b 62%, #1c966f 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-ar {
+      font-family: "Amiri", serif;
+      font-size: clamp(17px, 2.5vw, 22px);
+      color: var(--muted);
+      margin-top: -2px;
+    }
+
+    .mode-switch-stage {
+      position: relative;
+      margin-top: 2px;
+      padding: 18px 40px;
+      background:
+        radial-gradient(closest-side at 30% 50%, rgba(62, 194, 148, 0.34), transparent 96%),
+        radial-gradient(closest-side at 70% 50%, rgba(146, 214, 196, 0.28), transparent 96%),
+        radial-gradient(closest-side at 50% 50%, rgba(86, 184, 168, 0.24), transparent 96%);
+    }
+    html[data-theme="light"] .mode-switch-stage {
+      background:
+        radial-gradient(closest-side at 30% 50%, rgba(32, 152, 114, 0.26), transparent 96%),
+        radial-gradient(closest-side at 70% 50%, rgba(84, 178, 154, 0.24), transparent 96%);
+    }
+
+    /* Outer Liquid Glass Capsule */
+    .mode-switch {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      width: min(372px, 88vw);
+      height: 58px;
+      padding: 5px;
+      border-radius: 77px;
+      user-select: none;
+      -webkit-user-select: none;
+      background: linear-gradient(
+        172deg,
+        rgba(255, 255, 255, 0.10) 0%,
+        rgba(116, 208, 178, 0.045) 54%,
+        rgba(0, 0, 0, 0.10) 100%
+      );
+    }
+    html[data-theme="light"] .mode-switch {
+      background: linear-gradient(
+        172deg,
+        rgba(255, 255, 255, 0.46) 0%,
+        rgba(212, 238, 228, 0.28) 54%,
+        rgba(196, 226, 216, 0.32) 100%
+      );
+    }
+
+    /* Inner Nested Liquid Glass Thumb — corner-lit specular arcs, NO full white ring */
+    .mode-thumb {
+      position: absolute;
+      top: 5px;
+      bottom: 5px;
+      right: 5px;
+      width: calc((100% - 10px) / 3);
+      border-radius: 77px;
+      background: linear-gradient(
+        165deg,
+        rgba(255, 255, 255, 0.28) 0%,
+        rgba(255, 255, 255, 0.13) 54%,
+        rgba(255, 255, 255, 0.20) 100%
+      );
+      backdrop-filter: blur(12px) saturate(150%) brightness(1.10);
+      -webkit-backdrop-filter: blur(12px) saturate(150%) brightness(1.10);
+      box-shadow:
+        0 8px 22px rgba(3, 14, 10, 0.32),
+        inset 0 -6px 12px rgba(0, 0, 0, 0.12),
+        inset 0 5px 10px rgba(255, 255, 255, 0.14);
+      transition: transform 0.46s var(--spring-bounce);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    html[data-theme="light"] .mode-thumb {
+      background: linear-gradient(
+        165deg,
+        rgba(255, 255, 255, 0.90) 0%,
+        rgba(240, 252, 248, 0.68) 54%,
+        rgba(255, 255, 255, 0.82) 100%
+      );
+      box-shadow:
+        0 8px 20px rgba(14, 62, 48, 0.14),
+        inset 0 -6px 12px rgba(14, 62, 48, 0.05),
+        inset 0 5px 10px rgba(255, 255, 255, 0.74);
+    }
+
+    .mode-thumb::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1.1px;
+      background:
+        radial-gradient(ellipse 46% 110% at 14% 0%, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.30) 44%, transparent 74%),
+        radial-gradient(ellipse 46% 110% at 86% 100%, rgba(255, 255, 255, 0.70) 0%, rgba(255, 255, 255, 0.22) 44%, transparent 74%),
+        rgba(255, 255, 255, 0.08);
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      mask-composite: exclude;
+    }
+
+    .mode-switch[data-active="content"] .mode-thumb { transform: translateX(0%); }
+    .mode-switch[data-active="chart"] .mode-thumb { transform: translateX(-100%); }
+    .mode-switch[data-active="present"] .mode-thumb { transform: translateX(-200%); }
+
+    .mode-tab {
+      position: relative;
+      z-index: 3;
+      border: none;
+      background: transparent;
+      color: rgba(226, 246, 238, 0.68);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      border-radius: 77px;
+      transition: color 0.25s ease, transform 0.18s var(--spring);
+    }
+    .mode-tab:active { transform: scale(0.95); }
+    .mode-tab.active { color: #ffffff; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.24); }
+    html[data-theme="light"] .mode-tab { color: rgba(16, 48, 38, 0.64); }
+    html[data-theme="light"] .mode-tab.active { color: #094934; text-shadow: none; }
+    .mode-tab svg { width: 16px; height: 16px; flex-shrink: 0; }
+
+    /* ==================== VIEWS ==================== */
+    .view-panel { display: none; animation: panelIn 0.4s var(--spring) both; }
+    .view-panel.active { display: block; }
+    @keyframes panelIn {
+      from { opacity: 0; transform: translateY(10px) scale(0.992); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* ==================== TAB 1: CONTENT ==================== */
+    .chapter-strip {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 4px 2px 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .ch-pill {
+      border: 1px solid var(--card-border);
+      background: var(--card-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 77px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      transition: all 0.24s var(--spring);
+    }
+    .ch-pill:hover { border-color: rgba(86, 216, 169, 0.46); color: var(--text); transform: translateY(-1px); }
+    .ch-pill.active {
+      background: linear-gradient(135deg, rgba(86, 216, 169, 0.22), rgba(122, 216, 201, 0.12));
+      border-color: var(--accent);
+      color: var(--text);
+    }
+    .ch-pill .done-dot { width: 7px; height: 7px; border-radius: 999px; background: var(--frost); display: none; }
+    .ch-pill.mastered .done-dot { display: inline-block; }
+
+    .chapter-card { padding: clamp(20px, 4vw, 38px); }
+
+    .ch-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-bottom: 22px;
+      margin-bottom: 26px;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .ch-num-tag { font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
+    .ch-title { font-size: clamp(20px, 3.6vw, 28px); font-weight: 800; line-height: 1.35; }
+    .ch-ar-title { font-family: "Amiri", serif; font-size: 18px; color: var(--muted); margin-top: 4px; }
+
+    .launch-present-btn {
+      border: 1px solid rgba(86, 216, 169, 0.42);
+      background: linear-gradient(135deg, rgba(86, 216, 169, 0.20), rgba(185, 206, 199, 0.12));
+      color: var(--accent-strong);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 77px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.2s var(--spring), box-shadow 0.25s ease;
+    }
+    .launch-present-btn:hover { transform: translateY(-1px); box-shadow: 0 10px 24px rgba(86, 216, 169, 0.18); }
+    .launch-present-btn:active { transform: scale(0.96); }
+
+    .content-block {
+      margin-bottom: 28px;
+      padding-bottom: 26px;
+      border-bottom: 1px solid var(--card-border);
+    }
+    .content-block:last-of-type { margin-bottom: 18px; border-bottom: none; padding-bottom: 4px; }
+
+    .block-head { display: flex; align-items: center; gap: 11px; margin-bottom: 12px; }
+    .block-badge {
+      width: 28px; height: 28px; border-radius: 999px;
+      border: 1px solid rgba(86, 216, 169, 0.36);
+      background: var(--accent-soft); color: var(--accent-strong);
+      font-size: 12.5px; font-weight: 800; display: grid; place-items: center; flex-shrink: 0;
+    }
+    .block-head h3 { font-size: 17px; font-weight: 800; line-height: 1.45; }
+    .block-text { font-size: 15px; color: var(--text-soft); line-height: 2.05; }
+    .block-list { list-style: none; margin-top: 12px; display: flex; flex-direction: column; gap: 12px; }
+    .block-list li { position: relative; padding-right: 18px; font-size: 14.8px; color: var(--text-soft); line-height: 2; }
+    .block-list li::before { content: ""; position: absolute; right: 0; top: 13px; width: 6px; height: 6px; border-radius: 999px; background: var(--accent); }
+    .ar-term { font-family: "Amiri", serif; font-size: 1.12em; color: var(--accent-strong); padding: 0 3px; }
+
+    .example-callout {
+      margin-top: 14px; padding: 14px 18px; border-radius: 20px;
+      background: rgba(122, 216, 201, 0.085); border: 1px solid rgba(122, 216, 201, 0.24);
+      font-size: 14.3px; color: var(--text-soft); line-height: 1.95;
+    }
+    .example-callout strong { color: var(--frost); }
+
+    .ar-drawer { margin-top: 20px; border-radius: 22px; border: 1px solid var(--card-border); background: rgba(255, 255, 255, 0.025); overflow: hidden; }
+    .ar-drawer summary { list-style: none; cursor: pointer; padding: 14px 18px; font-size: 13.5px; font-weight: 700; color: var(--accent); display: flex; align-items: center; justify-content: space-between; user-select: none; }
+    .ar-drawer summary::-webkit-details-marker { display: none; }
+    .ar-drawer summary .chev { transition: transform 0.28s var(--spring); }
+    .ar-drawer[open] summary .chev { transform: rotate(180deg); }
+    .ar-body { padding: 4px 20px 20px; font-family: "Amiri", serif; font-size: 19px; line-height: 2.15; color: var(--text-soft); border-top: 1px solid var(--card-border); }
+
+    .quiz-box { margin-top: 22px; padding: clamp(18px, 3vw, 26px); border-radius: 26px; border: 1px solid var(--card-border); background: rgba(255, 255, 255, 0.028); }
+    .quiz-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
+    .quiz-top h4 { font-size: 15.5px; font-weight: 800; }
+    .quiz-count { font-size: 12px; color: var(--muted); }
+    .q-item { margin-bottom: 18px; }
+    .q-text { font-size: 14.3px; font-weight: 700; margin-bottom: 10px; line-height: 1.8; }
+    .q-opts { display: flex; flex-direction: column; gap: 8px; }
+    .q-opt {
+      text-align: right; font-family: inherit; font-size: 13.6px; line-height: 1.75;
+      padding: 11px 15px; border-radius: 16px; border: 1px solid var(--card-border);
+      background: rgba(255, 255, 255, 0.028); color: var(--text-soft); cursor: pointer;
+      transition: all 0.2s var(--spring);
+    }
+    .q-opt:hover { border-color: rgba(86, 216, 169, 0.46); color: var(--text); }
+    .q-opt.selected { border-color: var(--accent); background: var(--accent-soft); color: var(--text); }
+    .q-opt.correct { border-color: var(--frost); background: rgba(122, 216, 201, 0.18); color: var(--text); }
+    .q-opt.wrong { border-color: var(--danger); background: rgba(228, 130, 141, 0.16); color: var(--text); }
+
+    .quiz-actions { display: flex; align-items: center; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+    .btn-primary {
+      border: 1px solid rgba(86, 216, 169, 0.48);
+      background: linear-gradient(135deg, rgba(86, 216, 169, 0.24), rgba(49, 168, 128, 0.16));
+      color: var(--text); font-family: inherit; font-size: 13px; font-weight: 700;
+      padding: 10px 20px; border-radius: 77px; cursor: pointer;
+      transition: transform 0.18s var(--spring), box-shadow 0.2s ease;
+    }
+    .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(86, 216, 169, 0.18); }
+    .btn-primary:active { transform: scale(0.96); }
+    .btn-ghost {
+      border: 1px solid var(--card-border); background: transparent; color: var(--muted);
+      font-family: inherit; font-size: 12.5px; font-weight: 600;
+      padding: 10px 16px; border-radius: 77px; cursor: pointer; transition: color 0.2s ease, border-color 0.2s ease;
+    }
+    .btn-ghost:hover { color: var(--text); border-color: var(--accent); }
+    .quiz-result { margin-top: 14px; padding: 14px 16px; border-radius: 18px; font-size: 13.8px; line-height: 1.9; display: none; }
+    .quiz-result.show { display: block; }
+    .quiz-result.pass { background: rgba(122, 216, 201, 0.14); border: 1px solid rgba(122, 216, 201, 0.34); }
+    .quiz-result.warn { background: rgba(86, 216, 169, 0.14); border: 1px solid rgba(86, 216, 169, 0.34); }
+    .chapter-pager { margin-top: 18px; display: flex; justify-content: space-between; gap: 10px; }
+
+    /* ==================== TAB 2: UNSCRAMBLED RTL TREE DIAGRAM ==================== */
+    .diagram-card { padding: 18px; }
+    .diagram-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+    .diagram-filters { display: flex; flex-wrap: wrap; gap: 6px; }
+    .filter-pill {
+      border: 1px solid var(--card-border); background: rgba(255, 255, 255, 0.04);
+      color: var(--muted); font-family: inherit; font-size: 12px; font-weight: 600;
+      padding: 7px 13px; border-radius: 77px; cursor: pointer; transition: all 0.2s var(--spring);
+    }
+    .filter-pill.active, .filter-pill:hover { border-color: var(--accent); background: var(--accent-soft); color: var(--text); }
+
+    .zoom-group {
+      display: inline-flex; align-items: center; gap: 4px; padding: 4px;
+      border-radius: 77px; border: 1px solid var(--card-border); background: rgba(255, 255, 255, 0.04);
+    }
+    .zoom-btn {
+      border: none; background: transparent; color: var(--text); font-family: inherit;
+      font-size: 12.5px; font-weight: 700; min-width: 32px; height: 28px;
+      padding: 0 8px; border-radius: 77px; cursor: pointer;
+    }
+    .zoom-btn:hover { background: var(--accent-soft); color: var(--accent-strong); }
+
+    .diagram-viewport {
+      width: 100%;
+      height: 510px;
+      overflow: auto;
+      direction: ltr;
+      border-radius: 22px;
+      border: 1px solid var(--card-border);
+      background: rgba(4, 12, 10, 0.52);
+      position: relative;
+      cursor: grab;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-overflow-scrolling: touch;
+    }
+    html[data-theme="light"] .diagram-viewport { background: rgba(255, 255, 255, 0.64); }
+    .diagram-viewport.is-panning, .diagram-viewport.is-panning * { cursor: grabbing !important; }
+
+    .diagram-canvas {
+      display: inline-block;
+      transform-origin: top left;
+      transition: transform 0.2s var(--spring);
+      padding: 18px;
+    }
+
+    .svg-node rect { transition: filter 0.2s ease, stroke-width 0.2s ease; }
+    .svg-node:hover rect { filter: brightness(1.12); }
+    .svg-node.is-selected rect { stroke-width: 2.6 !important; stroke-opacity: 1 !important; filter: drop-shadow(0 0 10px rgba(86, 216, 169, 0.36)); }
+
+    .diagram-inspector {
+      margin-top: 14px; padding: 14px 18px; border-radius: 22px;
+      border: 1px solid var(--card-border); background: rgba(255, 255, 255, 0.035);
+      display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+    }
+    .insp-title { font-size: 14.5px; font-weight: 800; color: var(--accent-strong); }
+    .insp-sub { font-size: 13.5px; color: var(--text-soft); margin-top: 2px; line-height: 1.75; }
+    .insp-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    /* ==================== TAB 3: MONOCHROME APPLE KEYNOTE MOTION ENGINE (DESKTOP + MOBILE) ==================== */
+    .keynote-wrapper {
+      position: relative;
+      border-radius: 32px;
+      overflow: hidden;
+      background: #020305;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: 0 38px 96px rgba(0, 0, 0, 0.80);
+      min-height: 670px;
+      display: flex;
+      flex-direction: column;
+      color: #ffffff;
+      touch-action: pan-y;
+    }
+    .keynote-wrapper:fullscreen { border-radius: 0; border: none; min-height: 100dvh; }
+
+    .kn-studio-light {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(620px 360px at var(--lx, 50%) var(--ly, 44%), rgba(255, 255, 255, 0.088), transparent 70%),
+        radial-gradient(480px 300px at 50% 96%, rgba(192, 206, 228, 0.048), transparent 70%);
+      transition: opacity 0.6s ease;
+    }
+
+    .kn-studio-grid {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.022) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(ellipse 74% 64% at 50% 50%, black 10%, transparent 76%);
+      -webkit-mask-image: radial-gradient(ellipse 74% 64% at 50% 50%, black 10%, transparent 76%);
+    }
+
+    .kn-top {
+      position: relative;
+      z-index: 8;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 18px 22px 10px;
+    }
+
+    .kn-ch-pills {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+
+    .kn-ch-btn {
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.035);
+      color: rgba(255, 255, 255, 0.56);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 77px;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all 0.24s var(--spring);
+    }
+    .kn-ch-btn:hover { color: rgba(255, 255, 255, 0.88); border-color: rgba(255, 255, 255, 0.30); }
+    .kn-ch-btn.active {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.48);
+      color: #ffffff;
+    }
+
+    .kn-progress-bar {
+      position: relative;
+      z-index: 8;
+      display: flex;
+      gap: 6px;
+      padding: 0 22px;
+    }
+    .kn-seg { flex: 1; height: 1.5px; border-radius: 999px; background: rgba(255, 255, 255, 0.12); overflow: hidden; }
+    .kn-seg-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0.58), #ffffff);
+      transition: width 0.58s var(--spring-cine);
+    }
+
+    .kn-stage {
+      position: relative;
+      z-index: 4;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 18px clamp(16px, 4.2vw, 52px) 84px;
+      cursor: pointer;
+      user-select: none;
+      -webkit-user-select: none;
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+
+    .kn-hero-anchor {
+      position: relative;
+      width: 100%;
+      min-height: 62px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      z-index: 6;
+      flex-shrink: 0;
+    }
+
+    .kn-hero-block {
+      position: relative;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      max-width: min(760px, 100%);
+      transform-origin: right top;
+      will-change: transform, opacity, filter;
+      transition:
+        transform 0.92s var(--spring-cine),
+        opacity 0.55s ease,
+        filter 0.72s var(--spring-cine);
+    }
+
+    .kn-hero-block.is-entering {
+      opacity: 0;
+      filter: blur(22px);
+    }
+
+    .kn-hero-block.is-docked {
+      align-items: flex-start;
+      text-align: right;
+    }
+
+    .kn-kicker {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: rgba(206, 214, 226, 0.60);
+      margin-bottom: 8px;
+      transition: font-size 0.6s var(--spring-cine), margin-bottom 0.6s var(--spring-cine);
+    }
+    .kn-hero-block.is-docked .kn-kicker {
+      font-size: 11px;
+      margin-bottom: 3px;
+    }
+
+    .kn-title {
+      font-size: clamp(23px, 4.8vw, 46px);
+      font-weight: 900;
+      line-height: 1.28;
+      letter-spacing: -0.025em;
+      background: linear-gradient(180deg, #ffffff 34%, #b5c0cf 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .kn-ar-sub {
+      font-family: "Amiri", serif;
+      font-size: clamp(16px, 2.3vw, 22px);
+      color: rgba(202, 210, 222, 0.54);
+      margin-top: 10px;
+      max-height: 48px;
+      overflow: hidden;
+      transition: opacity 0.42s ease, max-height 0.52s var(--spring-cine), margin-top 0.52s var(--spring-cine);
+    }
+    .kn-hero-block.is-docked .kn-ar-sub {
+      opacity: 0;
+      max-height: 0;
+      margin-top: 0;
+    }
+
+    .kn-dock-rule {
+      width: 100%;
+      height: 1px;
+      margin-top: 10px;
+      background: linear-gradient(270deg, rgba(255, 255, 255, 0.34), rgba(255, 255, 255, 0.08) 55%, transparent);
+      transform-origin: right center;
+      transform: scaleX(0);
+      opacity: 0;
+      transition: transform 0.85s var(--spring-cine) 0.14s, opacity 0.5s ease 0.14s;
+    }
+    .kn-stage.is-open .kn-dock-rule { transform: scaleX(1); opacity: 1; }
+
+    .kn-center-arena {
+      flex: 1;
+      width: 100%;
+      max-width: 740px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      padding-top: 12px;
+      transition: opacity 0.25s ease, transform 0.32s var(--spring), filter 0.25s ease;
+    }
+
+    .kn-center-arena.is-exiting {
+      opacity: 0;
+      filter: blur(12px);
+      transform: translate3d(0, -18px, 0) scale(0.975);
+    }
+
+    .kn-copy-stage {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 10px;
+      transition: transform 0.78s var(--spring-cine);
+    }
+    .kn-center-arena.has-motion .kn-copy-stage {
+      transform: translate3d(0, -4px, 0);
+    }
+
+    .kn-stagger-1 { animation: knBlurRise 0.62s var(--spring-cine) 0.04s both; }
+    .kn-stagger-2 { animation: knBlurRise 0.72s var(--spring-cine) 0.14s both; }
+    .kn-stagger-3 { animation: knBlurRise 0.78s var(--spring-cine) 0.26s both; }
+    .kn-stagger-4 { animation: knBlurRise 0.78s var(--spring-cine) 0.38s both; }
+
+    @keyframes knBlurRise {
+      from { opacity: 0; transform: translate3d(0, 26px, 0) scale(0.985); filter: blur(12px); }
+      to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); filter: blur(0px); }
+    }
+
+    .kn-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: rgba(218, 226, 238, 0.78);
+      padding: 4px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: rgba(255, 255, 255, 0.045);
+    }
+
+    .kn-lead {
+      font-size: clamp(18px, 3vw, 27px);
+      font-weight: 800;
+      line-height: 1.48;
+      color: #ffffff;
+      max-width: 670px;
+      letter-spacing: -0.015em;
+    }
+
+    .kn-desc {
+      font-size: clamp(13.8px, 2vw, 16.5px);
+      font-weight: 400;
+      line-height: 1.95;
+      color: rgba(216, 223, 234, 0.80);
+      max-width: 630px;
+    }
+    .kn-desc strong { color: #ffffff; font-weight: 700; }
+
+    .kn-ar-quote {
+      font-family: "Amiri", serif;
+      font-size: clamp(16.5px, 2.4vw, 22px);
+      color: rgba(235, 240, 248, 0.88);
+      padding: 3px 14px;
+      border-right: 1.5px solid rgba(255, 255, 255, 0.36);
+    }
+
+    /* Upgraded Tall & Crisp Motion Graphic Slot (Readable on Phone & Desktop!) */
+    .kn-motion-slot {
+      width: 100%;
+      max-width: 630px;
+      min-height: 0;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transform: translate3d(0, 28px, 0) scale(0.95);
+      filter: blur(10px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition:
+        max-height 0.78s var(--spring-cine),
+        opacity 0.68s var(--spring-cine) 0.06s,
+        transform 0.82s var(--spring-cine) 0.04s,
+        filter 0.68s var(--spring-cine) 0.06s;
+    }
+
+    .kn-motion-slot.is-visible {
+      max-height: 270px;
+      min-height: 175px;
+      opacity: 1;
+      overflow: visible;
+      transform: translate3d(0, 0, 0) scale(1);
+      filter: blur(0px);
+    }
+
+    .kn-motion-slot svg {
+      width: 100%;
+      max-width: 610px;
+      height: auto;
+      display: block;
+      overflow: visible;
+    }
+
+    /* ==================== 60FPS GPU LIVING MONOCHROME MOTION PRIMITIVES ==================== */
+    .m-draw {
+      stroke-dasharray: 900;
+      stroke-dashoffset: 900;
+      animation: mDraw 1.05s var(--spring-cine) var(--d, 0.14s) forwards;
+    }
+    @keyframes mDraw { to { stroke-dashoffset: 0; } }
+
+    .m-pop {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+      transform: scale(0.72) translateY(10px);
+      animation: mPop 0.76s var(--spring-bounce) var(--d, 0.08s) forwards;
+    }
+    @keyframes mPop { to { opacity: 1; transform: scale(1) translateY(0); } }
+
+    .m-slide-r {
+      opacity: 0;
+      transform: translateX(-56px);
+      animation: mSlideZero 0.90s var(--spring-cine) var(--d, 0.08s) forwards;
+    }
+    .m-slide-l {
+      opacity: 0;
+      transform: translateX(56px);
+      animation: mSlideZero 0.90s var(--spring-cine) var(--d, 0.08s) forwards;
+    }
+    .m-rise {
+      opacity: 0;
+      transform: translateY(28px);
+      animation: mRiseZero 0.92s var(--spring-cine) var(--d, 0.14s) forwards;
+    }
+    @keyframes mSlideZero { to { opacity: 1; transform: translateX(0); } }
+    @keyframes mRiseZero { to { opacity: 1; transform: translateY(0); } }
+
+    .m-ripple {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mRipple 2.7s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+    @keyframes mRipple {
+      0% { transform: scale(0.84); opacity: 0.72; }
+      100% { transform: scale(1.75); opacity: 0; }
+    }
+
+    .m-orbit {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mSpin 14s linear infinite;
+    }
+    .m-orbit-rev {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mSpinRev 10s linear infinite;
+    }
+    @keyframes mSpin { to { transform: rotate(360deg); } }
+    @keyframes mSpinRev { to { transform: rotate(-360deg); } }
+
+    .m-flow {
+      stroke-dasharray: 7 13;
+      animation: mFlow 1.45s linear infinite;
+    }
+    .m-flow-rev {
+      stroke-dasharray: 7 13;
+      animation: mFlowRev 1.45s linear infinite;
+    }
+    @keyframes mFlow { to { stroke-dashoffset: -40; } }
+    @keyframes mFlowRev { to { stroke-dashoffset: 40; } }
+
+    .m-dissolve {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mDissolve 1.35s var(--spring-cine) 0.55s forwards;
+    }
+    @keyframes mDissolve {
+      0% { opacity: 0.92; transform: scale(1); }
+      60% { opacity: 0.45; transform: scale(1.06); }
+      100% { opacity: 0.16; transform: scale(0.86); }
+    }
+
+    .m-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mPulse 2.4s ease-in-out infinite;
+    }
+    @keyframes mPulse {
+      0%, 100% { opacity: 0.55; transform: scale(0.97); }
+      50% { opacity: 1; transform: scale(1.04); }
+    }
+
+    .m-flame {
+      transform-box: fill-box;
+      transform-origin: bottom center;
+      animation: mFlame 2.1s ease-in-out infinite alternate;
+    }
+    @keyframes mFlame {
+      0% { transform: scaleY(0.95) skewX(-2deg); }
+      100% { transform: scaleY(1.07) skewX(2deg); }
+    }
+
+    .m-shatter {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mShatter 2.2s var(--spring-cine) 0.45s infinite alternate;
+    }
+    @keyframes mShatter {
+      0% { transform: scale(0.85); opacity: 0.45; }
+      100% { transform: scale(1.16); opacity: 1; }
+    }
+
+    .m-bounce-off {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: mBounceOff 2.4s var(--spring-cine) 0.35s infinite;
+    }
+    @keyframes mBounceOff {
+      0% { transform: translateX(0); opacity: 0.6; }
+      45% { transform: translateX(28px); opacity: 1; }
+      58% { transform: translateX(20px); opacity: 1; }
+      100% { transform: translateX(-8px); opacity: 0.4; }
+    }
+
+    .m-collapse {
+      transform-box: fill-box;
+      transform-origin: right center;
+      animation: mCollapse 1.5s var(--spring-cine) 0.5s forwards;
+    }
+    @keyframes mCollapse {
+      0% { transform: scaleX(1); }
+      100% { transform: scaleX(0.18); }
+    }
+
+    /* ==================== COMPACT BOTTOM-CORNER LIQUID GLASS PREV/NEXT + MINIMAL FOOTER ==================== */
+    .kn-corner-btn {
+      position: absolute;
+      bottom: 18px;
+      z-index: 10;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: transform 0.22s var(--spring), opacity 0.24s ease;
+    }
+    .kn-corner-btn.prev-corner { right: 18px; }
+    .kn-corner-btn.next-corner { left: 18px; }
+    .kn-corner-btn:hover { transform: scale(1.08); }
+    .kn-corner-btn:active { transform: scale(0.92); }
+    .kn-corner-btn svg { position: relative; z-index: 3; width: 18px; height: 18px; }
+
+    .kn-corner-btn::before {
+      background:
+        radial-gradient(circle 22px at 18% 12%, rgba(255, 255, 255, 0.90) 0%, rgba(255, 255, 255, 0.22) 48%, transparent 78%),
+        radial-gradient(circle 22px at 82% 88%, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.14) 48%, transparent 78%),
+        rgba(255, 255, 255, 0.06);
+    }
+
+    html[data-theme="light"] .keynote-wrapper .kn-corner-btn {
+      background: linear-gradient(172deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0.03) 52%, rgba(0, 0, 0, 0.12) 100%);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.54), inset 0 -6px 12px rgba(0, 0, 0, 0.22);
+      color: #ffffff;
+    }
+    html[data-theme="light"] .keynote-wrapper .kn-corner-btn::before {
+      background:
+        radial-gradient(circle 22px at 18% 12%, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0.22) 48%, transparent 78%),
+        radial-gradient(circle 22px at 82% 88%, rgba(255, 255, 255, 0.60) 0%, rgba(255, 255, 255, 0.14) 48%, transparent 78%),
+        rgba(255, 255, 255, 0.06);
+    }
+
+    .kn-bottom-meta {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 8;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      pointer-events: none;
+      max-width: calc(100% - 140px);
+    }
+
+    .kn-dots { display: flex; align-items: center; gap: 5px; flex-wrap: nowrap; }
+    .kn-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.20);
+      transition: width 0.36s var(--spring), background 0.36s ease;
+    }
+    .kn-dot.on { width: 16px; background: rgba(255, 255, 255, 0.88); }
+
+    .kn-meta-text {
+      font-size: 11px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.44);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      padding: 10px 18px;
+      border-radius: 77px;
+      background: rgba(10, 24, 20, 0.94);
+      color: #f1f8f5;
+      border: 1px solid rgba(180, 236, 216, 0.20);
+      font-size: 12.5px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.32s var(--spring);
+      z-index: 80;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* ==================== MOBILE EXCELLENCE (360px - 640px) ==================== */
+    @media (max-width: 640px) {
+      .app-shell { padding: 10px 11px 64px; }
+      .top-bar-wrap { top: 8px; margin-bottom: 10px; }
+      .top-bar { padding: 7px 11px; min-height: 50px; gap: 8px; }
+      .brand-gem { width: 30px; height: 30px; }
+      .brand-text { flex-direction: column; align-items: flex-start; gap: 0; line-height: 1.25; }
+      .brand-title { font-size: 13.5px; }
+      .brand-sub { font-size: 10.5px; }
+
+      .hero { padding: 10px 4px 16px; gap: 8px; }
+      .mode-switch-stage { padding: 12px 14px; }
+      .mode-switch { height: 52px; width: min(352px, 92vw); }
+      .mode-tab { font-size: 12.5px; gap: 5px; }
+
+      .chapter-strip { justify-content: flex-start; flex-wrap: nowrap; padding-bottom: 10px; -webkit-overflow-scrolling: touch; }
+      .ch-pill { padding: 8px 14px; font-size: 12.2px; }
+      .chapter-card { padding: 18px 16px; border-radius: 24px; }
+      .diagram-card { padding: 13px; border-radius: 24px; }
+      .diagram-viewport { height: 420px; }
+
+      /* Mobile Keynote Stage: generous space, scrollable top pills, big readable SVG! */
+      .keynote-wrapper {
+        min-height: min(630px, calc(100dvh - 148px));
+        border-radius: 24px;
+      }
+      .kn-top {
+        padding: 13px 13px 8px;
+        gap: 8px;
+      }
+      .kn-ch-pills {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 2px;
+      }
+      .kn-ch-pills::-webkit-scrollbar { display: none; }
+      .kn-ch-btn { font-size: 11px; padding: 5px 11px; }
+      .kn-progress-bar { padding: 0 13px; gap: 4px; }
+
+      .kn-stage {
+        padding: 12px 14px 76px;
+      }
+      .kn-hero-anchor { min-height: 46px; }
+      .kn-dock-rule { margin-top: 8px; }
+      .kn-center-arena {
+        gap: 14px;
+        padding-top: 8px;
+      }
+      .kn-copy-stage { gap: 8px; }
+      .kn-lead { font-size: clamp(16.5px, 4.6vw, 22px); line-height: 1.48; }
+      .kn-desc { font-size: 13.4px; line-height: 1.88; }
+      .kn-ar-quote { font-size: 16.5px; padding: 2px 11px; }
+      .kn-motion-slot.is-visible {
+        max-height: 245px;
+        min-height: 150px;
+      }
+
+      .kn-corner-btn { width: 40px; height: 40px; bottom: 13px; }
+      .kn-corner-btn.prev-corner { right: 13px; }
+      .kn-corner-btn.next-corner { left: 13px; }
+      .kn-bottom-meta { bottom: 15px; max-width: calc(100% - 116px); }
+      .kn-meta-text { font-size: 10.2px; }
+    }
+
+    @media print {
+      .ambient-world, .top-bar-wrap, .mode-switch-stage, .chapter-strip, .quiz-box, .chapter-pager, .launch-present-btn, .toast, #viewChart, #viewPresent {
+        display: none !important;
+      }
+      body, html { background: #fff !important; color: #111 !important; }
+      .lg-card { background: #fff !important; border: 1px solid #ddd !important; box-shadow: none !important; }
+      .block-text, .block-list li, .ar-body { color: #111 !important; }
+      .ar-drawer { display: block !important; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Pure Achromatic Liquid Glass SVG Filters (Clean Snell Edge Refraction, ZERO Rainbow Text Smear) -->
+  <svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true">
+    <defs>
+      <filter id="lg-top-filter" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feImage id="lgTopMap" x="0" y="0" width="888" height="54" preserveAspectRatio="none" result="dispMap" />
+        <feDisplacementMap in="SourceGraphic" in2="dispMap" scale="22" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+
+      <filter id="lg-pill-filter" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feImage id="lgPillMap" x="0" y="0" width="372" height="58" preserveAspectRatio="none" result="dispMap" />
+        <feDisplacementMap in="SourceGraphic" in2="dispMap" scale="28" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+
+      <filter id="lg-btn-prev-filter" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feImage id="lgPrevMap" x="0" y="0" width="44" height="44" preserveAspectRatio="none" result="dispMap" />
+        <feDisplacementMap in="SourceGraphic" in2="dispMap" scale="18" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+
+      <filter id="lg-btn-next-filter" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feImage id="lgNextMap" x="0" y="0" width="44" height="44" preserveAspectRatio="none" result="dispMap" />
+        <feDisplacementMap in="SourceGraphic" in2="dispMap" scale="18" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- Living Deep Emerald & Silver Atmosphere -->
+  <div class="ambient-world" aria-hidden="true">
+    <div class="aurora-orb orb-1" id="orb1"></div>
+    <div class="aurora-orb orb-2" id="orb2"></div>
+    <div class="aurora-orb orb-3" id="orb3"></div>
+    <div class="aurora-orb orb-4" id="orb4"></div>
+    <div class="hero-grid"></div>
+    <div class="grain-layer"></div>
+  </div>
+
+  <div class="app-shell">
+    <!-- Top Bar: Corner-Lit Apple Liquid Glass -->
+    <div class="top-bar-wrap">
+      <header class="top-bar lg-crystal" id="lgTopBar">
+        <div class="brand">
+          <div class="brand-gem" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+              <polyline points="2 17 12 22 22 17"></polyline>
+              <polyline points="2 12 12 17 22 12"></polyline>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-title">نهایة الحکمة</span>
+            <span class="brand-sub">سامانه مطالعه راحت</span>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button type="button" class="glass-icon-btn" id="themeBtn" aria-label="تغییر حالت تاریک و روشن" title="تغییر حالت تاریک و روشن">
+            <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </button>
+          <button type="button" class="glass-icon-btn" id="printBtn" aria-label="چاپ یا ذخیره PDF" title="چاپ / ذخیره PDF">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+          </button>
+        </div>
+      </header>
+    </div>
+
+    <!-- Hero (Zero Meta Pill Above Title) + Nested Translucent Liquid Glass Switch -->
+    <section class="hero">
+      <h1 class="hero-title">مرحله سوم: وجود ذهنی و خارجی</h1>
+      <div class="hero-ar" dir="rtl" lang="ar">المرحلة الثالثة: في انقسام الوجود إلی ذهنيّ وخارجيّ</div>
+
+      <div class="mode-switch-stage">
+        <div class="mode-switch lg-crystal" id="modeSwitch" data-active="content" role="tablist" aria-label="حالت مطالعه">
+          <div class="mode-thumb" aria-hidden="true"></div>
+
+          <button type="button" class="mode-tab active" id="tabContent" role="tab" aria-selected="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+            <span>محتوا</span>
+          </button>
+
+          <button type="button" class="mode-tab" id="tabChart" role="tab" aria-selected="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"></rect><rect x="14" y="3" width="7" height="7" rx="2"></rect><rect x="14" y="14" width="7" height="7" rx="2"></rect><path d="M10 6.5h4M17.5 10v4"></path></svg>
+            <span>نمودار</span>
+          </button>
+
+          <button type="button" class="mode-tab" id="tabPresent" role="tab" aria-selected="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+            <span>نمایش</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 1: CONTENT ==================== -->
+    <main id="viewContent" class="view-panel active">
+      <nav class="chapter-strip" id="chapterStrip" aria-label="بخش‌های مرحله سوم"></nav>
+      <article class="lg-card chapter-card" id="chapterStage"></article>
+      <div class="chapter-pager">
+        <button type="button" class="btn-ghost" id="prevChBtn">بخش قبلی</button>
+        <button type="button" class="btn-ghost" id="nextChBtn">بخش بعدی</button>
+      </div>
+    </main>
+
+    <!-- ==================== TAB 2: CLEAN RTL TREE DIAGRAM ==================== -->
+    <section id="viewChart" class="view-panel">
+      <div class="lg-card diagram-card">
+        <div class="diagram-toolbar">
+          <div class="diagram-filters" id="diagramFilters"></div>
+          <div class="zoom-group">
+            <button type="button" class="zoom-btn" id="zoomOutBtn" aria-label="کوچک‌نمایی">−</button>
+            <button type="button" class="zoom-btn" id="zoomResetBtn" aria-label="اندازه اصلی">۱۰۰٪</button>
+            <button type="button" class="zoom-btn" id="zoomInBtn" aria-label="بزرگ‌نمایی">+</button>
+          </div>
+        </div>
+        <div class="diagram-viewport" id="diagramViewport">
+          <div class="diagram-canvas" id="diagramCanvas">
+            <svg id="stageDiagramSvg" dir="ltr" width="1020" height="720" viewBox="0 0 1020 720" xmlns="http://www.w3.org/2000/svg"></svg>
+          </div>
+        </div>
+        <div class="diagram-inspector">
+          <div>
+            <div class="insp-title" id="inspTitle">مرحله سوم: وجود ذهنی و خارجی</div>
+            <div class="insp-sub" id="inspSub">روی هر گره کلیک کن تا توضیح خلاصه‌اش را ببینی؛ روی نمودار بکش تا جابه‌جا شوی.</div>
+          </div>
+          <div class="insp-actions">
+            <button type="button" class="btn-primary" id="inspJumpBtn">رفتن به این بخش</button>
+            <button type="button" class="btn-ghost" id="inspPresentBtn">پخش نمایش</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: MONOCHROME APPLE KEYNOTE MOTION STAGE ==================== -->
+    <section id="viewPresent" class="view-panel">
+      <div class="keynote-wrapper" id="keynoteWrap">
+        <div class="kn-studio-light" id="knStudioLight" aria-hidden="true"></div>
+        <div class="kn-studio-grid" aria-hidden="true"></div>
+
+        <div class="kn-top">
+          <div class="kn-ch-pills" id="knChPills"></div>
+          <button type="button" class="kn-ch-btn" id="knFullscreenBtn" aria-label="تمام‌صفحه">تمام‌صفحه</button>
+        </div>
+
+        <div class="kn-progress-bar" id="knProgressBar"></div>
+
+        <div class="kn-stage" id="knStage" tabindex="0" aria-label="صحنه نمایش — برای گام بعدی لمس یا کلیک کن">
+          <div class="kn-hero-anchor" id="knHeroAnchor">
+            <div class="kn-hero-block" id="knHeroBlock">
+              <div class="kn-kicker" id="knKicker"></div>
+              <h2 class="kn-title" id="knTitle"></h2>
+              <div class="kn-ar-sub" id="knArSub"></div>
+            </div>
+            <div class="kn-dock-rule" aria-hidden="true"></div>
+          </div>
+
+          <div class="kn-center-arena" id="knCenterArena">
+            <div class="kn-copy-stage" id="knCopyStage"></div>
+            <div class="kn-motion-slot" id="knMotionSlot"></div>
+          </div>
+        </div>
+
+        <!-- Compact Bottom-Right Liquid Glass Previous Button -->
+        <button type="button" class="kn-corner-btn prev-corner lg-crystal" id="knPrevBtn" aria-label="گام قبلی" title="قبلی">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+
+        <!-- Minimal Center Progress Pips -->
+        <div class="kn-bottom-meta">
+          <div class="kn-dots" id="knDots"></div>
+          <div class="kn-meta-text" id="knMetaText"></div>
+        </div>
+
+        <!-- Compact Bottom-Left Liquid Glass Next Button -->
+        <button type="button" class="kn-corner-btn next-corner lg-crystal" id="knNextBtn" aria-label="گام بعدی" title="بعدی">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const STORE = 'nahayat_s3_v1_';
+      const getStore = (k, fb) => { try { const v = localStorage.getItem(STORE + k); return v !== null ? v : fb; } catch (e) { return fb; } };
+      const setStore = (k, v) => { try { localStorage.setItem(STORE + k, String(v)); } catch (e) {} };
+      const fa = (n) => String(n).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[Number(d)]);
+
+      const toastEl = document.getElementById('toast');
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2800);
+      }
+
+      // ==================== ACHROMATIC SNELL BEVEL REFRACTION ====================
+      const isChromium = Boolean(window.chrome) || /Edg\/|Chrome\/|CriOS\/|Chromium\//.test(navigator.userAgent);
+
+      function squircleHeight(t) {
+        const c = Math.max(0, Math.min(1, t));
+        return Math.pow(Math.max(0, 1 - Math.pow(1 - c, 4)), 0.25);
+      }
+
+      function snellOffset(t) {
+        const eps = 0.004;
+        const deriv = (squircleHeight(t + eps) - squircleHeight(t - eps)) / (2 * eps);
+        const nLen = Math.hypot(-deriv, 1);
+        const sin1 = Math.min(0.99, Math.abs(deriv) / nLen);
+        const sin2 = sin1 / 1.5;
+        const cos2 = Math.sqrt(Math.max(0.0001, 1 - sin2 * sin2));
+        return Math.min(1, (sin1 - sin2 * cos2) * 1.35 * (t * t));
+      }
+
+      const snellLUT = new Float32Array(256);
+      (function () {
+        let maxD = 0.0001;
+        for (let i = 0; i < 256; i++) { snellLUT[i] = snellOffset(i / 255); if (snellLUT[i] > maxD) maxD = snellLUT[i]; }
+        for (let i = 0; i < 256; i++) snellLUT[i] /= maxD;
+      })();
+
+      function buildDispMap(w, h, radius, bezel) {
+        const W = Math.max(36, Math.round(w)), H = Math.max(36, Math.round(h));
+        const c = document.createElement('canvas');
+        c.width = W; c.height = H;
+        const ctx = c.getContext('2d');
+        const img = ctx.createImageData(W, H);
+        const d = img.data;
+
+        const r = Math.max(4, Math.min(radius, Math.min(W, H) / 2));
+        const bz = Math.max(5, Math.min(bezel, Math.min(W, H) / 2));
+        const hw = W / 2, hh = H / 2, ix = hw - r, iy = hh - r;
+
+        for (let py = 0; py < H; py++) {
+          for (let px = 0; px < W; px++) {
+            const lx = px - hw, ly = py - hh;
+            const qx = Math.abs(lx) - ix, qy = Math.abs(ly) - iy;
+            const ox = Math.max(qx, 0), oy = Math.max(qy, 0);
+            const sdf = Math.hypot(ox, oy) + Math.min(Math.max(qx, qy), 0) - r;
+            let nx = 0, ny = 0, mag = 0;
+            if (sdf <= 0 && sdf > -bz) {
+              const t = 1 + sdf / bz;
+              mag = snellLUT[Math.max(0, Math.min(255, Math.round(t * 255)))];
+              if (qx > 0 && qy > 0) {
+                const len = Math.max(0.0001, Math.hypot(ox, oy));
+                nx = (ox / len) * (lx < 0 ? -1 : 1);
+                ny = (oy / len) * (ly < 0 ? -1 : 1);
+              } else if (qx > qy) { nx = lx < 0 ? -1 : 1; }
+              else { ny = ly < 0 ? -1 : 1; }
+            }
+            const i = (py * W + px) * 4;
+            d[i] = Math.round(128 + nx * mag * 127);
+            d[i + 1] = Math.round(128 + ny * mag * 127);
+            d[i + 2] = 128;
+            d[i + 3] = 255;
+          }
+        }
+        ctx.putImageData(img, 0, 0);
+        return { url: c.toDataURL('image/png'), W, H };
+      }
+
+      const opticalTargets = [
+        { el: document.getElementById('lgTopBar'), mapEl: document.getElementById('lgTopMap'), filterId: 'lg-top-filter', bezel: 9, radius: 77, blur: 6 },
+        { el: document.getElementById('modeSwitch'), mapEl: document.getElementById('lgPillMap'), filterId: 'lg-pill-filter', bezel: 10, radius: 77, blur: 3 },
+        { el: document.getElementById('knPrevBtn'), mapEl: document.getElementById('lgPrevMap'), filterId: 'lg-btn-prev-filter', bezel: 8, radius: 22, blur: 4 },
+        { el: document.getElementById('knNextBtn'), mapEl: document.getElementById('lgNextMap'), filterId: 'lg-btn-next-filter', bezel: 8, radius: 22, blur: 4 }
+      ];
+
+      function refreshOpticalGlass() {
+        if (!isChromium) return;
+        opticalTargets.forEach((t) => {
+          if (!t.el || !t.mapEl) return;
+          const rect = t.el.getBoundingClientRect();
+          if (rect.width < 20 || rect.height < 20) return;
+          const m = buildDispMap(rect.width, rect.height, t.radius, t.bezel);
+          t.mapEl.setAttribute('width', String(m.W));
+          t.mapEl.setAttribute('height', String(m.H));
+          t.mapEl.setAttribute('href', m.url);
+          const bf = `url(#${t.filterId}) blur(${t.blur}px) saturate(145%) brightness(1.04)`;
+          t.el.style.backdropFilter = bf;
+          t.el.style.webkitBackdropFilter = bf;
+        });
+      }
+
+      document.addEventListener('pointermove', (e) => {
+        const el = e.target.closest('.lg-crystal');
+        if (!el) return;
+        const r = el.getBoundingClientRect();
+        el.style.setProperty('--mx', ((e.clientX - r.left) / Math.max(1, r.width) * 100).toFixed(1) + '%');
+        el.style.setProperty('--my', ((e.clientY - r.top) / Math.max(1, r.height) * 100).toFixed(1) + '%');
+      }, { passive: true });
+
+      (function initAurora() {
+        const orbs = ['orb1', 'orb2', 'orb3', 'orb4'].map((id) => document.getElementById(id));
+        let smoothP = 0, vel = 0, lastS = window.scrollY, t = 0;
+        function tick() {
+          t += 0.006;
+          const maxS = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+          const curS = window.scrollY;
+          vel = vel * 0.86 + (curS - lastS) * 0.035;
+          lastS = curS;
+          smoothP += (Math.max(0, Math.min(1, curS / maxS)) - smoothP) * 0.055;
+          const kick = Math.max(-20, Math.min(20, vel));
+          orbs[0].style.transform = `translate3d(${(Math.sin(t) * 24 - smoothP * 50).toFixed(1)}px, ${(Math.cos(t * 0.8) * 18 + smoothP * 48 + kick).toFixed(1)}px, 0)`;
+          orbs[1].style.transform = `translate3d(${(Math.cos(t * 0.9) * 28 + smoothP * 60).toFixed(1)}px, ${(Math.sin(t * 0.7) * 20 - smoothP * 36 - kick).toFixed(1)}px, 0)`;
+          orbs[2].style.transform = `translate3d(${(Math.sin(t * 0.7 + 1) * 26 - smoothP * 42).toFixed(1)}px, ${(Math.cos(t * 0.85) * 22 - smoothP * 54 + kick * 0.8).toFixed(1)}px, 0)`;
+          orbs[3].style.transform = `translate3d(${(Math.cos(t * 0.75 + 2) * 22 + smoothP * 46).toFixed(1)}px, ${(Math.sin(t * 0.9) * 18 + smoothP * 36 - kick * 0.7).toFixed(1)}px, 0)`;
+          requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      })();
+
+      // ==================== GROUNDED STAGE 3 DATA (STRICTLY UP TO «وتبیّن بذلک انقسام الموجود إلی خارجيّ وذهنيّ») ====================
+      const chapters = [
+        {
+          id: 1,
+          short: 'بخش ۱ · تعریف و ۴ مذهب',
+          title: 'مذهب حکما در وجود ذهنی و سه دیدگاه منکران',
+          arTitle: 'مذهب الحکماء في الوجود الذهنيّ والمذاهب الثلاثة المخالفة',
+          blocks: [
+            {
+              heading: 'مذهب مشهور حکما: وجود ذهنی دقیقاً یعنی چه؟',
+              text: 'فلاسفه‌ی اسلامی معتقدند هر چیزی که در دنیای بیرون هست — مثل آتش، انسان یا درخت — فقط یک نوع وجود ندارد. همان <strong>خودِ ماهیت</strong>، علاوه بر <span class="ar-term">وجود خارجی</span> (که آثار واقعی و بیرونی‌اش مثل گرما و سوزاندن بر آن بار می‌شود)، یک نوع وجود دیگر هم دارد که در آن <strong>عینِ آن آثار خارجی بر آن مترتب نمی‌شود</strong> — هرچند ممکن است آثارِ دیگری غیر از آثار خارجی‌اش داشته باشد.<br>حکما به همین نحوه‌ی دوم از وجود می‌گویند: <span class="ar-term">الوجود الذهنيّ</span>؛ و حقیقتِ <strong>علم ما به ماهیت اشیا</strong> دقیقاً همین حضورِ خودِ ماهیت در ظرف ذهن است.',
+              example: '<strong>مثال روشن:</strong> وقتی به «آتش» فکر می‌کنی، خودِ ماهیتِ آتش با یک وجودِ ذهنی در ذهن تو حاضر شده؛ به همین دلیل سرِ تو نمی‌سوزد و حرارت بیرونی ندارد (آثار خارجیِ آتش مترتب نمی‌شود)، اما آثارِ ذهنی مثل کلی بودن، قابل تعریف بودن یا ایجاد ترس و تصمیم در ذهن را دارد.'
+            },
+            {
+              heading: 'گروهی وجود ذهنی را انکار کردند — علم را چطور توجیه می‌کنند؟',
+              text: 'مخالفانِ وجود ذهنی قبول ندارند که خودِ ماهیتِ اشیا در ذهن ما موجود شود. اما چون هیچ‌کس نمی‌تواند اصلِ «علم داشتن» را انکار کند، برای توضیحِ اینکه پس هنگام دانستن چه اتفاقی می‌افتد، به <strong>سه مذهب</strong> تقسیم شدند:',
+              list: [
+                '<strong>۱. مذهب اِضافه (پیوند مستقیم):</strong> برخی گفتند هنگام علم، اصلاً چیزی در ذهن ساخته نمی‌شود؛ بلکه علم فقط یک جور <em>نسبت و پیوندِ مستقیم</em> (<span class="ar-term">نوع إضافة</span>) از طرف نفسِ ما به خودِ معلومِ خارجی است.',
+                '<strong>۲. مذهب شَبَحِ مُحاکی (منسوب به قدما):</strong> گروهی دیگر — که این نظر را به فیلسوفانِ پیشین نسبت داده‌اند — پذیرفتند چیزی در ذهن حاصل می‌شود، اما گفتند آن چیز «خودِ ماهیتِ شیء» نیست؛ بلکه یک <strong>شَبَح و پیکره‌ی حکایت‌گر</strong> (<span class="ar-term">شبح محاکي</span>) است که مثلِ رابطه‌ی <em>مجسمه با صاحبِ مجسمه</em> از واقعیتِ بیرون حکایت می‌کند، در حالی که ماهیتِ این دو با هم کاملاً بیگانه (<span class="ar-term">مباین</span>) است.',
+                '<strong>۳. مذهب شَبَحِ غیرمحاکی (خطای منظم):</strong> دسته‌ی سوم پا را فراتر گذاشتند و گفتند آنچه در ذهن می‌آید نه تنها ماهیتش با بیرون بیگانه است، بلکه حتی <strong>حکایت‌گر و شبیه به آن هم نیست</strong>! پس در هر علمی، نفس دچار یک <em>خطا</em> می‌شود؛ اما این خطا یک <strong>خطای منظم</strong> (<span class="ar-term">خطأ منظّم</span>) است که زندگی انسان را به هم نمی‌زند.'
+              ],
+              example: '<strong>مثالِ علامه برای «خطای منظم»:</strong> انسانی را فرض کن که در تمام عمرش، هر وقت رنگِ <strong>قرمز</strong> (<span class="ar-term">حمرة</span>) را می‌بیند، در ذهنش به شکلِ <strong>سبز</strong> (<span class="ar-term">خضرة</span>) ثبت می‌شود؛ اما همیشه روی همان سبزی که می‌بیند، دقیقاً آثارِ قرمز را بار می‌کند (مثلاً با دیدن آن پشت چراغ قرمز می‌ایستد!). زندگی‌اش لنگ نمی‌ماند، ولی تصورش از واقعیت دائماً خطاست.'
+            }
+          ],
+          bookText: 'المعروف من مذهب الحکماء أنّ لهذه الماهيّات الموجودة في الخارج المترتّبة عليها آثارها وجوداً آخر لا تترتّب عليها فيه آثارها الخارجيّة بعينها، وإن ترتّبت آثار أخر غير آثارها الخارجيّة. وهذا النحو من الوجود هو الّذي نسمّيه: «الوجود الذهنيّ» وهو علمنا بماهيّات الأشياء.<br><br>وأنکر الوجود الذهنيّ قوم، وانقسموا في تفسير العلم إلی ثلاثة مذاهب: فذهب بعضهم إلی أنّ العلم إنّما هو نوع إضافة من النفس إلی المعلوم الخارجيّ. وذهب بعضهم — ونسب إلی القدماء — إلی أنّ الحاصل في الذهن عند العلم بالأشياء أشباحها المحاکية لها، کما يحاکي التمثال ذا التمثال، مع مباينتهما ماهيّة. وقال آخرون بالأشباح مع المباينة وعدم المحاکاة. ففيه خطأ من النفس غير أنّه خطأ منظّم لا يختلّ به حياة الإنسان، کما لو فرض إنسان يری الحمرة خضرة دائماً، فيرتّب علی ما يراه خضرة آثار الحمرة دائماً.',
+          quiz: [
+            {
+              q: 'طبق مذهب مشهور حکما، تفاوت وجود ذهنی یک ماهیت با وجود خارجی آن چیست؟',
+              opts: [
+                'در وجود ذهنی هیچ اثری — نه خارجی و نه غیرخارجی — بر ماهیت مترتب نمی‌شود.',
+                'در وجود ذهنی عینِ آثار خارجیِ آن ماهیت مترتب نمی‌شود، هرچند آثار دیگری غیر از آثار خارجی بر آن مترتب می‌شود.',
+                'در وجود ذهنی ماهیتِ جدیدی که با شیء خارجی مباین است ساخته می‌شود.'
+              ],
+              ans: 1,
+              topic: 'تعریف وجود ذهنی نزد حکما'
+            },
+            {
+              q: 'تشبیه «تمثال به ذی‌التمثال» (مجسمه و صاحب مجسمه) دقیقاً بیانگر کدام مذهب از منکران وجود ذهنی است؟',
+              opts: [
+                'مذهب اضافه (پیوند مستقیم نفس به معلوم خارجی)',
+                'مذهب شبح غیرمحاکی و خطای منظم',
+                'مذهب شبح محاکی با مباینت ماهوی (منسوب به قدما)'
+              ],
+              ans: 2,
+              topic: 'سه مذهب منکران'
+            },
+            {
+              q: 'مثالِ «کسی که همیشه سرخی را سبزی می‌بیند ولی آثار سرخی را بر آن بار می‌کند» برای توضیح کدام نظریه آمده است؟',
+              opts: [
+                'مذهب اشباح با مباینت و عدم محاکاة (خطای منظم)',
+                'مذهب مشهور حکما در تفاوت آثار',
+                'مذهب اضافه بین نفس و معلوم'
+              ],
+              ans: 0,
+              topic: 'نظریه خطای منظم'
+            }
+          ],
+          chart: [
+            { title: 'مذهب حکما: وجود ذهنی', sub: 'حضور خود ماهیت بدون آثار خارجی، ولی با آثار ذهنی' },
+            { title: 'منکر ۱: نظریه اضافه', sub: 'علم = نسبت و پیوند مستقیم نفس با معلوم خارجی' },
+            { title: 'منکر ۲: شبح محاکی (قدما)', sub: 'مثل تمثال و ذی‌التمثال؛ حکایت هست ولی ماهیت مباین است' },
+            { title: 'منکر ۳: شبح غیرمحاکی', sub: 'مباینت + عدم محاکات؛ خطای منظم مثل سرخی به جای سبزی' }
+          ],
+          scenes: [
+            {
+              kicker: 'بخش ۱ · تعریف و مذهب حکما',
+              title: 'وجود ذهنی دقیقاً چیست؟',
+              arSub: 'وجودٌ آخر لا تترتّب علیه آثارها الخارجیّة بعینها',
+              beats: [
+                {
+                  tag: '۱ · دو ظرف، یک ماهیت',
+                  lead: 'یک ماهیت در بیرون آثارش را دارد، اما در ذهن بدون آثارِ خارجی حاضر است.',
+                  desc: 'به نظر حکما، همان ماهیتِ آتش که در خارج می‌سوزاند، یک وجودِ دیگر هم دارد که در آن <strong>عینِ آثار خارجی</strong> (سوزاندن و گرما) بار نمی‌شود — هرچند آثارِ دیگری مثل کلیت یا تعریف‌پذیری دارد.',
+                  ar: '«لا تترتّب علیها فیه آثارها الخارجیّة بعینها، وإن ترتّبت آثار أخر»',
+                  schematic: 's3_fire_contrast'
+                },
+                {
+                  tag: '۲ · حقیقت علم نزد حکما',
+                  lead: 'علم ما به اشیا یعنی حضورِ خودِ ماهیت در ظرف ذهن.',
+                  desc: 'پس در علمِ حصولی، یک کپیِ بیگانه به جای شیء نمی‌نشیند؛ بلکه <strong>خودِ ماهیتِ شیء</strong> با حفظ عینیت ماهوی، به نحوه‌ی «وجود ذهنی» نزد ما حاضر می‌شود.',
+                  ar: '«وهذا النحو من الوجود هو الّذي نسمّیه: الوجود الذهنيّ»',
+                  schematic: 's3_essence_bridge'
+                }
+              ]
+            },
+            {
+              kicker: 'بخش ۱ · سه دیدگاه رقیب',
+              title: 'منکران وجود ذهنی چه می‌گویند؟',
+              arSub: 'وانقسموا في تفسیر العلم إلی ثلاثة مذاهب',
+              beats: [
+                {
+                  tag: 'مذهب اول · اضافه',
+                  lead: 'هیچ صورتی در ذهن نیست؛ علم فقط «نسبت» به بیرون است.',
+                  desc: 'گروه اول می‌گویند ذهن مثل یک اتاق خالی است که فقط یک <strong>خطِ ارتباط و اضافه</strong> مستقیم از نفس به طرفِ معلومِ خارجی می‌کشد.',
+                  ar: '«إنّ العلم إنّما هو نوع إضافة من النفس إلی المعلوم الخارجيّ»',
+                  schematic: 's3_op_izafa'
+                },
+                {
+                  tag: 'مذهب دوم · شبح محاکی (قدما)',
+                  lead: 'چیزِ حاضر در ذهن شبح و مجسمه‌ی شیء است، نه خودِ ماهیتش.',
+                  desc: 'این گروه می‌گویند نسبتِ صورتِ ذهنی به شیء خارجی مثل <strong>مجسمه به صاحبِ مجسمه</strong> است: از آن حکایت می‌کند، ولی از نظر ماهیت کاملاً بیگانه (<span class="ar-term">مباین</span>) هستند.',
+                  ar: '«أشباحها المحاکیة لها، کما یحاکي التمثال ذا التمثال، مع مباینتهما ماهیّة»',
+                  schematic: 's3_op_shabah_sim'
+                },
+                {
+                  tag: 'مذهب سوم · شبح غیرمحاکی',
+                  lead: 'نه عینیت ماهوی هست، نه حکایت — یک «خطای منظم»!',
+                  desc: 'گروه سوم می‌گویند نفس دائماً خطا می‌کند (مثلاً سرخی را همیشه سبز می‌بیند)، اما چون منظم است و آثارِ سرخی را بر آن سبز بار می‌کند، زندگی مختل نمی‌شود.',
+                  ar: '«ففیه خطأ من النفس غیر أنّه خطأ منظّم لا یختلّ به حیاة الإنسان»',
+                  schematic: 's3_op_shabah_err'
+                }
+              ]
+            }
+          ]
+        },
+        {
+          id: 2,
+          short: 'بخش ۲ · برهان وجود ذهنی',
+          title: 'دو برهان اثبات وجود ذهنی و گام تعمیم',
+          arTitle: 'البرهان علی ثبوت الوجود الذهنيّ وتعمیم النتیجة',
+          blocks: [
+            {
+              heading: 'برهان اول: تصور اشیای خارجی با صفتِ «کلیّت و صرافت»',
+              text: 'ما اشیای موجود در دنیای بیرون — مثل «انسان» یا «اسب» — را به شکلِ <strong>کلی</strong> (قابل انطباق بر میلیون‌ها فرد) و <strong>صِرف و خالص</strong> (جدا از قد، رنگ، زمان و مکانِ خاص) تصور می‌کنیم و همین صفت‌ها را به آن‌ها نسبت می‌دهیم.<br>وقتی چیزی در وجدان ما حاضر است و رویش حکم صادر می‌کنیم، تردیدی نیست که یک نوع <strong>ثبوت و وجود</strong> دارد. از طرف دیگر، این ماهیت با صفتِ «کلیت و خلوص» قطعاً در دنیای خارج وجود ندارد؛ چون هرچه در خارج هست گرفتارِ <span class="ar-term">شخصیّت و اختلاط</span> (فردِ مشخصِ آمیخته با زمان و مکان و عوارض) است. پس نتیجه قطعی است: این ماهیت در <strong>ظرفِ دیگری</strong> موجود است که آثارِ خارجی ندارد؛ و ما نامِ آن ظرف را می‌گذاریم «ذهن».',
+              example: '<strong>مثال لمسی:</strong> در خیابان هیچ‌وقت نمی‌توانی با «انسانِ کلی و خالص» دست بدهی! هرکس را می‌بینی یا علی است با قد و سن مشخص، یا سارا است با ویژگی‌های خودش. اما در درونت دقیقاً مفهومِ «انسانِ خالص و کلی» حاضر است و می‌گویی «انسان کلی است». پس جایگاه این حضور، ظرفِ ذهن است.'
+            },
+            {
+              heading: 'برهان دوم: تصور «امور عدمی و محالات»',
+              text: 'ما چیزهایی را تصور می‌کنیم که در دنیای بیرون اصلاً وجود ندارند و حتی <strong>وجودشان محال است</strong> — مثل <span class="ar-term">عدم مطلق</span>، <span class="ar-term">معدوم مطلق</span>، <span class="ar-term">اجتماع نقیضین</span> و دیگر محالات.<br>نکته‌ی طلایی برهان اینجاست: این امور نزدِ ما <strong>احکامِ ثبوتی و واقعی</strong> می‌گیرند؛ مثلاً <strong>از یکدیگر متمایزند</strong> (تصورِ عدم مطلق با تصورِ اجتماع نقیضین فرق دارد) و <strong>پس از غیبت دوباره نزد ما حاضر می‌شوند</strong> (یادت می‌افتد و دوباره تصورش می‌کنی). چیزی که صفت و حکمِ ثبوتی می‌پذیرد، ناگزیر باید یک نحو ثبوت و وجودی داشته باشد. چون در خارج معدوم است، پس قطعاً ثبوتش <strong>در ذهن</strong> است.'
+            },
+            {
+              heading: 'گام پایانی برهان: تعمیم از طریق «هم‌سنخی همه معقولات»',
+              text: 'شاید بپرسی «این دو برهان فقط برای کلیات و امور عدمی بود؛ تکلیف بقیه‌ی چیزهایی که می‌فهمیم چیست؟». علامه بلافاصله پرونده را می‌بندد: ما با وجدانِ خود هیچ شکی نداریم که <strong>همه‌ی آنچه تعقل می‌کنیم از یک سِنخ و یک جنس است</strong> (<span class="ar-term">من سنخ واحد</span>).<br>بنابراین نتیجه به همه‌ی اشیا تعمیم پیدا می‌کند: همان‌طور که اشیا در خارج وجودی با آثار خارجی دارند، در ذهن نیز وجودی دارند که عینِ آن آثارِ خارجی خاص بر آن مترتب نمی‌شود — هرچند آثارِ دیگری غیر از آثار خارجی بر آن بار می‌گردد.'
+            }
+          ],
+          bookText: 'والبرهان علی ثبوت الوجود الذهنيّ: أنّا نتصوّر هذه الأمور الموجودة في الخارج — کالإنسان والفرس مثلاً — علی نعت الکلّيّة والصرافة، ونحکم عليها بذلک، ولا نرتاب أنّ لمتصوّرنا هذا ثبوتاً مّا في ظرف وجداننا، وحکمنا عليه بذلک، فهو موجود بوجود مّا؛ وإذ ليس بهذه النعوت موجوداً في الخارج، لأنّه فيه علی نعت الشخصيّة والاختلاط، فهو موجود في ظرف آخر لا تترتّب عليه فيه آثاره الخارجيّة، ونسمّيه: «الذهن».<br><br>وأيضاً نتصوّر أموراً عدميّة غير موجودة في الخارج، کالعدم المطلق والمعدوم المطلق واجتماع النقيضين وسائر المحالات، فلها ثبوت مّا عندنا لاتّصافها بأحکام ثبوتيّة کتميّزها من غيرها وحضورها لنا بعد غيبتها عنّا وغير ذلک؛ وإذ ليس هو الثبوت الخارجيّ، لأنّها معدومة فيه ففي الذهن.<br><br>ولا نرتاب أنّ جميع ما نعقله من سنخ واحد، فالأشياء کما أنّ لها وجوداً في الخارج ذا آثار خارجيّة، لها وجود في الذهن لا تترتّب عليها فيه تلک الآثار الخارجيّة، وإن ترتّبت عليها آثار أخر غير آثارها الخارجيّة الخاصّة.',
+          quiz: [
+            {
+              q: 'در برهان اول، چرا «انسانِ کلی و صِرف» نمی‌تواند موجودِ خارجی باشد؟',
+              opts: [
+                'چون انسان در خارج اصلاً وجود ندارد.',
+                'چون هر موجودی در خارج به نعتِ «شخصیّت و اختلاط» است، نه کلیّت و صرافت.',
+                'چون موجود خارجی هیچ اثری ندارد.'
+              ],
+              ans: 1,
+              topic: 'برهان اول (کلیت و صرافت)'
+            },
+            {
+              q: 'در برهان دوم، دلیل اینکه امور عدمی و محالات (مثل اجتماع نقیضین) نزد ما «ثبوتی» دارند چیست؟',
+              opts: [
+                'اتصاف آن‌ها به احکام ثبوتی، مانند تمایز از غیر و حضور پس از غیبت.',
+                'چون ممکن است روزی در خارج محقق شوند.',
+                'چون فقط الفاظی هستند که بر زبان می‌آوریم.'
+              ],
+              ans: 0,
+              topic: 'برهان دوم (امور عدمی)'
+            },
+            {
+              q: 'علامه چگونه نتیجه‌ی دو برهان را به «همه‌ی اشیا و معقولات» تعمیم می‌دهد؟',
+              opts: [
+                'از طریق نقل قول از قدما.',
+                'با تکیه بر اینکه هیچ شکی نداریم همه‌ی آنچه تعقل می‌کنیم از «سنخ واحد» است.',
+                'با اثبات اینکه هیچ تفاوتی میان خارج و ذهن نیست.'
+              ],
+              ans: 1,
+              topic: 'گام تعمیم (سنخ واحد)'
+            }
+          ],
+          chart: [
+            { title: 'برهان ۱: کلیت و صرافت', sub: 'خارج = شخصیت و اختلاط · ذهن = کلیت و خلوص' },
+            { title: 'برهان ۲: امور عدمی و محال', sub: 'تمایز از غیر + حضور بعد از غیبت = احکام ثبوتی در ذهن' },
+            { title: 'گام تعمیم: سنخ واحد', sub: 'همه‌ی معقولات هم‌سنخ‌اند ← همه‌ی ماهیات وجود ذهنی دارند' }
+          ],
+          scenes: [
+            {
+              kicker: 'بخش ۲ · برهان اول',
+              title: 'کلیّت و صرافت در برابر شخصیّت و اختلاط',
+              arSub: 'علی نعت الکلّیّة والصرافة … علی نعت الشخصیّة والاختلاط',
+              beats: [
+                {
+                  tag: '۱ · قانون دنیای خارج',
+                  lead: 'در خارج، هیچ چیزِ «کلی و خالص» پیدا نمی‌شود.',
+                  desc: 'هر انسان یا اسبی که در بیرون وجود دارد، فردی <strong>مشخص</strong> و <strong>آمیخته</strong> با رنگ، قد، زمان و مکان است (<span class="ar-term">الشخصیّة والاختلاط</span>).',
+                  ar: '«لأنّه فیه علی نعت الشخصیّة والاختلاط»',
+                  schematic: 's3_ext_mixed'
+                },
+                {
+                  tag: '۲ · کشف ظرفِ ذهن',
+                  lead: 'اما در وجدانِ ما، «انسانِ کلی و خالص» ثبوت دارد و بر آن حکم می‌کنیم.',
+                  desc: 'این متصوّر که با صفت کلیت و صرافت نزد ما حاضر است، حتماً وجودی دارد؛ چون ظرفش خارج نیست، پس در ظرفِ <strong>ذهن</strong> موجود است.',
+                  ar: '«فهو موجود في ظرف آخر … ونسمّیه: الذهن»',
+                  schematic: 's3_mind_pure'
+                }
+              ]
+            },
+            {
+              kicker: 'بخش ۲ · برهان دوم و تعمیم',
+              title: 'امور عدمی، محالات و وحدتِ سنخ معقولات',
+              arSub: 'کالعدم المطلق … وجمیع ما نعقله من سنخ واحد',
+              beats: [
+                {
+                  tag: '۱ · احکام ثبوتی برای معدومات',
+                  lead: 'چیزهایی که در خارج اصلاً نیستند، در ذهن «احکام واقعی» می‌گیرند.',
+                  desc: 'عدم مطلق، معدوم مطلق و اجتماع نقیضین در خارج هیچ‌اند؛ اما نزد ما <strong>از هم متمایزند</strong> و <strong>پس از غیبت دوباره حاضر می‌شوند</strong>. پس در ذهن ثبوت دارند.',
+                  ar: '«لاتّصافها بأحکام ثبوتیّة کتمیّزها من غیرها وحضورها لنا بعد غیبتها»',
+                  schematic: 's3_void_tokens'
+                },
+                {
+                  tag: '۲ · تعمیم با «سنخ واحد»',
+                  lead: 'همه‌ی دانسته‌های ما از یک جنس‌اند؛ پس حکم شامل همه‌ی ماهیات می‌شود.',
+                  desc: 'ما در وجدانِ خود تردیدی نداریم که همه‌ی معقولات از <strong>سنخ واحد</strong> هستند؛ پس همه‌ی اشیا علاوه بر وجود خارجی، وجود ذهنی هم دارند.',
+                  ar: '«ولا نرتاب أنّ جمیع ما نعقله من سنخ واحد»',
+                  schematic: 's3_same_genus'
+                }
+              ]
+            }
+          ]
+        },
+        {
+          id: 3,
+          short: 'بخش ۳ · ابطال منکران',
+          title: 'ابطال هر سه مذهب منکران و نتیجه‌ی نهایی',
+          arTitle: 'إبطال المذاهب المخالفة الثلاثة والنتیجة النهائیة',
+          blocks: [
+            {
+              heading: '۱. ابطال مذهب اِضافه (دو اشکال قاطع)',
+              text: 'اگر آنچه تعقل می‌کنیم عینِ همان موجودِ خارجی باشد و علم فقط یک پیوند و اضافه به بیرون باشد، به <strong>دو بن‌بست قطعی</strong> می‌خوریم:',
+              list: [
+                '<strong>محال شدنِ تعقلِ امور عدمی و محالات:</strong> اضافه و پیوند حتماً دو طرفِ موجود می‌خواهد. اگر طرفِ دوم در خارج وجود نداشته باشد (مثل عدم مطلق یا معدوم)، اصلاً پیوندی شکل نمی‌گیرد و نباید بتوانیم هیچ امر عدمی را تصور کنیم — در حالی که به روشنی تصور می‌کنیم!',
+                '<strong>محال شدنِ وقوعِ خطا در علم:</strong> اگر علم همیشه وصل شدنِ مستقیم به عینِ واقعیتِ خارجی بود، دیگر هیچ انسانی هرگز در علم و شناختش <strong>دچار خطا نمی‌شد</strong>؛ در حالی که خطا در دانش بشر یک واقعیت انکارناپذیر است.'
+              ]
+            },
+            {
+              heading: '۲. ابطال مذهب شَبَحِ مُحاکی (دو اشکال سنگین: سفسطه و دُور)',
+              text: 'اگر بگوییم آنچه در ذهن ماست فقط یک «شبح و مجسمه‌ی شبیه» است که ماهیتش با شیء خارجی فرق دارد، دو فاجعه‌ی منطقی پیش می‌آید:',
+              list: [
+                '<strong>رفع عینیت ماهوی و سقوط در سفسطه:</strong> وقتی ماهیتِ آنچه در ذهن من است با ماهیتِ واقعیتِ بیرون یکی نباشد، یعنی من در واقع چیزِ دیگری را شناخته‌ام نه خودِ واقعیت را! این یعنی همه‌ی علوم ما به <strong>جهالت</strong> برمی‌گردند (<span class="ar-term">عود علومنا جهالات</span>) و سفسطه لازم می‌آید.',
+                '<strong>گیر افتادن در دُورِ محال:</strong> تو چطور از دیدنِ یک «مجسمه» (حاکی) می‌فهمی که این مجسمه‌ی «فلان شخص» (محکی) است؟ فقط وقتی که <strong>قبلاً</strong> آن شخص را دیده و شناخته باشی! اما این مذهب مدعی است که شناختِ ما از واقعیتِ بیرون، خودش از طریقِ همین «شبحِ حاکی» به دست می‌آید. یعنی شناختِ محکی متوقف بر حاکی است، و انتقال از حاکی به محکی متوقف بر سبقِ علم به محکی — و این <strong>دُورِ باطل</strong> است.'
+              ],
+              example: '<strong>مثال ساده برای اشکال دُور:</strong> اگر عکسی از کسی به تو نشان دهند که هرگز او را ندیده‌ای و هیچ شناخت قبلی نداری، از خودِ عکس هرگز نمی‌توانی تشخیص دهی این عکس واقعاً شبیه کیست و دقیق است یا نه! برای مقایسه و انتقال از «حاکی» به «محکی»، باید از قبل به «محکی» علم داشته باشی.'
+            },
+            {
+              heading: '۳. ابطال مذهب شَبَحِ غیرمحاکی و «خطای کلی» (تناقضِ خودویرانگر)',
+              text: 'اما اگر کسی بگوید «همه‌ی علم‌ها در کشفِ واقعیتِ بیرون دچار خطا هستند»، علاوه بر اینکه مستقیم در دام <strong>سفسطه</strong> می‌افتد، به یک <strong>تناقضِ آشکار</strong> (<span class="ar-term">مناقضة</span>) هم دچار می‌شود:<br>چون خودِ این ادعای کلی که «همه‌ی علم‌ها خطاست» نیز <em>یکی از علم‌های خودِ این شخص</em> است! پس اگر حرفش درست باشد، خودِ همین حکمِ کلی هم خطا و کاذب از آب درمی‌آید. وقتی «همه‌ی علم‌ها خطاست» (موجبه‌ی کلیه) کذب شد، نقیض آن حتماً صادق می‌شود: یعنی <strong>«بعضی علم‌ها مصیب و مطابق با واقع است»</strong> (<span class="ar-term">کون بعض العلم مصیباً</span>).'
+            },
+            {
+              heading: 'جمع‌بندی و نتیجه‌ی نهایی',
+              text: 'با اثبات دو برهان و ابطال هر سه مذهبِ منکران، به‌روشنی ثابت شد که ماهیات همان‌گونه که یک <span class="ar-term">وجود خارجی</span> دارند که آثار خارجی‌شان بر آن مترتب می‌شود، یک <span class="ar-term">وجود ذهنی</span> نیز دارند که آن آثار خارجی بر آن مترتب نمی‌شود — و به این ترتیب، <strong>تقسیم موجود به خارجی و ذهنی</strong> به‌طور قطعی آشکار گردید.'
+            }
+          ],
+          bookText: 'ولو کان هذا الّذي نعقله من الأشياء هو عين ما في الخارج — کما يذهب إليه القائل بالإضافة — لم يمکن تعقّل ما ليس في الخارج کالعدم والمعدوم، ولم يتحقّق خطأ في علم.<br><br>ولو کان الموجود في الذهن شبحاً للأمر الخارجيّ نسبته إليه نسبة التمثال إلی ذي التمثال ارتفعت العينيّة من حيث الماهيّة، ولزمت السفسطة، لعود علومنا جهالات. علی أنّ فعليّة الانتقال من الحاکي إلی المحکيّ تتوقّف علی سبق علم بالمحکيّ، والمفروض توقّف العلم بالمحکيّ علی الحکاية.<br><br>ولو کان کلّ علم مخطئاً في الکشف عمّا وراءه لزمت السفسطة وأدّی إلی المناقضة، فإنّ کون کلّ علم مخطئاً يستوجب أيضاً کون هذا العلم بالکلّيّة مخطئاً فيکذب، فيصدق نقيضه وهو کون بعض العلم مصيباً.<br><br>فقد تحصّل أنّ للماهيّات وجوداً ذهنيّاً لا تترتّب عليها فيه الآثار، کما أنّ لها وجوداً خارجيّاً تترتّب عليها فيه الآثار. وتبيّن بذلک انقسام الموجود إلی خارجيّ وذهنيّ.',
+          quiz: [
+            {
+              q: 'کدام دو اشکال به «نظریه اضافه» (مذهب اول منکران) وارد است؟',
+              opts: [
+                'لزوم دُور محال و لزوم تناقض در حکم کلی.',
+                'عدم امکان تعقلِ امور غیرخارجی (عدم و معدوم) و تحقق نیافتنِ خطا در علم.',
+                'لزوم اختلاط ماهیات در ذهن و از بین رفتن کلیت.'
+              ],
+              ans: 1,
+              topic: 'ابطال نظریه اضافه'
+            },
+            {
+              q: 'اشکالِ «دُور» در نقدِ مذهب «شبح محاکی» چگونه شکل می‌گیرد؟',
+              opts: [
+                'انتقال از حاکی به محکی متوقف بر سبقِ علم به محکی است، در حالی که فرض این است علم به محکی از راه حکایتِ حاکی حاصل می‌شود.',
+                'چون شبح محاکی هیچ شباهتی با واقعیت خارجی ندارد.',
+                'چون خطای منظم باعث نابودی زندگی انسان می‌شود.'
+              ],
+              ans: 0,
+              topic: 'اشکال دور در شبح محاکی'
+            },
+            {
+              q: 'وقتی ادعای «همه‌ی علم‌ها خطاست» خود را نقض و تکذیب می‌کند، دقیقاً چه قضیه‌ای (نقیض آن) صادق می‌شود؟',
+              opts: [
+                'همه‌ی علم‌ها مصیب و بی‌خطاست.',
+                'هیچ علمی ممکن نیست.',
+                'بعضی علم‌ها مصیب است (کون بعض العلم مصیباً).'
+              ],
+              ans: 2,
+              topic: 'ابطال خطای کلی و تناقض'
+            }
+          ],
+          chart: [
+            { title: 'ابطال نظریه اضافه (۲ اشکال)', sub: 'محال شدن تصور عدم و معدوم + محال شدن خطا در علم' },
+            { title: 'ابطال شبح محاکی (۲ اشکال)', sub: 'رفع عینیت و سفسطه (جهل) + دور محالِ حاکی و محکی' },
+            { title: 'ابطال شبح غیرمحاکی', sub: 'خودویرانگری «همه علم‌ها خطاست» ← صدق «بعضی مصیب است»' },
+            { title: 'نتیجه‌ی نهایی مرحله سوم', sub: 'اثبات قطعی تقسیم موجود به وجود خارجی و وجود ذهنی' }
+          ],
+          scenes: [
+            {
+              kicker: 'بخش ۳ · ابطال مذهب اول',
+              title: 'چرا «نظریه اضافه» فرو می‌ریزد؟',
+              arSub: 'لم یمکن تعقّل ما لیس في الخارج … ولم یتحقّق خطأ في علم',
+              beats: [
+                {
+                  tag: 'اشکال ۱ · بن‌بست عدم',
+                  lead: 'اضافه بدون طرفِ دوم محال است؛ پس تصورِ عدم ناممکن می‌شد!',
+                  desc: 'اگر علم فقط یک پیوندِ مستقیم از نفس به موجودِ خارجی بود، درباره‌ی <strong>عدم و معدوم</strong> که در خارج نیستند، خطِ پیوند به پوچی می‌خورد و هیچ تصوری ممکن نبود.',
+                  ar: '«لم یمکن تعقّل ما لیس في الخارج کالعدم والمعدوم»',
+                  schematic: 's3_refute_izafa_void'
+                },
+                {
+                  tag: 'اشکال ۲ · نفی واقعیت خطا',
+                  lead: 'اگر علم تماسِ مستقیم با عینِ خارج بود، دیگر خطا معنی نداشت.',
+                  desc: 'پیوندِ مستقیم به خودِ واقعیت یعنی همیشه با واقع روبه‌رویی؛ پس <strong>وقوعِ خطا در علم محال می‌شد</strong>، در حالی که خطا وجداناً رخ می‌دهد.',
+                  ar: '«ولم یتحقّق خطأ في علم»',
+                  schematic: 's3_refute_izafa_err'
+                }
+              ]
+            },
+            {
+              kicker: 'بخش ۳ · ابطال مذهب دوم',
+              title: 'دو ضربه‌ی کاری به «شبح محاکی»',
+              arSub: 'ارتفعت العینیّة … ولزمت السفسطة … وتوقّفت علی سبق علم',
+              beats: [
+                {
+                  tag: 'اشکال ۱ · سفسطه و جهل',
+                  lead: 'بیگانگی ماهوی یعنی علوم ما به جهالت برمی‌گردند.',
+                  desc: 'اگر ماهیتِ صورت ذهنی با شیء خارجی مباین باشد، <strong>عینیت ماهوی</strong> از بین می‌رود؛ پس ما واقعیت را نشناخته‌ایم و همه‌ی علوم به جهل بدل می‌شوند (سفسطه).',
+                  ar: '«ارتفعت العینیّة من حیث الماهیّة، ولزمت السفسطة لعود علومنا جهالات»',
+                  schematic: 's3_refute_sim_sophism'
+                },
+                {
+                  tag: 'اشکال ۲ · دُورِ محال',
+                  lead: 'فهمیدنِ حاکی، علم قبلی به محکی می‌خواهد — دورِ باطل!',
+                  desc: 'انتقال از مجسمه (حاکی) به صاحبش (محکی) بدون <strong>سبقِ علم به محکی</strong> ممکن نیست؛ اما این مذهب مدعی است علم به محکی خودش از راه حکایت به دست می‌آید!',
+                  ar: '«تتوقّف علی سبق علم بالمحکيّ، والمفروض توقّف العلم بالمحکيّ علی الحکایة»',
+                  schematic: 's3_refute_sim_circle'
+                }
+              ]
+            },
+            {
+              kicker: 'بخش ۳ · ابطال مذهب سوم و جمع‌بندی',
+              title: 'تناقض خطای کلی و دوگانه‌ی نهایی موجود',
+              arSub: 'فیصدق نقیضه … وتبیّن انقسام الموجود إلی خارجيّ وذهنيّ',
+              beats: [
+                {
+                  tag: 'ابطال خطای کلی · تناقض',
+                  lead: 'حکمِ «همه‌ی علم‌ها خطاست» خودش به سمت خودش شلیک می‌کند!',
+                  desc: 'اگر همه‌ی علم‌ها خطا باشد، <strong>خودِ همین ادعای کلی هم خطاست</strong> و کذب می‌شود؛ پس نقیضش حتماً صادق است: <strong>«بعضی علم‌ها مصیب است»</strong>.',
+                  ar: '«فیکذب، فیصدق نقیضه وهو کون بعض العلم مصیباً»',
+                  schematic: 's3_refute_err_paradox'
+                },
+                {
+                  tag: 'نتیجه‌ی نهایی مرحله سوم',
+                  lead: 'موجود دو قلمرو دارد: وجود خارجی با آثارش، و وجود ذهنی بی‌آثار خارجی.',
+                  desc: 'پس ماهیات هم <strong>وجود خارجی</strong> دارند (با ترتب آثار بیرونی) و هم <strong>وجود ذهنی</strong> (بدون آثار خارجی، با آثار ذهنی)؛ و تقسیم موجود به خارجی و ذهنی ثابت شد.',
+                  ar: '«وتبیّن بذلک انقسام الموجود إلی خارجيّ وذهنيّ»',
+                  schematic: 's3_final_split'
+                }
+              ]
+            }
+          ]
+        }
+      ];
+
+      // ==================== STATE ====================
+      let activeView = getStore('view', 'content');
+      let activeChId = Number(getStore('ch', '1')) || 1;
+      let knChId = activeChId;
+      let knSceneIdx = 0;
+      let knStep = 0;
+      const masteredSet = new Set(JSON.parse(getStore('mastered', '[]') || '[]'));
+      const selectedAnswers = {};
+
+      // ==================== ELEMENTS ====================
+      const modeSwitch = document.getElementById('modeSwitch');
+      const tabContent = document.getElementById('tabContent');
+      const tabChart = document.getElementById('tabChart');
+      const tabPresent = document.getElementById('tabPresent');
+      const viewContent = document.getElementById('viewContent');
+      const viewChart = document.getElementById('viewChart');
+      const viewPresent = document.getElementById('viewPresent');
+      const themeBtn = document.getElementById('themeBtn');
+      const themeIcon = document.getElementById('themeIcon');
+      const printBtn = document.getElementById('printBtn');
+      const chapterStrip = document.getElementById('chapterStrip');
+      const chapterStage = document.getElementById('chapterStage');
+      const prevChBtn = document.getElementById('prevChBtn');
+      const nextChBtn = document.getElementById('nextChBtn');
+
+      function applyTheme(t) {
+        document.documentElement.setAttribute('data-theme', t);
+        setStore('theme', t);
+        themeIcon.innerHTML = t === 'dark'
+          ? '<circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>'
+          : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+        if (activeView === 'chart') renderDiagram();
+      }
+      applyTheme(getStore('theme', 'dark'));
+      themeBtn.addEventListener('click', () => {
+        applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+      });
+
+      printBtn.addEventListener('click', () => {
+        showToast('پنجره چاپ باز شد — برای خروجی PDF گزینه Save as PDF را انتخاب کن.');
+        setTimeout(() => window.print(), 260);
+      });
+
+      function applyView(v) {
+        activeView = v;
+        setStore('view', v);
+        modeSwitch.setAttribute('data-active', v);
+        tabContent.classList.toggle('active', v === 'content');
+        tabChart.classList.toggle('active', v === 'chart');
+        tabPresent.classList.toggle('active', v === 'present');
+        tabContent.setAttribute('aria-selected', String(v === 'content'));
+        tabChart.setAttribute('aria-selected', String(v === 'chart'));
+        tabPresent.setAttribute('aria-selected', String(v === 'present'));
+
+        viewContent.classList.toggle('active', v === 'content');
+        viewChart.classList.toggle('active', v === 'chart');
+        viewPresent.classList.toggle('active', v === 'present');
+
+        if (v === 'present') {
+          renderKeynote(true);
+          setTimeout(refreshOpticalGlass, 60);
+        } else if (v === 'chart') {
+          renderDiagram();
+        }
+      }
+
+      tabContent.addEventListener('click', () => applyView('content'));
+      tabChart.addEventListener('click', () => applyView('chart'));
+      tabPresent.addEventListener('click', () => applyView('present'));
+
+      // ==================== TAB 1: CONTENT ====================
+      function renderChapterStrip() {
+        chapterStrip.innerHTML = chapters.map((c) => `
+          <button type="button" class="ch-pill ${c.id === activeChId ? 'active' : ''} ${masteredSet.has(c.id) ? 'mastered' : ''}" data-ch="${c.id}">
+            <span class="done-dot"></span><span>${c.short}</span>
+          </button>
+        `).join('');
+        chapterStrip.querySelectorAll('.ch-pill').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeChId = Number(btn.getAttribute('data-ch'));
+            setStore('ch', activeChId);
+            renderChapterStrip();
+            renderActiveChapter();
+          });
+        });
+      }
+
+      function renderActiveChapter() {
+        const ch = chapters.find((c) => c.id === activeChId) || chapters[0];
+        if (!selectedAnswers[ch.id]) selectedAnswers[ch.id] = {};
+
+        const blocksHtml = ch.blocks.map((b, idx) => `
+          <section class="content-block">
+            <div class="block-head"><span class="block-badge">${fa(idx + 1)}</span><h3>${b.heading}</h3></div>
+            ${b.text ? `<p class="block-text">${b.text}</p>` : ''}
+            ${b.list ? `<ul class="block-list">${b.list.map((li) => `<li>${li}</li>`).join('')}</ul>` : ''}
+            ${b.example ? `<div class="example-callout">${b.example}</div>` : ''}
+          </section>
+        `).join('');
+
+        const quizHtml = ch.quiz.map((q, qi) => `
+          <div class="q-item" data-qi="${qi}">
+            <div class="q-text">${fa(qi + 1)}. ${q.q}</div>
+            <div class="q-opts">
+              ${q.opts.map((opt, oi) => `<button type="button" class="q-opt ${selectedAnswers[ch.id][qi] === oi ? 'selected' : ''}" data-qi="${qi}" data-oi="${oi}">${opt}</button>`).join('')}
+            </div>
+          </div>
+        `).join('');
+
+        chapterStage.innerHTML = `
+          <div class="ch-header">
+            <div>
+              <div class="ch-num-tag">مرحله سوم · بخش ${fa(ch.id)} از ۳</div>
+              <h2 class="ch-title">${ch.title}</h2>
+              <div class="ch-ar-title" dir="rtl" lang="ar">${ch.arTitle}</div>
+            </div>
+            <button type="button" class="launch-present-btn" id="launchPresentFromCh">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+              <span>پخش نمایش این بخش</span>
+            </button>
+          </div>
+          ${blocksHtml}
+          <details class="ar-drawer">
+            <summary>
+              <span>متن عربی کتاب در این بخش</span>
+              <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="ar-body" dir="rtl" lang="ar">${ch.bookText}</div>
+          </details>
+          <div class="quiz-box">
+            <div class="quiz-top"><h4>سنجش کوتاه بخش ${fa(ch.id)}</h4><span class="quiz-count">${fa(ch.quiz.length)} پرسش امتحانی</span></div>
+            ${quizHtml}
+            <div class="quiz-actions">
+              <button type="button" class="btn-primary" id="gradeQuizBtn">بررسی پاسخ‌ها</button>
+              <button type="button" class="btn-ghost" id="resetQuizBtn">پاک کردن</button>
+            </div>
+            <div class="quiz-result" id="quizResult"></div>
+          </div>
+        `;
+
+        document.getElementById('launchPresentFromCh').addEventListener('click', () => {
+          knChId = ch.id; knSceneIdx = 0; knStep = 0; applyView('present');
+        });
+
+        chapterStage.querySelectorAll('.q-opt').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const qi = Number(btn.getAttribute('data-qi'));
+            const oi = Number(btn.getAttribute('data-oi'));
+            selectedAnswers[ch.id][qi] = oi;
+            btn.parentElement.querySelectorAll('.q-opt').forEach((o) => o.classList.remove('selected', 'correct', 'wrong'));
+            btn.classList.add('selected');
+          });
+        });
+
+        document.getElementById('gradeQuizBtn').addEventListener('click', () => {
+          let correct = 0;
+          const missed = [];
+          ch.quiz.forEach((q, qi) => {
+            const chosen = selectedAnswers[ch.id][qi];
+            const itemEl = chapterStage.querySelector(`.q-item[data-qi="${qi}"]`);
+            itemEl.querySelectorAll('.q-opt').forEach((o, oi) => {
+              o.classList.remove('correct', 'wrong');
+              if (oi === q.ans) o.classList.add('correct');
+              else if (oi === chosen) o.classList.add('wrong');
+            });
+            if (chosen === q.ans) correct++;
+            else missed.push(q.topic);
+          });
+          const resEl = document.getElementById('quizResult');
+          resEl.classList.add('show');
+          if (correct === ch.quiz.length) {
+            masteredSet.add(ch.id);
+            setStore('mastered', JSON.stringify(Array.from(masteredSet)));
+            renderChapterStrip();
+            resEl.className = 'quiz-result show pass';
+            resEl.innerHTML = `<strong>عالی! ${fa(correct)} از ${fa(ch.quiz.length)} درست.</strong> این بخش کاملاً جا افتاده.`;
+          } else {
+            resEl.className = 'quiz-result show warn';
+            resEl.innerHTML = `<strong>امتیاز: ${fa(correct)} از ${fa(ch.quiz.length)}.</strong> این قسمت‌ها را یک بار دیگر ببین: <strong>${missed.join(' · ')}</strong>.`;
+          }
+        });
+
+        document.getElementById('resetQuizBtn').addEventListener('click', () => {
+          selectedAnswers[ch.id] = {};
+          renderActiveChapter();
+        });
+
+        prevChBtn.disabled = ch.id === 1;
+        nextChBtn.disabled = ch.id === chapters.length;
+        prevChBtn.style.opacity = ch.id === 1 ? '0.4' : '1';
+        nextChBtn.style.opacity = ch.id === chapters.length ? '0.4' : '1';
+      }
+
+      prevChBtn.addEventListener('click', () => {
+        if (activeChId > 1) { activeChId--; setStore('ch', activeChId); renderChapterStrip(); renderActiveChapter(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+      });
+      nextChBtn.addEventListener('click', () => {
+        if (activeChId < chapters.length) { activeChId++; setStore('ch', activeChId); renderChapterStrip(); renderActiveChapter(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+      });
+
+      // ==================== TAB 2: HARMONIOUS EMERALD RTL TREE DIAGRAM ====================
+      const diagramFilters = document.getElementById('diagramFilters');
+      const diagramViewport = document.getElementById('diagramViewport');
+      const diagramCanvas = document.getElementById('diagramCanvas');
+      const stageDiagramSvg = document.getElementById('stageDiagramSvg');
+      const zoomOutBtn = document.getElementById('zoomOutBtn');
+      const zoomResetBtn = document.getElementById('zoomResetBtn');
+      const zoomInBtn = document.getElementById('zoomInBtn');
+      const inspTitle = document.getElementById('inspTitle');
+      const inspSub = document.getElementById('inspSub');
+      const inspJumpBtn = document.getElementById('inspJumpBtn');
+      const inspPresentBtn = document.getElementById('inspPresentBtn');
+
+      let diagramFocus = 0;
+      let diagramZoom = window.innerWidth <= 560 ? 0.75 : 1;
+      let inspChId = 1;
+
+      function applyDiagramZoom() {
+        diagramCanvas.style.transform = `scale(${diagramZoom})`;
+        zoomResetBtn.textContent = fa(Math.round(diagramZoom * 100)) + '٪';
+      }
+      applyDiagramZoom();
+
+      zoomInBtn.addEventListener('click', () => { diagramZoom = Math.min(1.5, Number((diagramZoom + 0.15).toFixed(2))); applyDiagramZoom(); });
+      zoomOutBtn.addEventListener('click', () => { diagramZoom = Math.max(0.55, Number((diagramZoom - 0.15).toFixed(2))); applyDiagramZoom(); });
+      zoomResetBtn.addEventListener('click', () => { diagramZoom = window.innerWidth <= 560 ? 0.75 : 1; applyDiagramZoom(); });
+
+      (function enablePan() {
+        let down = false, sx = 0, sy = 0, sl = 0, st = 0;
+        diagramViewport.addEventListener('pointerdown', (e) => {
+          if (e.button !== 0 || e.pointerType === 'touch') return;
+          down = true; sx = e.clientX; sy = e.clientY; sl = diagramViewport.scrollLeft; st = diagramViewport.scrollTop;
+          diagramViewport.classList.add('is-panning');
+        });
+        window.addEventListener('pointermove', (e) => {
+          if (!down) return;
+          const dx = e.clientX - sx, dy = e.clientY - sy;
+          if (Math.abs(dx) > 2 || Math.abs(dy) > 2) {
+            diagramViewport.scrollLeft = sl - dx;
+            diagramViewport.scrollTop = st - dy;
+          }
+        }, { passive: true });
+        function stop() { if (!down) return; down = false; diagramViewport.classList.remove('is-panning'); }
+        window.addEventListener('pointerup', stop);
+        window.addEventListener('pointercancel', stop);
+        window.addEventListener('blur', stop);
+      })();
+
+      function renderDiagramFilters() {
+        const items = [{ id: 0, label: 'همه‌ی مرحله ۳' }, ...chapters.map((c) => ({ id: c.id, label: c.short }))];
+        diagramFilters.innerHTML = items.map((it) => `
+          <button type="button" class="filter-pill ${diagramFocus === it.id ? 'active' : ''}" data-f="${it.id}">${it.label}</button>
+        `).join('');
+        diagramFilters.querySelectorAll('.filter-pill').forEach((b) => {
+          b.addEventListener('click', () => {
+            diagramFocus = Number(b.getAttribute('data-f'));
+            renderDiagramFilters();
+            renderDiagram();
+          });
+        });
+      }
+
+      function renderDiagram() {
+        const visibleChs = diagramFocus === 0 ? chapters : chapters.filter((c) => c.id === diagramFocus);
+        const totalLeaves = visibleChs.reduce((acc, c) => acc + c.chart.length, 0);
+        const leafH = 62, leafGap = 16, chGap = 24;
+        const svgW = 1020;
+        const svgH = Math.max(360, totalLeaves * (leafH + leafGap) + (visibleChs.length - 1) * chGap + 56);
+
+        stageDiagramSvg.setAttribute('viewBox', `0 0 ${svgW} ${svgH}`);
+        stageDiagramSvg.setAttribute('width', String(svgW));
+        stageDiagramSvg.setAttribute('height', String(svgH));
+
+        const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+        const lineCol = isLight ? 'rgba(15, 123, 89, 0.36)' : 'rgba(86, 216, 169, 0.34)';
+        const nodeBg = isLight ? '#ffffff' : '#0a1814';
+        const textCol = isLight ? '#0f211b' : '#f1f8f5';
+        const subCol = isLight ? '#4b685f' : 'rgba(198, 226, 216, 0.68)';
+        const chColors = isLight ? ['#0f7b59', '#167a72', '#2d7a64'] : ['#56d8a9', '#7ad8c9', '#a6d9c5'];
+
+        const rootX = 810, rootW = 185, rootH = 74, rootY = (svgH - rootH) / 2;
+        const chX = 520, chW = 220, chH = 56;
+        const lx = 24, lw = 425;
+
+        let out = '';
+        let cursorY = 28;
+
+        visibleChs.forEach((ch) => {
+          const accent = chColors[(ch.id - 1) % chColors.length];
+          const groupStartY = cursorY;
+          const groupHeight = ch.chart.length * leafH + (ch.chart.length - 1) * leafGap;
+          const chY = groupStartY + (groupHeight - chH) / 2;
+
+          const rStartX = rootX, rStartY = rootY + rootH / 2;
+          const cEndX = chX + chW, cEndY = chY + chH / 2;
+          out += `<path d="M ${rStartX} ${rStartY} C ${rStartX - 38} ${rStartY}, ${cEndX + 38} ${cEndY}, ${cEndX} ${cEndY}" fill="none" stroke="${lineCol}" stroke-width="2" />`;
+
+          ch.chart.forEach((leaf, li) => {
+            const ly = groupStartY + li * (leafH + leafGap);
+            const cStartX = chX, cStartY = chY + chH / 2;
+            const lEndX = lx + lw, lEndY = ly + leafH / 2;
+            out += `<path d="M ${cStartX} ${cStartY} C ${cStartX - 34} ${cStartY}, ${lEndX + 34} ${lEndY}, ${lEndX} ${lEndY}" fill="none" stroke="${accent}" stroke-opacity="0.46" stroke-width="1.8" />`;
+
+            const cx = lx + lw / 2;
+            out += `
+              <g class="svg-node" data-ch="${ch.id}" data-title="${leaf.title.replace(/"/g, '&quot;')}" data-sub="${leaf.sub.replace(/"/g, '&quot;')}" style="cursor:pointer">
+                <rect x="${lx}" y="${ly}" width="${lw}" height="${leafH}" rx="18" fill="${nodeBg}" stroke="${accent}" stroke-opacity="0.46" stroke-width="1.3" />
+                <text x="${cx}" y="${ly + 26}" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="${textCol}" font-family="Vazirmatn, sans-serif" font-size="13.2" font-weight="700">${leaf.title}</text>
+                <text x="${cx}" y="${ly + 46}" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="${subCol}" font-family="Vazirmatn, sans-serif" font-size="11.2">${leaf.sub}</text>
+              </g>
+            `;
+          });
+
+          out += `
+            <g class="svg-node" data-ch="${ch.id}" data-title="${ch.title.replace(/"/g, '&quot;')}" data-sub="${ch.arTitle.replace(/"/g, '&quot;')}" style="cursor:pointer">
+              <rect x="${chX}" y="${chY}" width="${chW}" height="${chH}" rx="22" fill="${nodeBg}" stroke="${accent}" stroke-width="2" />
+              <text x="${chX + chW / 2}" y="${chY + 33}" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="${textCol}" font-family="Vazirmatn, sans-serif" font-size="13.5" font-weight="800">${ch.short}</text>
+            </g>
+          `;
+
+          cursorY += groupHeight + chGap + leafGap;
+        });
+
+        out += `
+          <g class="svg-node" data-ch="1" data-title="مرحله سوم: وجود ذهنی و خارجی" data-sub="شامل ۳ بخش: مذهب حکما و ۳ منکر · دو برهان و تعمیم · ابطال هر سه مذهب و نتیجه‌گیری" style="cursor:pointer">
+            <rect x="${rootX}" y="${rootY}" width="${rootW}" height="${rootH}" rx="26" fill="${nodeBg}" stroke="${chColors[0]}" stroke-width="2.2" />
+            <text x="${rootX + rootW / 2}" y="${rootY + 32}" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="${textCol}" font-family="Vazirmatn, sans-serif" font-size="15" font-weight="800">مرحله سوم</text>
+            <text x="${rootX + rootW / 2}" y="${rootY + 53}" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" fill="${subCol}" font-family="Vazirmatn, sans-serif" font-size="11.5">وجود ذهنی و خارجی</text>
+          </g>
+        `;
+
+        stageDiagramSvg.innerHTML = out;
+        stageDiagramSvg.querySelectorAll('.svg-node').forEach((g) => {
+          g.addEventListener('click', () => {
+            stageDiagramSvg.querySelectorAll('.svg-node.is-selected').forEach((el) => el.classList.remove('is-selected'));
+            g.classList.add('is-selected');
+            inspChId = Number(g.getAttribute('data-ch')) || 1;
+            inspTitle.textContent = g.getAttribute('data-title');
+            inspSub.textContent = g.getAttribute('data-sub');
+          });
+        });
+
+        diagramViewport.scrollLeft = Math.max(0, diagramViewport.scrollWidth - diagramViewport.clientWidth);
+      }
+
+      inspJumpBtn.addEventListener('click', () => {
+        activeChId = inspChId; setStore('ch', activeChId); renderChapterStrip(); renderActiveChapter(); applyView('content');
+      });
+      inspPresentBtn.addEventListener('click', () => {
+        knChId = inspChId; knSceneIdx = 0; knStep = 0; applyView('present');
+      });
+
+      // ==================== TAB 3: LIVING MONOCHROME APPLE KEYNOTE ENGINE (PRECISION GRAPHICS + MOBILE) ====================
+      const keynoteWrap = document.getElementById('keynoteWrap');
+      const knStudioLight = document.getElementById('knStudioLight');
+      const knChPills = document.getElementById('knChPills');
+      const knFullscreenBtn = document.getElementById('knFullscreenBtn');
+      const knProgressBar = document.getElementById('knProgressBar');
+      const knStage = document.getElementById('knStage');
+      const knHeroAnchor = document.getElementById('knHeroAnchor');
+      const knHeroBlock = document.getElementById('knHeroBlock');
+      const knKicker = document.getElementById('knKicker');
+      const knTitle = document.getElementById('knTitle');
+      const knArSub = document.getElementById('knArSub');
+      const knCenterArena = document.getElementById('knCenterArena');
+      const knCopyStage = document.getElementById('knCopyStage');
+      const knMotionSlot = document.getElementById('knMotionSlot');
+      const knDots = document.getElementById('knDots');
+      const knMetaText = document.getElementById('knMetaText');
+      const knPrevBtn = document.getElementById('knPrevBtn');
+      const knNextBtn = document.getElementById('knNextBtn');
+
+      // 15 Precision, Concept-Accurate Monochrome Vector Motion Graphics (viewBox 600x200 — Crisp on Mobile & Desktop!)
+      function buildLivingMotion(id) {
+        const W = '#ffffff';
+        const S = 'rgba(214, 224, 236, 0.78)';
+        const M = 'rgba(182, 194, 210, 0.56)';
+        const D = 'rgba(255, 255, 255, 0.24)';
+        const F = 'rgba(255, 255, 255, 0.055)';
+        const BG = '#05070b';
+
+        switch (id) {
+          /* SCENE 1 · BEAT 1: External Fire (with active radiating heat waves) vs Mental Fire (identical essence, ZERO heat waves, cognitive frame) */
+          case 's3_fire_contrast':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- External Vessel (Right) -->
+              <g class="m-slide-r" style="--d:0.06s">
+                <rect x="352" y="16" width="222" height="168" rx="28" fill="${F}" stroke="${W}" stroke-opacity="0.78" stroke-width="1.4"/>
+                <text x="463" y="42" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">ظرفِ خارج (آتش)</text>
+                <!-- Radiating heat ripples -->
+                <circle cx="463" cy="96" r="24" fill="none" stroke="${W}" stroke-opacity="0.45" class="m-ripple"/>
+                <circle cx="463" cy="96" r="34" fill="none" stroke="${W}" stroke-opacity="0.22" class="m-ripple" style="animation-delay:0.8s"/>
+                <!-- Crisp geometric flame -->
+                <g class="m-flame">
+                  <path d="M 463 62 C 476 80, 484 94, 481 110 C 478 122, 470 128, 463 128 C 456 128, 448 122, 445 110 C 442 94, 452 80, 463 62 Z" fill="rgba(255,255,255,0.16)" stroke="${W}" stroke-width="1.7"/>
+                  <path d="M 463 86 C 469 96, 472 104, 470 113 C 468 119, 465 122, 463 122 C 461 122, 458 119, 456 113 C 454 104, 457 96, 463 86 Z" fill="${W}" fill-opacity="0.86"/>
+                </g>
+                <text x="463" y="155" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="700">آثار خارجی: گرما و سوزاندن</text>
+                <text x="463" y="173" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="11">وجودِ خارجی</text>
+              </g>
+
+              <!-- Shared Essence Transfer Arc -->
+              <path class="m-draw" style="--d:0.30s" d="M 352 96 L 248 96" stroke="${D}" stroke-width="1.4"/>
+              <path class="m-flow" d="M 352 96 L 248 96" stroke="${W}" stroke-width="2.2" stroke-linecap="round"/>
+              <g class="m-pop" style="--d:0.46s">
+                <rect x="258" y="79" width="84" height="34" rx="17" fill="${BG}" stroke="${W}" stroke-opacity="0.72" stroke-width="1.2"/>
+                <text x="300" y="101" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12" font-weight="800">یک ماهیت</text>
+              </g>
+
+              <!-- Mental Vessel (Left) -->
+              <g class="m-slide-l" style="--d:0.16s">
+                <rect x="26" y="16" width="222" height="168" rx="28" fill="${F}" stroke="${W}" stroke-opacity="0.46" stroke-dasharray="6 5" stroke-width="1.4"/>
+                <text x="137" y="42" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">ظرفِ ذهن (تصور آتش)</text>
+                <!-- Calm geometric aperture (no heat rays!) -->
+                <circle cx="137" cy="96" r="36" fill="none" stroke="${W}" stroke-opacity="0.20" stroke-dasharray="2 6" class="m-orbit"/>
+                <!-- Identical geometric flame silhouette, completely calm -->
+                <path d="M 137 66 C 149 82, 155 95, 152 109 C 150 119, 143 125, 137 125 C 131 125, 124 119, 122 109 C 119 95, 127 82, 137 66 Z" fill="rgba(255,255,255,0.08)" stroke="${W}" stroke-opacity="0.88" stroke-width="1.5"/>
+                <text x="137" y="155" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5" font-weight="700">بی‌سوزاندن · با آثار ذهنی</text>
+                <text x="137" y="173" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="11">وجودِ ذهنی</text>
+              </g>
+            </svg>`;
+
+          /* SCENE 1 · BEAT 2: Essence Identity Bridge (External Object -> Same Blueprint Present in Mind) */
+          case 's3_essence_bridge':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- External crystal hexagon -->
+              <g class="m-slide-r" style="--d:0.06s">
+                <polygon points="484,48 526,72 526,120 484,144 442,120 442,72" fill="${F}" stroke="${W}" stroke-width="1.7"/>
+                <polygon points="484,64 512,80 512,112 484,128 456,112 456,80" fill="rgba(255,255,255,0.09)" stroke="${W}" stroke-opacity="0.55"/>
+                <text x="484" y="101" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">ماهیت</text>
+                <text x="484" y="174" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13" font-weight="700">موجود در خارج</text>
+              </g>
+
+              <!-- Precision dual-rail optical beam -->
+              <path class="m-draw" style="--d:0.22s" d="M 432 82 L 168 82 M 432 110 L 168 110" stroke="${D}" stroke-width="1.2"/>
+              <path class="m-flow" d="M 432 96 L 168 96" stroke="${W}" stroke-width="2.4" stroke-linecap="round"/>
+
+              <!-- Center Identity Lock Badge -->
+              <g class="m-pop" style="--d:0.48s">
+                <rect x="220" y="68" width="160" height="56" rx="28" fill="${BG}" stroke="${W}" stroke-opacity="0.82" stroke-width="1.4"/>
+                <text x="300" y="92" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="900">عینیتِ ماهوی</text>
+                <text x="300" y="112" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">علم = حضور خودِ ماهیت</text>
+              </g>
+
+              <!-- Mental identical hexagon inside aperture -->
+              <g class="m-slide-l" style="--d:0.18s">
+                <circle cx="116" cy="96" r="56" fill="none" stroke="${W}" stroke-opacity="0.22" stroke-dasharray="4 6" class="m-orbit"/>
+                <polygon points="116,48 158,72 158,120 116,144 74,120 74,72" fill="${F}" stroke="${W}" stroke-opacity="0.88" stroke-width="1.6"/>
+                <polygon points="116,64 144,80 144,112 116,128 88,112 88,80" fill="rgba(255,255,255,0.09)" stroke="${W}" stroke-opacity="0.55"/>
+                <text x="116" y="101" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">ماهیت</text>
+                <text x="116" y="174" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13" font-weight="700">حاضر در ذهن</text>
+              </g>
+            </svg>`;
+
+          /* SCENE 2 · BEAT 1: Opponent 1 (Izafa) — Empty mind, direct tether from Nafs to External Object */
+          case 's3_op_izafa':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- Nafs + Empty Mind Box (Right) -->
+              <g class="m-slide-r" style="--d:0.06s">
+                <rect x="378" y="28" width="194" height="136" rx="28" fill="${F}" stroke="${W}" stroke-opacity="0.72" stroke-width="1.4"/>
+                <text x="475" y="56" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14.5" font-weight="800">نفسِ عالم</text>
+                <!-- Empty dashed mind slot inside -->
+                <rect x="404" y="72" width="142" height="68" rx="18" fill="none" stroke="${D}" stroke-dasharray="5 5" stroke-width="1.3"/>
+                <text x="475" y="103" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="12.5" font-weight="700">ذهنِ خالی (∅)</text>
+                <text x="475" y="124" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="11">هیچ صورتی حاصل نیست</text>
+              </g>
+
+              <!-- Direct Relation Tether -->
+              <path class="m-draw" style="--d:0.28s" d="M 378 96 L 178 96" stroke="${W}" stroke-opacity="0.34" stroke-width="1.4"/>
+              <path class="m-flow" d="M 378 96 L 178 96" stroke="${W}" stroke-width="2.4" stroke-linecap="round"/>
+              <polygon class="m-pop" style="--d:0.46s" points="178,96 192,89 192,103" fill="${W}"/>
+              <g class="m-pop" style="--d:0.42s">
+                <rect x="218" y="42" width="124" height="36" rx="18" fill="${BG}" stroke="${W}" stroke-opacity="0.75"/>
+                <text x="280" y="65" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="800">اِضافه (پیوند)</text>
+              </g>
+
+              <!-- External Known Object (Left) -->
+              <g class="m-slide-l" style="--d:0.14s">
+                <circle cx="114" cy="96" r="56" fill="rgba(255,255,255,0.09)" stroke="${W}" stroke-width="1.7"/>
+                <text x="114" y="92" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14.5" font-weight="800">معلومِ خارجی</text>
+                <text x="114" y="114" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">طرفِ دوم نسبت</text>
+              </g>
+
+              <text class="m-pop" style="--d:0.56s" x="300" y="188" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5">مذهب اول: علم فقط یک پیوند مستقیم به بیرون است</text>
+            </svg>`;
+
+          /* SCENE 2 · BEAT 2: Opponent 2 (Shabah Muhaki — Statue vs Real Person: same outline, ≠ quiddity) */
+          case 's3_op_shabah_sim':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- Real Person / Essence (Right) -->
+              <g class="m-slide-r" style="--d:0.06s">
+                <rect x="372" y="18" width="198" height="150" rx="28" fill="${F}" stroke="${W}" stroke-opacity="0.82" stroke-width="1.5"/>
+                <text x="471" y="44" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">ذی‌التّمثال (واقعیت)</text>
+                <!-- Solid human-bust geometric emblem -->
+                <circle cx="471" cy="78" r="15" fill="${W}" fill-opacity="0.88"/>
+                <path d="M 443 128 C 443 108, 455 98, 471 98 C 487 98, 499 108, 499 128 Z" fill="${W}" fill-opacity="0.88"/>
+                <text x="471" y="152" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5" font-weight="700">ماهیتِ الف (گوشت و جان)</text>
+              </g>
+
+              <!-- Center Comparison: Resemblance arrow + Quiddity ≠ Barrier -->
+              <path class="m-draw" style="--d:0.28s" d="M 372 74 L 228 74" stroke="${W}" stroke-opacity="0.45" stroke-dasharray="4 4" stroke-width="1.4"/>
+              <g class="m-pop" style="--d:0.42s">
+                <rect x="242" y="54" width="116" height="32" rx="16" fill="${BG}" stroke="${W}" stroke-opacity="0.55"/>
+                <text x="300" y="75" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12" font-weight="700">حکایتِ ظاهری</text>
+              </g>
+              <g class="m-pop" style="--d:0.56s">
+                <circle cx="300" cy="126" r="24" fill="${BG}" stroke="${W}" stroke-width="1.8" class="m-pulse"/>
+                <text x="300" y="133" text-anchor="middle" fill="${W}" font-family="Vazirmatn" font-size="22" font-weight="900">≠</text>
+                <text x="300" y="168" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12" font-weight="800">مباینتِ ماهوی</text>
+              </g>
+
+              <!-- Statue / Shabah in Mind (Left) — SAME silhouette, hollow hatched interior! -->
+              <g class="m-slide-l" style="--d:0.16s">
+                <rect x="30" y="18" width="198" height="150" rx="28" fill="${F}" stroke="${W}" stroke-opacity="0.46" stroke-dasharray="5 5" stroke-width="1.4"/>
+                <text x="129" y="44" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">تِمثال / شَبَح (در ذهن)</text>
+                <!-- Identical silhouette outline, hollow dashed/wireframe -->
+                <circle cx="129" cy="78" r="15" fill="none" stroke="${W}" stroke-dasharray="3 3" stroke-width="1.6"/>
+                <path d="M 101 128 C 101 108, 113 98, 129 98 C 145 98, 157 108, 157 128 Z" fill="none" stroke="${W}" stroke-dasharray="4 3" stroke-width="1.6"/>
+                <line x1="112" y1="106" x2="146" y2="124" stroke="${D}" stroke-width="1.2"/>
+                <line x1="146" y1="106" x2="112" y2="124" stroke="${D}" stroke-width="1.2"/>
+                <text x="129" y="152" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5" font-weight="700">ماهیتِ ب (سنگ و گچ)</text>
+              </g>
+            </svg>`;
+
+          /* SCENE 2 · BEAT 3: Opponent 3 (Organized Error — Redness wave shifted through distorting lens into Greenness + organized action) */
+          case 's3_op_shabah_err':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- Input: Redness in outside world (Right) -->
+              <g class="m-slide-r" style="--d:0.06s">
+                <rect x="424" y="26" width="152" height="92" rx="22" fill="${F}" stroke="${W}" stroke-opacity="0.80" stroke-width="1.4"/>
+                <text x="500" y="54" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">سرخی در خارج</text>
+                <path class="m-flow" d="M 556 88 Q 542 68, 528 88 T 500 88 T 472 88 T 444 88" fill="none" stroke="${W}" stroke-width="2.1"/>
+              </g>
+
+              <!-- Center Distorting Prism Lens -->
+              <path class="m-draw" style="--d:0.22s" d="M 424 72 L 348 72" stroke="${W}" stroke-width="1.8"/>
+              <g class="m-pop" style="--d:0.32s">
+                <polygon points="300,20 344,72 300,124 256,72" fill="rgba(255,255,255,0.08)" stroke="${W}" stroke-width="1.6"/>
+                <text x="300" y="68" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="800">تغییر</text>
+                <text x="300" y="87" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11">عدم محاکات</text>
+              </g>
+              <path class="m-draw" style="--d:0.42s" d="M 256 72 L 176 72" stroke="${W}" stroke-dasharray="4 4" stroke-width="1.8"/>
+
+              <!-- Output: Greenness in Mind (Left) -->
+              <g class="m-slide-l" style="--d:0.26s">
+                <rect x="24" y="26" width="152" height="92" rx="22" fill="${F}" stroke="${W}" stroke-opacity="0.50" stroke-dasharray="5 4" stroke-width="1.4"/>
+                <text x="100" y="54" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">سبزی در ذهن</text>
+                <!-- Different waveform (square wave instead of sine!) -->
+                <path class="m-flow-rev" d="M 156 96 L 142 96 L 142 78 L 116 78 L 116 96 L 90 96 L 90 78 L 64 78 L 64 96 L 44 96" fill="none" stroke="${S}" stroke-width="2"/>
+              </g>
+
+              <!-- Organized Practical Feedback Rail at Bottom -->
+              <path class="m-draw" style="--d:0.58s" d="M 100 118 L 100 162 L 500 162 L 500 118" fill="none" stroke="${W}" stroke-opacity="0.45" stroke-width="1.4"/>
+              <g class="m-pop" style="--d:0.68s">
+                <rect x="166" y="144" width="268" height="36" rx="18" fill="${BG}" stroke="${W}" stroke-opacity="0.72"/>
+                <text x="300" y="167" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="700">ترتب همیشگی آثارِ سرخی = «خطای منظم»</text>
+              </g>
+            </svg>`;
+
+          /* SCENE 3 · BEAT 1: External World — Individuals trapped in Cluttered Personal Rings (شخصیت و اختلاط) */
+          case 's3_ext_mixed':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <rect x="26" y="14" width="548" height="172" rx="28" fill="${F}" stroke="${D}" stroke-width="1.2"/>
+              <text x="300" y="40" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13.5" font-weight="800">قلمروِ خارج: هر فرد در قفسِ شخصیّت و اختلاط</text>
+
+              <!-- Individual 1: Zayd -->
+              <g class="m-pop" style="--d:0.10s">
+                <ellipse cx="476" cy="112" rx="56" ry="38" fill="none" stroke="${D}" stroke-dasharray="3 4" class="m-orbit"/>
+                <ellipse cx="476" cy="112" rx="44" ry="48" fill="none" stroke="${W}" stroke-opacity="0.28" stroke-dasharray="6 5" class="m-orbit-rev"/>
+                <circle cx="476" cy="112" r="28" fill="${BG}" stroke="${W}" stroke-width="1.6"/>
+                <text x="476" y="117" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">زید</text>
+              </g>
+
+              <!-- Individual 2: Amr -->
+              <g class="m-pop" style="--d:0.24s">
+                <ellipse cx="300" cy="112" rx="56" ry="38" fill="none" stroke="${D}" stroke-dasharray="3 4" class="m-orbit"/>
+                <ellipse cx="300" cy="112" rx="44" ry="48" fill="none" stroke="${W}" stroke-opacity="0.28" stroke-dasharray="6 5" class="m-orbit-rev"/>
+                <circle cx="300" cy="112" r="28" fill="${BG}" stroke="${W}" stroke-width="1.6"/>
+                <text x="300" y="117" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">عَمرو</text>
+              </g>
+
+              <!-- Individual 3: Bakr -->
+              <g class="m-pop" style="--d:0.38s">
+                <ellipse cx="124" cy="112" rx="56" ry="38" fill="none" stroke="${D}" stroke-dasharray="3 4" class="m-orbit"/>
+                <ellipse cx="124" cy="112" rx="44" ry="48" fill="none" stroke="${W}" stroke-opacity="0.28" stroke-dasharray="6 5" class="m-orbit-rev"/>
+                <circle cx="124" cy="112" r="28" fill="${BG}" stroke="${W}" stroke-width="1.6"/>
+                <text x="124" y="117" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">بکر</text>
+              </g>
+
+              <text class="m-pop" style="--d:0.55s" x="300" y="176" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="12">آمیخته با زمان، مکان، رنگ و اندازه‌ی خاص · بدون کلیت و خلوص</text>
+            </svg>`;
+
+          /* SCENE 3 · BEAT 2: Mind World — Pure Universal Circle hovering above & projecting onto all individuals */
+          case 's3_mind_pure':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- Pure Universal Sphere in Mind (Top Center) -->
+              <circle cx="300" cy="64" r="52" fill="none" stroke="${W}" stroke-opacity="0.24" class="m-ripple"/>
+              <g class="m-rise" style="--d:0.06s">
+                <rect x="192" y="20" width="216" height="72" rx="36" fill="rgba(255,255,255,0.11)" stroke="${W}" stroke-width="1.8"/>
+                <text x="300" y="51" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="15" font-weight="900">انسانِ کلّی و صِرف</text>
+                <text x="300" y="73" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="11.5">خالص و بی‌اختلاط در ظرف ذهن</text>
+              </g>
+
+              <!-- Projection rays onto many individuals -->
+              <path class="m-draw" style="--d:0.32s" d="M 300 92 L 484 146 M 300 92 L 300 146 M 300 92 L 116 146" stroke="${W}" stroke-opacity="0.52" stroke-width="1.5"/>
+              <path class="m-flow" d="M 300 92 L 484 146 M 300 92 L 300 146 M 300 92 L 116 146" stroke="${W}" stroke-width="1.9"/>
+
+              <!-- Individuals below -->
+              <g class="m-pop" style="--d:0.50s">
+                <rect x="436" y="146" width="96" height="36" rx="18" fill="${F}" stroke="${D}"/>
+                <text x="484" y="169" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13" font-weight="700">زید</text>
+                <rect x="252" y="146" width="96" height="36" rx="18" fill="${F}" stroke="${D}"/>
+                <text x="300" y="169" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13" font-weight="700">عمرو</text>
+                <rect x="68" y="146" width="96" height="36" rx="18" fill="${F}" stroke="${D}"/>
+                <text x="116" y="169" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="13" font-weight="700">بکر ···</text>
+              </g>
+            </svg>`;
+
+          /* SCENE 4 · BEAT 1: Non-existents & Impossibles (Empty External Void vs 3 Distinct Positive Tokens in Mind) */
+          case 's3_void_tokens':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- External Chamber: Stark Void (Right) -->
+              <g class="m-slide-r" style="--d:0.06s">
+                <rect x="410" y="20" width="166" height="160" rx="26" fill="none" stroke="${D}" stroke-dasharray="5 6" stroke-width="1.3"/>
+                <text x="493" y="46" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="13.5" font-weight="700">ظرفِ خارج</text>
+                <circle cx="493" cy="104" r="30" fill="none" stroke="${D}" stroke-width="1.5"/>
+                <line x1="471" y1="126" x2="515" y2="82" stroke="${D}" stroke-width="1.8"/>
+                <text x="493" y="160" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="12">معدوم و محال (هیچ)</text>
+              </g>
+
+              <!-- Mental Chamber: 3 Crisp Separated Tokens with Positive Predicates (Left) -->
+              <g class="m-slide-l" style="--d:0.16s">
+                <rect x="24" y="20" width="356" height="160" rx="26" fill="${F}" stroke="${W}" stroke-opacity="0.78" stroke-width="1.5"/>
+                <text x="202" y="46" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">ظرفِ ذهن: دارای احکامِ ثبوتی</text>
+
+                <!-- Token 1 -->
+                <g class="m-pop" style="--d:0.32s">
+                  <rect x="264" y="66" width="98" height="44" rx="16" fill="rgba(255,255,255,0.09)" stroke="${W}" stroke-opacity="0.75"/>
+                  <text x="313" y="93" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="800">عدم مطلق</text>
+                </g>
+                <!-- Separation Rail 1 -->
+                <line class="m-draw" style="--d:0.46s" x1="252" y1="68" x2="252" y2="108" stroke="${W}" stroke-opacity="0.55" stroke-width="1.5"/>
+
+                <!-- Token 2 -->
+                <g class="m-pop" style="--d:0.42s">
+                  <rect x="148" y="66" width="92" height="44" rx="16" fill="rgba(255,255,255,0.09)" stroke="${W}" stroke-opacity="0.75"/>
+                  <text x="194" y="93" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12" font-weight="800">معدوم مطلق</text>
+                </g>
+                <!-- Separation Rail 2 -->
+                <line class="m-draw" style="--d:0.54s" x1="136" y1="68" x2="136" y2="108" stroke="${W}" stroke-opacity="0.55" stroke-width="1.5"/>
+
+                <!-- Token 3 -->
+                <g class="m-pop" style="--d:0.52s">
+                  <rect x="38" y="66" width="88" height="44" rx="16" fill="rgba(255,255,255,0.09)" stroke="${W}" stroke-opacity="0.75"/>
+                  <text x="82" y="93" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="11.5" font-weight="800">اجتماع نقیضین</text>
+                </g>
+
+                <!-- Positive Properties Ribbon -->
+                <g class="m-pop" style="--d:0.68s">
+                  <rect x="46" y="128" width="312" height="34" rx="17" fill="${BG}" stroke="${W}" stroke-opacity="0.45"/>
+                  <text x="202" y="150" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12" font-weight="700">۱. تمایز از یکدیگر  ·  ۲. حضور پس از غیبت</text>
+                </g>
+              </g>
+            </svg>`;
+
+          /* SCENE 4 · BEAT 2: Unified Genus (سنخ واحد) merging universals & non-existents into universal conclusion */
+          case 's3_same_genus':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- Stream 1: Universals (Top Right) -->
+              <g class="m-slide-r" style="--d:0.06s">
+                <rect x="406" y="22" width="168" height="52" rx="22" fill="${F}" stroke="${W}" stroke-opacity="0.76"/>
+                <text x="490" y="53" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">کلیات (انسان و اسب)</text>
+              </g>
+              <!-- Stream 2: Non-existents (Bottom Right) -->
+              <g class="m-slide-r" style="--d:0.16s">
+                <rect x="406" y="126" width="168" height="52" rx="22" fill="${F}" stroke="${W}" stroke-opacity="0.76"/>
+                <text x="490" y="157" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">عدمیات و محالات</text>
+              </g>
+
+              <!-- Converging rails into unified mental axis -->
+              <path class="m-draw" style="--d:0.26s" d="M 406 48 C 350 48, 350 100, 304 100 M 406 152 C 350 152, 350 100, 304 100" fill="none" stroke="${W}" stroke-opacity="0.45" stroke-width="1.6"/>
+              <path class="m-flow" d="M 406 48 C 350 48, 350 100, 304 100" fill="none" stroke="${W}" stroke-width="2.2"/>
+              <path class="m-flow" d="M 406 152 C 350 152, 350 100, 304 100" fill="none" stroke="${W}" stroke-width="2.2"/>
+
+              <!-- Center Unified Node -->
+              <circle cx="304" cy="100" r="40" fill="none" stroke="${W}" stroke-opacity="0.22" class="m-ripple"/>
+              <g class="m-pop" style="--d:0.42s">
+                <circle cx="304" cy="100" r="34" fill="${BG}" stroke="${W}" stroke-width="1.8"/>
+                <text x="304" y="96" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="900">سنخِ</text>
+                <text x="304" y="115" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="900">واحد</text>
+              </g>
+
+              <!-- Outgoing rail to universal conclusion -->
+              <path class="m-draw" style="--d:0.54s" d="M 270 100 L 210 100" stroke="${W}" stroke-width="2.2"/>
+              <polygon class="m-pop" style="--d:0.62s" points="210,100 223,93 223,107" fill="${W}"/>
+
+              <g class="m-slide-l" style="--d:0.52s">
+                <rect x="24" y="54" width="184" height="92" rx="26" fill="rgba(255,255,255,0.10)" stroke="${W}" stroke-width="1.7"/>
+                <text x="116" y="92" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="900">تعمیم به همه‌ی اشیا</text>
+                <text x="116" y="118" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">هم وجود خارجی، هم وجود ذهنی</text>
+              </g>
+            </svg>`;
+
+          /* SCENE 5 · BEAT 1: Refuting Izafa #1 — Beam hits external void & shatters */
+          case 's3_refute_izafa_void':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <g class="m-slide-r" style="--d:0.06s">
+                <circle cx="486" cy="96" r="50" fill="${F}" stroke="${W}" stroke-width="1.7"/>
+                <text x="486" y="102" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="15.5" font-weight="900">نفس</text>
+              </g>
+
+              <!-- Beam firing out and snapping halfway -->
+              <path class="m-draw" style="--d:0.22s" d="M 436 96 L 314 96" stroke="${W}" stroke-width="2.4"/>
+              <path class="m-flow" d="M 436 96 L 314 96" stroke="${W}" stroke-width="2.6"/>
+
+              <!-- Shatter / Break X -->
+              <g class="m-shatter">
+                <circle cx="294" cy="96" r="24" fill="${BG}" stroke="${W}" stroke-width="1.7"/>
+                <line x1="284" y1="86" x2="304" y2="106" stroke="${W}" stroke-width="2.4" stroke-linecap="round"/>
+                <line x1="304" y1="86" x2="284" y2="106" stroke="${W}" stroke-width="2.4" stroke-linecap="round"/>
+              </g>
+
+              <!-- Broken faint dotted line into empty void -->
+              <line x1="266" y1="96" x2="174" y2="96" stroke="${D}" stroke-dasharray="3 7" stroke-width="1.5"/>
+
+              <g class="m-dissolve">
+                <circle cx="114" cy="96" r="50" fill="none" stroke="${D}" stroke-dasharray="5 6" stroke-width="1.5"/>
+                <text x="114" y="92" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="14" font-weight="700">عدم و معدوم</text>
+                <text x="114" y="114" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="12">در خارج نیست (∅)</text>
+              </g>
+
+              <text class="m-pop" style="--d:0.54s" x="300" y="182" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13" font-weight="800">اضافه بدون طرفِ دومِ موجود = محال (اما ما عدم را تصور می‌کنیم!)</text>
+            </svg>`;
+
+          /* SCENE 5 · BEAT 2: Refuting Izafa #2 — Direct tether locks onto reality, blocking the possibility of error */
+          case 's3_refute_izafa_err':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <g class="m-slide-r" style="--d:0.06s">
+                <rect x="424" y="34" width="144" height="72" rx="24" fill="${F}" stroke="${W}" stroke-width="1.6"/>
+                <text x="496" y="76" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="15" font-weight="800">نفسِ عالم</text>
+              </g>
+
+              <!-- Rigid steel lock bar directly to reality -->
+              <line class="m-draw" style="--d:0.22s" x1="424" y1="70" x2="176" y2="70" stroke="${W}" stroke-width="3.2"/>
+              <g class="m-pop" style="--d:0.36s">
+                <rect x="244" y="50" width="112" height="40" rx="20" fill="${BG}" stroke="${W}" stroke-width="1.5"/>
+                <text x="300" y="75" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="800">اتصالِ عینی</text>
+              </g>
+
+              <g class="m-slide-l" style="--d:0.12s">
+                <rect x="32" y="34" width="144" height="72" rx="24" fill="rgba(255,255,255,0.10)" stroke="${W}" stroke-width="1.7"/>
+                <text x="104" y="76" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14.5" font-weight="800">عینِ خارج</text>
+              </g>
+
+              <!-- Error badge attempting to enter & bouncing off -->
+              <g class="m-bounce-off">
+                <rect x="218" y="114" width="164" height="36" rx="18" fill="${F}" stroke="${W}" stroke-dasharray="4 4" stroke-width="1.3"/>
+                <text x="300" y="137" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5" font-weight="700">خطا در علم؟ (راه ندارد!)</text>
+              </g>
+
+              <text class="m-pop" style="--d:0.56s" x="300" y="184" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.8" font-weight="800">خلافِ وجدان: خطا در دانش ما واقعاً رخ می‌دهد ← پس اضافه باطل است</text>
+            </svg>`;
+
+          /* SCENE 6 · BEAT 1: Refuting Shabah Muhaki #1 — Quiddity Wall collapses Knowledge into Sophism/Ignorance */
+          case 's3_refute_sim_sophism':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- External Quiddity A -->
+              <g class="m-slide-r" style="--d:0.06s">
+                <rect x="404" y="24" width="168" height="84" rx="22" fill="${F}" stroke="${W}" stroke-width="1.6"/>
+                <text x="488" y="58" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">واقعیتِ خارج</text>
+                <text x="488" y="84" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5">ماهیتِ «الف»</text>
+              </g>
+
+              <!-- Stark Separation Wall (No Quiddity Identity) -->
+              <line class="m-draw" style="--d:0.20s" x1="300" y1="16" x2="300" y2="116" stroke="${W}" stroke-width="2.2"/>
+              <g class="m-pop" style="--d:0.34s">
+                <rect x="242" y="48" width="116" height="36" rx="18" fill="${BG}" stroke="${W}" stroke-width="1.4"/>
+                <text x="300" y="71" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.5" font-weight="800">الف ≠ ب</text>
+              </g>
+
+              <!-- Mental Shabah B -->
+              <g class="m-slide-l" style="--d:0.14s">
+                <rect x="28" y="24" width="168" height="84" rx="22" fill="${F}" stroke="${W}" stroke-opacity="0.52" stroke-dasharray="5 4" stroke-width="1.4"/>
+                <text x="112" y="58" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="800">شبحِ در ذهن</text>
+                <text x="112" y="84" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5">ماهیتِ «ب»</text>
+              </g>
+
+              <!-- Knowledge Meter Collapsing to Zero (Sophism / Ignorance) -->
+              <g class="m-pop" style="--d:0.46s">
+                <rect x="74" y="136" width="452" height="44" rx="22" fill="${F}" stroke="${D}" stroke-width="1.3"/>
+                <rect class="m-collapse" x="80" y="142" width="440" height="32" rx="16" fill="rgba(255,255,255,0.22)"/>
+                <text x="300" y="163" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="900">سقوطِ علم به جهل = لزومِ سفسطه</text>
+              </g>
+            </svg>`;
+
+          /* SCENE 6 · BEAT 2: Refuting Shabah Muhaki #2 — Precision Animated Vicious Circle (دُورِ محال) */
+          case 's3_refute_sim_circle':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- Center Vicious Circle Core -->
+              <circle cx="300" cy="100" r="46" fill="none" stroke="${D}" stroke-dasharray="3 6" class="m-orbit"/>
+              <g class="m-pop" style="--d:0.08s">
+                <circle cx="300" cy="100" r="36" fill="${BG}" stroke="${W}" stroke-width="1.8"/>
+                <text x="300" y="96" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="900">دُورِ</text>
+                <text x="300" y="116" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="900">محال</text>
+              </g>
+
+              <!-- Right Node: Transition from Haki to Mahki -->
+              <g class="m-slide-r" style="--d:0.16s">
+                <rect x="394" y="66" width="184" height="68" rx="22" fill="${F}" stroke="${W}" stroke-opacity="0.80" stroke-width="1.5"/>
+                <text x="486" y="95" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">انتقال از حاکی</text>
+                <text x="486" y="117" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">به محکی (واقعیت)</text>
+              </g>
+
+              <!-- Left Node: Prior Knowledge of Mahki -->
+              <g class="m-slide-l" style="--d:0.24s">
+                <rect x="22" y="66" width="184" height="68" rx="22" fill="${F}" stroke="${W}" stroke-opacity="0.80" stroke-width="1.5"/>
+                <text x="114" y="95" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="13.5" font-weight="800">سبقِ علم به محکی</text>
+                <text x="114" y="117" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12">شناختِ قبلی واقعیت</text>
+              </g>
+
+              <!-- Top Curved Dependency Arrow (Right -> Left) -->
+              <path class="m-draw" style="--d:0.34s" d="M 486 66 C 486 12, 114 12, 114 66" fill="none" stroke="${W}" stroke-opacity="0.40" stroke-width="1.6"/>
+              <path class="m-flow" d="M 486 66 C 486 12, 114 12, 114 66" fill="none" stroke="${W}" stroke-width="2.2"/>
+              <polygon class="m-pop" style="--d:0.55s" points="114,66 107,52 121,52" fill="${W}"/>
+              <text class="m-pop" style="--d:0.48s" x="300" y="28" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12" font-weight="700">متوقف است بر</text>
+
+              <!-- Bottom Curved Dependency Arrow (Left -> Right) -->
+              <path class="m-draw" style="--d:0.46s" d="M 114 134 C 114 188, 486 188, 486 134" fill="none" stroke="${W}" stroke-opacity="0.40" stroke-width="1.6"/>
+              <path class="m-flow" d="M 114 134 C 114 188, 486 188, 486 134" fill="none" stroke="${W}" stroke-width="2.2"/>
+              <polygon class="m-pop" style="--d:0.66s" points="486,134 479,148 493,148" fill="${W}"/>
+              <text class="m-pop" style="--d:0.58s" x="300" y="185" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12" font-weight="700">و به فرض شما متوقف است بر حکایتِ حاکی!</text>
+            </svg>`;
+
+          /* SCENE 7 · BEAT 1: Refuting Universal Error — Self-Targeting Boomerang Paradox */
+          case 's3_refute_err_paradox':
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- Claim Capsule (Top Center) -->
+              <g class="m-pop" style="--d:0.06s">
+                <rect x="166" y="18" width="268" height="58" rx="29" fill="${F}" stroke="${W}" stroke-width="1.6"/>
+                <text x="300" y="45" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="15" font-weight="900">«همه‌ی علم‌ها خطاست»</text>
+                <text x="300" y="65" text-anchor="middle" direction="rtl" fill="${M}" font-family="Vazirmatn" font-size="11.5">ادعای کلی (مذهب سوم)</text>
+              </g>
+
+              <!-- Self-targeting Boomerang Arc looping from Right side back to strike the Left side! -->
+              <path class="m-draw" style="--d:0.24s" d="M 434 47 C 520 47, 520 106, 444 106 L 156 106 C 80 106, 80 47, 162 47" fill="none" stroke="${W}" stroke-opacity="0.38" stroke-width="1.6"/>
+              <path class="m-flow" d="M 434 47 C 520 47, 520 106, 444 106 L 156 106 C 80 106, 80 47, 162 47" fill="none" stroke="${W}" stroke-width="2.3"/>
+              <polygon class="m-pop" style="--d:0.50s" points="166,47 152,40 152,54" fill="${W}"/>
+
+              <g class="m-pop" style="--d:0.44s">
+                <rect x="172" y="90" width="256" height="32" rx="16" fill="${BG}" stroke="${W}" stroke-opacity="0.65"/>
+                <text x="300" y="111" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="12.2" font-weight="800">خودِ این حکم هم علم است ← پس کذب است!</text>
+              </g>
+
+              <!-- Down arrow to logical negation truth -->
+              <line class="m-draw" style="--d:0.62s" x1="300" y1="122" x2="300" y2="144" stroke="${W}" stroke-width="1.8"/>
+
+              <g class="m-rise" style="--d:0.68s">
+                <rect x="148" y="144" width="304" height="44" rx="22" fill="rgba(255,255,255,0.12)" stroke="${W}" stroke-width="1.8"/>
+                <text x="300" y="171" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="14" font-weight="900">صدقِ نقیض: «بعضی علم‌ها مصیب است»</text>
+              </g>
+            </svg>`;
+
+          /* SCENE 7 · BEAT 2: Grand Final Split — موجود مطلق -> وجود خارجی + وجود ذهنی */
+          default: // s3_final_split
+            return `<svg dir="ltr" viewBox="0 0 600 200">
+              <!-- Radiant Top Apex -->
+              <circle cx="300" cy="44" r="34" fill="none" stroke="${W}" stroke-opacity="0.22" class="m-ripple"/>
+              <g class="m-pop" style="--d:0.06s">
+                <rect x="206" y="14" width="188" height="54" rx="27" fill="rgba(255,255,255,0.12)" stroke="${W}" stroke-width="1.8"/>
+                <text x="300" y="47" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="15.5" font-weight="900">موجودِ مطلق</text>
+              </g>
+
+              <!-- Balanced Twin Split Branches -->
+              <path class="m-draw" style="--d:0.24s" d="M 300 68 C 300 96, 448 84, 448 112 M 300 68 C 300 96, 152 84, 152 112" fill="none" stroke="${W}" stroke-opacity="0.45" stroke-width="1.8"/>
+              <path class="m-flow" d="M 300 68 C 300 96, 448 84, 448 112" fill="none" stroke="${W}" stroke-width="2.2"/>
+              <path class="m-flow" d="M 300 68 C 300 96, 152 84, 152 112" fill="none" stroke="${W}" stroke-width="2.2"/>
+
+              <!-- Right Pillar: External Existence -->
+              <g class="m-slide-r" style="--d:0.36s">
+                <rect x="330" y="112" width="236" height="74" rx="24" fill="${F}" stroke="${W}" stroke-opacity="0.86" stroke-width="1.6"/>
+                <text x="448" y="144" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="15" font-weight="900">وجودِ خارجی</text>
+                <text x="448" y="168" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5">ماهیت با ترتب آثارِ خارجی</text>
+              </g>
+
+              <!-- Left Pillar: Mental Existence -->
+              <g class="m-slide-l" style="--d:0.44s">
+                <rect x="34" y="112" width="236" height="74" rx="24" fill="${F}" stroke="${W}" stroke-opacity="0.62" stroke-dasharray="6 5" stroke-width="1.6"/>
+                <text x="152" y="144" text-anchor="middle" direction="rtl" fill="${W}" font-family="Vazirmatn" font-size="15" font-weight="900">وجودِ ذهنی</text>
+                <text x="152" y="168" text-anchor="middle" direction="rtl" fill="${S}" font-family="Vazirmatn" font-size="12.5">ماهیت بی‌آثار خارجی، با آثار ذهنی</text>
+              </g>
+            </svg>`;
+        }
+      }
+
+      // Compute exact pixel delta to center the Hero Title dead-center on Step 0, then smoothly Magic Move to TOP-RIGHT!
+      function positionHeroTitle(isDocked, animateEntry) {
+        const isMobile = window.innerWidth <= 640;
+        const anchorW = knHeroAnchor.clientWidth || (isMobile ? 320 : 720);
+        const stageH = knStage.clientHeight || (isMobile ? 460 : 520);
+        const blockW = knHeroBlock.offsetWidth || Math.min(isMobile ? 300 : 540, anchorW);
+        const blockH = knHeroBlock.offsetHeight || 100;
+
+        if (!isDocked) {
+          const dx = -Math.max(0, (anchorW - blockW) / 2);
+          const dy = Math.max(isMobile ? 32 : 42, (stageH - blockH) / 2 - (isMobile ? 42 : 48));
+          knHeroBlock.classList.remove('is-docked');
+          knStage.classList.remove('is-open');
+          knStudioLight.style.setProperty('--lx', '50%');
+          knStudioLight.style.setProperty('--ly', '46%');
+
+          if (animateEntry) {
+            knHeroBlock.style.transition = 'none';
+            knHeroBlock.classList.add('is-entering');
+            knHeroBlock.style.transform = `translate3d(${dx.toFixed(1)}px, ${(dy + 22).toFixed(1)}px, 0) scale(0.92)`;
+            void knHeroBlock.offsetWidth;
+            knHeroBlock.style.transition = '';
+            knHeroBlock.classList.remove('is-entering');
+            knHeroBlock.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0) scale(1)`;
+          } else {
+            knHeroBlock.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0) scale(1)`;
+          }
+        } else {
+          const dockScale = isMobile ? 0.68 : 0.56;
+          knHeroBlock.classList.add('is-docked');
+          knStage.classList.add('is-open');
+          knStudioLight.style.setProperty('--lx', '50%');
+          knStudioLight.style.setProperty('--ly', '62%');
+          knHeroBlock.style.transform = `translate3d(0px, 0px, 0) scale(${dockScale})`;
+        }
+      }
+
+      let renderedSceneKey = '';
+      let renderedBeatIdx = -1;
+      let exitTimer = null;
+
+      function renderKeynote(forceSceneReset) {
+        if (exitTimer) { clearTimeout(exitTimer); exitTimer = null; }
+        knCenterArena.classList.remove('is-exiting');
+
+        const ch = chapters.find((c) => c.id === knChId) || chapters[0];
+        if (knSceneIdx >= ch.scenes.length) knSceneIdx = 0;
+        const scene = ch.scenes[knSceneIdx];
+        const totalSteps = 1 + scene.beats.length * 2;
+        if (knStep >= totalSteps) knStep = totalSteps - 1;
+        if (knStep < 0) knStep = 0;
+
+        knChPills.innerHTML = chapters.map((c) => `
+          <button type="button" class="kn-ch-btn ${c.id === knChId ? 'active' : ''}" data-kch="${c.id}">${c.short}</button>
+        `).join('');
+        knChPills.querySelectorAll('.kn-ch-btn').forEach((b) => {
+          b.addEventListener('click', (e) => {
+            e.stopPropagation();
+            knChId = Number(b.getAttribute('data-kch'));
+            knSceneIdx = 0; knStep = 0;
+            renderKeynote(true);
+          });
+        });
+
+        knProgressBar.innerHTML = ch.scenes.map((sc, si) => {
+          const scTotal = 1 + sc.beats.length * 2;
+          let pct = 0;
+          if (si < knSceneIdx) pct = 100;
+          else if (si === knSceneIdx) pct = Math.round(((knStep + 1) / scTotal) * 100);
+          return `<div class="kn-seg"><div class="kn-seg-fill" style="width:${pct}%"></div></div>`;
+        }).join('');
+
+        const sceneKey = `${knChId}_${knSceneIdx}`;
+        const isNewScene = forceSceneReset || sceneKey !== renderedSceneKey;
+
+        if (isNewScene) {
+          renderedSceneKey = sceneKey;
+          renderedBeatIdx = -1;
+          knKicker.textContent = scene.kicker;
+          knTitle.textContent = scene.title;
+          knArSub.textContent = scene.arSub || '';
+        }
+
+        knDots.innerHTML = Array.from({ length: totalSteps }, (_, i) => `<span class="kn-dot ${i === knStep ? 'on' : ''}"></span>`).join('');
+        const isVeryStart = knChId === 1 && knSceneIdx === 0 && knStep === 0;
+        knPrevBtn.style.opacity = isVeryStart ? '0.32' : '1';
+
+        if (knStep === 0) {
+          renderedBeatIdx = -1;
+          knCopyStage.innerHTML = '';
+          knMotionSlot.innerHTML = '';
+          knMotionSlot.classList.remove('is-visible');
+          knCenterArena.classList.remove('has-motion');
+          knMetaText.textContent = window.innerWidth <= 640 ? 'برای شروع لمس کن یا بکش' : 'برای شروع روی صحنه کلیک کن';
+          requestAnimationFrame(() => positionHeroTitle(false, isNewScene));
+          return;
+        }
+
+        requestAnimationFrame(() => positionHeroTitle(true, false));
+
+        const beatIdx = Math.floor((knStep - 1) / 2);
+        const showMotion = (knStep - 1) % 2 === 1;
+        const beat = scene.beats[beatIdx];
+
+        knMetaText.textContent = `صحنه ${fa(knSceneIdx + 1)} از ${fa(ch.scenes.length)}  ·  ${showMotion ? 'شکل و حرکت' : 'توضیح'} (${fa(beatIdx + 1)}/${fa(scene.beats.length)})`;
+
+        function mountBeatTextAndOptionalMotion() {
+          renderedBeatIdx = beatIdx;
+          knCopyStage.innerHTML = `
+            <span class="kn-tag kn-stagger-1">${beat.tag}</span>
+            <div class="kn-lead kn-stagger-2">${beat.lead}</div>
+            <p class="kn-desc kn-stagger-3">${beat.desc}</p>
+            ${beat.ar ? `<div class="kn-ar-quote kn-stagger-4" dir="rtl" lang="ar">${beat.ar}</div>` : ''}
+          `;
+          if (showMotion) {
+            knCenterArena.classList.add('has-motion');
+            knMotionSlot.innerHTML = buildLivingMotion(beat.schematic);
+            requestAnimationFrame(() => knMotionSlot.classList.add('is-visible'));
+          } else {
+            knCenterArena.classList.remove('has-motion');
+            knMotionSlot.classList.remove('is-visible');
+            knMotionSlot.innerHTML = '';
+          }
+        }
+
+        if (beatIdx !== renderedBeatIdx) {
+          if (renderedBeatIdx !== -1 && !isNewScene) {
+            knCenterArena.classList.add('is-exiting');
+            exitTimer = setTimeout(() => {
+              exitTimer = null;
+              knCenterArena.classList.remove('is-exiting');
+              mountBeatTextAndOptionalMotion();
+            }, 250);
+          } else {
+            mountBeatTextAndOptionalMotion();
+          }
+        } else {
+          if (showMotion) {
+            knCenterArena.classList.add('has-motion');
+            knMotionSlot.innerHTML = buildLivingMotion(beat.schematic);
+            requestAnimationFrame(() => knMotionSlot.classList.add('is-visible'));
+          } else {
+            knCenterArena.classList.remove('has-motion');
+            knMotionSlot.classList.remove('is-visible');
+            setTimeout(() => { if (!knMotionSlot.classList.contains('is-visible')) knMotionSlot.innerHTML = ''; }, 420);
+          }
+        }
+      }
+
+      function keynoteNext() {
+        const ch = chapters.find((c) => c.id === knChId) || chapters[0];
+        const sc = ch.scenes[knSceneIdx];
+        const maxStep = sc.beats.length * 2;
+        if (knStep < maxStep) { knStep++; renderKeynote(false); }
+        else if (knSceneIdx < ch.scenes.length - 1) { knSceneIdx++; knStep = 0; renderKeynote(true); }
+        else if (knChId < chapters.length) { knChId++; knSceneIdx = 0; knStep = 0; renderKeynote(true); }
+        else { knChId = 1; knSceneIdx = 0; knStep = 0; renderKeynote(true); }
+      }
+
+      function keynotePrev() {
+        const ch = chapters.find((c) => c.id === knChId) || chapters[0];
+        if (knStep > 0) { knStep--; renderKeynote(false); }
+        else if (knSceneIdx > 0) {
+          knSceneIdx--;
+          knStep = ch.scenes[knSceneIdx].beats.length * 2;
+          renderKeynote(true);
+        } else if (knChId > 1) {
+          knChId--;
+          const prevCh = chapters.find((c) => c.id === knChId);
+          knSceneIdx = prevCh.scenes.length - 1;
+          knStep = prevCh.scenes[knSceneIdx].beats.length * 2;
+          renderKeynote(true);
+        }
+      }
+
+      // Mobile-Friendly Touch Swipe + Tap Navigation on Presentation Stage
+      let touchStartX = 0, touchStartY = 0, didSwipe = false;
+      knStage.addEventListener('touchstart', (e) => {
+        if (e.touches.length !== 1) return;
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+        didSwipe = false;
+      }, { passive: true });
+
+      knStage.addEventListener('touchend', (e) => {
+        if (!e.changedTouches || e.changedTouches.length !== 1) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+          didSwipe = true;
+          if (dx < 0) keynoteNext(); // swipe right-to-left -> next in RTL
+          else keynotePrev();        // swipe left-to-right -> prev in RTL
+        }
+      }, { passive: true });
+
+      knStage.addEventListener('click', () => {
+        if (didSwipe) { didSwipe = false; return; }
+        keynoteNext();
+      });
+      knNextBtn.addEventListener('click', (e) => { e.stopPropagation(); keynoteNext(); });
+      knPrevBtn.addEventListener('click', (e) => { e.stopPropagation(); keynotePrev(); });
+
+      knFullscreenBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (!document.fullscreenElement) {
+          if (keynoteWrap.requestFullscreen) keynoteWrap.requestFullscreen().catch(() => {});
+        } else {
+          if (document.exitFullscreen) document.exitFullscreen().catch(() => {});
+        }
+      });
+
+      document.addEventListener('fullscreenchange', () => {
+        knFullscreenBtn.textContent = document.fullscreenElement ? 'خروج تمام‌صفحه' : 'تمام‌صفحه';
+        setTimeout(() => {
+          refreshOpticalGlass();
+          if (activeView === 'present') positionHeroTitle(knStep > 0, false);
+        }, 80);
+      });
+
+      window.addEventListener('keydown', (e) => {
+        if (activeView !== 'present') return;
+        if (e.code === 'Space' || e.key === 'ArrowLeft') { e.preventDefault(); keynoteNext(); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); keynotePrev(); }
+      });
+
+      // ==================== INIT ====================
+      renderChapterStrip();
+      renderActiveChapter();
+      renderDiagramFilters();
+      renderDiagram();
+      renderKeynote(true);
+      applyView(activeView);
+
+      let resizeT = null;
+      window.addEventListener('resize', () => {
+        if (resizeT) clearTimeout(resizeT);
+        resizeT = setTimeout(() => {
+          refreshOpticalGlass();
+          if (activeView === 'present') positionHeroTitle(knStep > 0, false);
+        }, 120);
+      });
+      requestAnimationFrame(() => setTimeout(refreshOpticalGlass, 80));
+    })();
+  </script>
+</body>
+</html>
